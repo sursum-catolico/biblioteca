@@ -1,0 +1,17 @@
+titulo: "Año Cristiano — Domínicas, tomo II. Del domingo segundo al sábado cuarto de Cuaresma"
+autor: P. Juan Croisset, S.J.
+autor_falecimento: 1738
+tradutor: D. José María Díaz Jiménez, presbítero
+ano: 1847
+edicao_origem: Barcelona, Librería Católica de Pons y Cía., 1847, tomo II de las Domínicas — exemplar digitalizado por Google Books
+idioma: spa+lat
+status: automatico    # automatico | corrigido | revisado
+descricao: Ejercicios devotos para todos los domingos, dias de Cuaresma y fiestas movibles. Este tomo trae las tres semanas que van del domingo segundo al sábado cuarto de Cuaresma, dia por dia — historia y misterio de cada dia, oracion, epístola con reflexiones, evangelio, meditacion, jaculatorias y propósitos.
+paginas_ignorar: 1   # rosto
+# As páginas foram montadas à parte (texto do Google + Tesseract, coluna por coluna; latim conferido com a Vulgata; ver o ramo
+# dominicas-1847-ferramentas): sem cabeçalhos; os trechos em duas colunas levam "[latín]" e "[castellano]"; hinos com "| ".
+# El ejemplar de Google repite unas páginas del tomo II y le faltan 16 (187-190, 219-220, 231-234, 259-262, 289-290): están tomadas de la
+# traduccion de Castellot (Madrid, 1818, tomo II), cuyas páginas se intercalaron en fonte.pdf. En el texto, una nota marca dónde empieza y termina cada trozo.
+paginas_prontas: true
+# a página continua o parágrafo da anterior, a não ser que esteja nesta lista
+paginas_novo_paragrafo: 1, 13, 15, 68, 97, 113, 123, 179, 199, 245

@@ -1,0 +1,15 @@
+titulo: "Año Cristiano — Domínicas, tomo III. De Pasion al Sábado santo"
+autor: P. Juan Croisset, S.J.
+autor_falecimento: 1738
+tradutor: D. José María Díaz Jiménez, presbítero
+ano: 1847
+edicao_origem: Barcelona, Librería Católica de Pons y Cía., 1847, tomo III de las Domínicas — exemplar digitalizado por Google Books
+idioma: spa+lat
+status: automatico    # automatico | corrigido | revisado
+descricao: Ejercicios devotos para todos los domingos, dias de Cuaresma y fiestas movibles. Este tomo va del domingo de Pasion al Sábado santo — historia y misterio de cada dia, oracion, epístola con reflexiones, evangelio, meditacion, jaculatorias y propósitos.
+paginas_ignorar: 1   # rosto
+# As páginas foram montadas à parte (texto do Google + Tesseract, coluna por coluna; latim conferido com a Vulgata; ver o ramo
+# dominicas-1847-ferramentas): sem cabeçalhos; os trechos em duas colunas levam "[latín]" e "[castellano]"; hinos com "| ".
+paginas_prontas: true
+# a página continua o parágrafo da anterior, a não ser que esteja nesta lista
+paginas_novo_paragrafo: 1, 12, 13, 14, 26, 88, 183, 208, 222, 230, 247, 272, 275
