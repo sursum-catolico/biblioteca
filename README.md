@@ -57,6 +57,8 @@ Os títulos dos dias ficam em `scripts/ano-cristiano-titulos.yml`.
 o latim vai para o itálico e cada coluna se junta à da página seguinte. Não refaça o OCR pelo Actions: o texto foi montado à
 parte, e a versão automática misturaria as colunas.
 
+`livros/dominicas-3-semana-santa` (Madrid, 1804) segue o mesmo padrão.
+
 ## Refazer o OCR de um livro
 
 Vá em **Actions → Biblioteca → Run workflow** e escreva o nome da pasta do livro. Isso **apaga as páginas revisadas** e refaz tudo do zero,
