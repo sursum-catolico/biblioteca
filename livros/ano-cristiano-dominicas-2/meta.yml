@@ -1,0 +1,15 @@
+titulo: "Año Cristiano — Domínicas, tomo II. Cuaresma"
+autor: P. Juan Croisset, S.J.
+autor_falecimento: 1738
+tradutor: D. Joaquin Castellot; epístolas y evangelios, P. Fr. Juan Fernandez de Roxas, O.S.A.   # Rojas † 1819
+ano: 1818
+edicao_origem: Madrid, Imprenta de la Real Compañía, 1818, tomo II de las Domínicas — exemplar digitalizado pelo Google Books
+idioma: spa+lat
+status: automatico    # automatico | corrigido | revisado
+descricao: Ejercicios devotos para los domingos, dias de Cuaresma y fiestas movibles. Este tomo trae las tres semanas que van del segundo domingo de Cuaresma al sábado cuarto, dia por dia — historia del oficio, oracion, epístola con reflexiones, evangelio, meditacion, jaculatorias y propósitos.
+paginas_ignorar: 1-2, 338-342   # rosto e índice
+# As páginas foram montadas à parte (Tesseract + texto do Google, coluna por coluna; ver README, "Domínicas"): sem
+# cabeçalhos, com [latín] e [castellano] nos trechos em duas colunas. A página continua o parágrafo da anterior,
+# a não ser que esteja nesta lista.
+paginas_prontas: true
+paginas_novo_paragrafo: 3, 9, 12, 15, 16, 20, 23, 32, 33, 36, 48, 51, 55, 62, 65, 66, 69, 73, 78, 81, 82, 85, 96, 97, 98, 99, 101, 102, 116, 117, 120, 124, 125, 134, 135, 138, 141, 149, 152, 155, 164, 165, 168, 170, 173, 180, 182, 184, 187, 188, 196, 199, 200, 201, 205, 209, 210, 215, 216, 217, 218, 219, 220, 222, 236, 239, 241, 244, 251, 252, 254, 258, 266, 267, 270, 272, 273, 283, 284, 286, 287, 288, 291, 295, 297, 298, 300, 301, 314, 317, 318, 319, 324, 331, 333, 334, 337

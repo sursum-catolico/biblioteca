@@ -183,15 +183,31 @@ def corrigir(p):
     return p.strip()
 
 
+COLUNA = re.compile(r"(\[(?:lat[íi][nm]|castellano|português)\])\s+")
+
+
 def montar_prontas(pags, novos):
     """Livro cujas páginas já vêm limpas (meta: paginas_prontas): só junta as linhas e as páginas.
     Versos: linhas que começam com "| ". Notas: ^[...]. A página continua o parágrafo da anterior,
-    a não ser que esteja em paginas_novo_paragrafo ou comece com título."""
-    md = []
+    a não ser que esteja em paginas_novo_paragrafo ou comece com título.
+    Trechos impressos em duas colunas: um bloco que começa com [latín] e outro com [castellano] (ou
+    [latim] e [português]). Se a coluna continua na página seguinte, o bloco de lá é juntado ao de cá."""
+    md, colunas_seguidas = [], False
     for n, t in pags:
         t = re.sub(r"^(#{1,3} .*)$", r"\n\1\n", t, flags=re.M)
         for i, b in enumerate(b for b in re.split(r"\n\s*\n", t) if b.strip()):
             linhas = [l.strip() for l in b.strip().split("\n")]
+            col = COLUNA.match(b.strip())
+            if col:
+                marca, p = col.group(1), corrigir(juntar_linhas(b.strip()[col.end():]))
+                ant = next((k for k in range(len(md) - 1, max(-1, len(md) - 3), -1) if md[k].startswith(marca)), None)
+                if i < 2 and ant is not None and (i == 0 or colunas_seguidas):
+                    md[ant] = marca + " " + juntar_linhas(md[ant][len(marca) + 1:] + "\n" + p)
+                    colunas_seguidas = True
+                else:
+                    md.append(f"{marca} {p}")
+                    colunas_seguidas = False
+                continue
             if all(l.startswith("| ") for l in linhas):
                 p = "\n".join("| " + corrigir(l[2:]) for l in linhas)
                 if i == 0 and md and md[-1].startswith("| ") and n not in novos:
@@ -202,9 +218,11 @@ def montar_prontas(pags, novos):
                     # "II. Disse…" é número de parágrafo do autor, não item de lista do Markdown
                     p = re.sub(r"^([IVXLC]+|[A-Z])\.(?=\s)", r"\1\\.", escapar(p))
                 if i == 0 and md and n not in novos and not eh_manual(p) and not eh_manual(md[-1]) \
-                        and not md[-1].startswith("| "):
+                        and not md[-1].startswith("| ") and not COLUNA.match(md[-1]):
                     p = juntar_linhas(md.pop() + "\n" + p)
             md.append(p)
+    # o latim das duas colunas sai em itálico; o vernáculo, em letra normal
+    md = [(f"*{p[m.end():]}*" if m.group(1).startswith("[lat") else p[m.end():]) if (m := COLUNA.match(p)) else p for p in md]
     return "\n\n".join(md) + "\n"
 
 

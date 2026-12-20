@@ -50,6 +50,13 @@ corrigido (`fiel/`) quando existe, senão o OCR. As páginas daqui (`paginas/`) 
 publicação, sem perder as correções feitas na página **Revisar** (ver `scripts/trechos.py`). Essas correções não vão sozinhas para o podcast.
 Os títulos dos dias ficam em `scripts/ano-cristiano-titulos.yml`.
 
+### Domínicas (festas móveis)
+
+`livros/ano-cristiano-dominicas-2` é um livro comum (não passa pelo `importar_ano_cristiano.py`): corrija direto em `paginas/`.
+É outra edição (Madrid, 1818). Nos trechos em duas colunas, cada página tem um bloco `[latín]` e um `[castellano]`; na montagem,
+o latim vai para o itálico e cada coluna se junta à da página seguinte. Não refaça o OCR pelo Actions: o texto foi montado à
+parte, e a versão automática misturaria as colunas.
+
 ## Refazer o OCR de um livro
 
 Vá em **Actions → Biblioteca → Run workflow** e escreva o nome da pasta do livro. Isso **apaga as páginas revisadas** e refaz tudo do zero,
