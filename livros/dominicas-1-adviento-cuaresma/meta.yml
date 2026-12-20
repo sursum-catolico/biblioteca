@@ -1,0 +1,14 @@
+titulo: Año Cristiano — Domínicas, tomo I. De Adviento á la primera semana de Quaresma
+autor: P. Juan Croisset, S.J.
+autor_falecimento: 1738
+tradutor: D. Joaquin Castellot, capellan doctoral de la Encarnacion de Madrid
+ano: 1785
+edicao_origem: Madrid, Imprenta de Andrés Ramírez, 1785, tomo I, corregido por José Carrasco — ejemplar digitalizado por Google Books
+idioma: spa+lat
+status: automatico    # automatico | corrigido | revisado
+descricao: Ejercicios devotos para los domingos y fiestas movibles, del primer Domingo de Adviento al sábado de la primera semana de Quaresma — la historia de cada dia, la oracion y la epístola de la misa con reflexiones, el evangelio, la meditacion, jaculatorias y propósitos. Se conserva la ortografía de 1785.
+paginas_ignorar: 1-2, 508-514   # folha de rosto, página em branco e índice
+# As páginas foram montadas à parte (OCR Kraken comparado com outras duas leituras; ver o ramo domingos-1).
+# A página continua o parágrafo da anterior, a não ser que comece com título ou esteja nesta lista.
+paginas_prontas: true
+paginas_novo_paragrafo: 7, 17, 35, 43, 118, 154, 217, 239, 245, 311, 315, 329, 337, 362, 378, 380, 402, 459, 492
