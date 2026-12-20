@@ -1,0 +1,14 @@
+titulo: Año Cristiano — Domingos, Cuaresma y fiestas movibles, tomo I
+autor: P. Juan Croisset, S.J.
+autor_falecimento: 1738
+tradutor: Dr. Joaquín Castellot   # capelão real em Madri no século XVIII
+ano: 1785
+edicao_origem: Madrid, Imprenta de Andrés Ramírez, 1785, tomo I, corregido por José Carrasco — ejemplar digitalizado por Google Books
+idioma: spa+lat
+status: automatico    # automatico | corrigido | revisado
+descricao: Del primer domingo de Adviento al sábado de la primera semana de Cuaresma — para cada día, la historia y explicación de la fiesta, la oración de la Misa, la epístola con reflexiones, el evangelio, una meditación, jaculatorias y propósitos.
+paginas_ignorar: 1-2, 508-514   # folha de rosto, página em branco e índice
+# As páginas foram montadas à parte (OCR Kraken comparado com outras duas leituras; ver o ramo domingos-1).
+# A página continua o parágrafo da anterior, a não ser que comece com título ou esteja nesta lista.
+paginas_prontas: true
+paginas_novo_paragrafo: 7, 17, 35, 43, 118, 154, 217, 239, 245, 311, 315, 329, 337, 362, 378, 380, 402, 459, 492
