@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils && pip install -q kraken==7.* pillow 2>&1 | tail -2
       - run: kraken get 10.5281/zenodo.10592716
-      - run: python ferramentas-domingos/ocr_kraken.py ${{ matrix.parte }} 16 livros/ano-cristiano-domingos-1/fonte.pdf
+      - run: python ferramentas-domingos/ocr_kraken.py ${{ matrix.parte }} 16 livros/dominicas-1-adviento-cuaresma/fonte.pdf
       - uses: actions/upload-artifact@v4
         with: {name: "linhas-${{ matrix.parte }}", path: saida/}
   juntar:

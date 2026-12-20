@@ -261,7 +261,7 @@ def main():
             subprocess.run(["git", "-C", str(base), "sparse-checkout", "set", "fiel", "fontes", "ocr"],
                            check=True)
             subprocess.run(["git", "-C", str(base), "checkout", "-q"], check=True)
-        for pasta in sorted(LIVROS.glob("ano-cristiano-[01]*")):
+        for pasta in sorted(LIVROS.glob("ano-cristiano-*")):
             m = int(pasta.name.split("-")[2])
             md, n_fiel = [], 0
             dias = separar(base, m)

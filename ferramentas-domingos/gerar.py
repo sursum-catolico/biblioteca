@@ -1,4 +1,4 @@
-"""Monta as páginas do livro (livros/ano-cristiano-domingos-1/paginas) a partir de fase2.json."""
+"""Monta as páginas do livro (livros/dominicas-1-adviento-cuaresma/paginas) a partir de fase2.json."""
 import json, re, statistics as st, sys, unicodedata
 from collections import defaultdict, Counter
 from difflib import SequenceMatcher
@@ -10,7 +10,7 @@ from titulos import DIAS, EPIST, EVANG, MEDIT
 from mao import CAPS, NOTAS
 try: from paginas_mao import PAGINAS, TROCAS
 except ImportError: PAGINAS, TROCAS = {}, {}
-LIVRO = Path(__file__).parent.parent / "livros/ano-cristiano-domingos-1"
+LIVRO = Path(__file__).parent.parent / "livros/dominicas-1-adviento-cuaresma"
 toks, P = json.load(open(W / "fase2.json"))
 V = json.loads((W / "vg/package/vulgate.json").read_text())["booksData"]
 PL = defaultdict(list)
