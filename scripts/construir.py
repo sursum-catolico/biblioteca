@@ -2,6 +2,7 @@
 
 Uso:  python scripts/construir.py
 """
+import functools
 import html
 import json
 import os
@@ -15,6 +16,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
+import aprender  # noqa: E402
 import confianca  # noqa: E402
 import trechos  # noqa: E402
 from comum import RAIZ, config, lang_html, livros  # noqa: E402
@@ -163,6 +165,11 @@ def construir_livro(pasta, meta, cfg, repo):
             "status": meta["status"], "ano": meta.get("ano"), "descricao": meta.get("descricao", "")}
 
 
+@functools.cache
+def aprendido():
+    return aprender.aprendido()
+
+
 def construir_revisao(pasta, meta, cfg, repo, destino):
     """Imagens das páginas (JPEG leve) + paginas.json + página do revisor."""
     rev = destino / "revisar"
@@ -186,10 +193,15 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
                 p["rotulo"] = f"{p['pdf']}" + ("" if n < 1000 else "bcdefghij"[n % 10 - 1])
     # trechos duvidosos do OCR (confianca.json): prioridade das páginas e destaques no texto
     certeza, fora = confianca.carregar(pasta), intervalo(meta.get("paginas_ignorar"))
+    # páginas em que só o aprender.py mexeu não contam como corrigidas; "e" = erros que se repetem
+    autos, modelo_lingua = aprender.carregar(pasta), aprendido().get(aprender.lingua(meta))
     for p in paginas if certeza else []:
         c = certeza.get(p["n"], {"h": "", "d": []})
-        p.update(d=c["d"], corrigida=p["texto"].strip() != autom[p["n"]] if origem
-                 else c["h"] != confianca.hash_texto(p["texto"]), fora=p["n"] in fora)
+        h = confianca.hash_texto(p["texto"])
+        p.update(d=c["d"], corrigida=h != autos.get(p["n"], {}).get("h") and
+                 (p["texto"].strip() != autom[p["n"]] if origem else c["h"] != h), fora=p["n"] in fora)
+        if modelo_lingua and not p["fora"]:
+            p["e"] = aprender.sugestoes(modelo_lingua, p["texto"])
     (rev / "paginas.json").write_text(json.dumps(paginas, ensure_ascii=False), encoding="utf-8")
     pdf_url = meta.get("pdf_revisao", "")
     if pdf_url == "fonte.pdf":           # a página "Revisar" desenha as imagens direto do PDF

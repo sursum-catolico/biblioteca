@@ -112,6 +112,7 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
         <input id="palavra" aria-label="Como está escrito no original" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
         <button class="btn" id="confirmar">Está certo</button>
       </form>
+      <button class="btn sec" id="sugerida" hidden></button>
     </div>
     <div class="papel"><div class="fundo" id="fundo" aria-hidden="true"></div>
     <textarea id="texto" spellcheck="true" aria-label="Texto da página"></textarea></div>
@@ -173,19 +174,33 @@ const lista = k => { try { return JSON.parse(guarda.get(k)) || []; } catch(e) { 
 // Acha no texto atual as palavras duvidosas do OCR. Uma palavra já corrigida não é mais achada.
 // trecho = [palavra, anterior, seguinte, motivo, x, y, largura, altura] (milésimos da página)
 function localizar(p, texto){
-  if (!p.d || !p.d.length) return [];
-  const vistos = new Set(lista(chave(p.n) + ":ok")), t = [...texto.matchAll(/\S+/g)], res = [];
+  if (!p.d?.length && !p.e?.length) return [];
+  const vistos = new Set(lista(chave(p.n) + ":ok")), t = [...texto.matchAll(/\S+/g)], res = [], conferidas = new Set();
   let de = 0;
-  p.d.forEach((d, id) => {
+  (p.d || []).forEach((d, id) => {
     for (let k = de; k < t.length; k++) {
       if (t[k][0] !== d[0]) continue;
       if ((k ? t[k-1][0] : "") !== d[1] && (k + 1 < t.length ? t[k+1][0] : "") !== d[2]) continue;
       de = k + 1;
       if (!vistos.has(id)) res.push({ id, ini: t[k].index, fim: t[k].index + d[0].length, d });
+      else conferidas.add(t[k].index);
       return;
     }
   });
-  return res;
+  // p.e = [palavra, anterior, seguinte, sugestão]: erros que os revisores já corrigiram em outras páginas
+  de = 0;
+  (p.e || []).forEach(([w, ant, seg, sug]) => {
+    for (let k = de; k < t.length; k++) {
+      if (t[k][0] !== w) continue;
+      if ((k ? t[k-1][0] : "") !== ant && (k + 1 < t.length ? t[k+1][0] : "") !== seg) continue;
+      de = k + 1;
+      const ini = t[k].index, id = `${w} ${ant} ${seg}`, ja = res.find(x => x.ini === ini);
+      if (ja) ja.sug = sug;
+      else if (!vistos.has(id) && !conferidas.has(ini)) res.push({ id, ini, fim: ini + w.length, d: [w, ant, seg, 3, 0, 0, 0, 0], sug });
+      return;
+    }
+  });
+  return res.sort((a, b) => a.ini - b.ini);
 }
 function feita(p){ return p.corrigida || guarda.get(chave(p.n) + ":enviada") || guarda.get(chave(p.n) + ":conferida"); }
 function nivel(p){
@@ -231,9 +246,9 @@ function mapa(){
 // Destaques: uma cópia invisível do texto fica atrás da caixa de edição e só mostra as marcas.
 function destacar(){
   const texto = $("texto").value, p = pag(), fundo = $("fundo");
-  const id = duvidas[duvAtual]?.id;
+  const onde = duvidas[duvAtual]?.ini ?? 0;
   duvidas = localizar(p, texto);
-  duvAtual = duvidas.length ? Math.max(0, duvidas.findIndex(x => x.id >= (id ?? 0))) : -1;
+  duvAtual = duvidas.length ? Math.max(0, duvidas.findIndex(x => x.ini >= onde)) : -1;
   fundo.textContent = "";
   let fim = 0;
   duvidas.forEach((x, k) => {
@@ -253,8 +268,9 @@ function lupa(){
   document.querySelectorAll("#fundo mark").forEach((m, k) => m.classList.toggle("atual", k === duvAtual));
   if (!x) return;
   const [palavra, , , motivo, X, Y, L, A] = x.d;
-  $("conta").textContent = `Trecho ${duvAtual + 1} de ${duvidas.length} · ${motivo === 2 ? "palavra estranha" : "leitura incerta"}`;
+  $("conta").textContent = `Trecho ${duvAtual + 1} de ${duvidas.length} · ${x.sug ? "erro que se repete" : motivo === 2 ? "palavra estranha" : "leitura incerta"}`;
   $("palavra").value = palavra; rotulo();
+  $("sugerida").hidden = !x.sug; $("sugerida").textContent = x.sug ? `Trocar por «${x.sug}»` : "";
   $("duv-ant").disabled = duvAtual === 0; $("duv-prox").disabled = duvAtual === duvidas.length - 1;
   const folha = $("scan").querySelector(".folha");
   $("recorte").hidden = !folha || !L;
@@ -279,6 +295,7 @@ function rotulo(){ $("confirmar").textContent = $("palavra").value.trim() === du
 $("palavra").oninput = rotulo;
 $("duv-ant").onclick = () => { duvAtual--; lupa(); };
 $("duv-prox").onclick = () => { duvAtual++; lupa(); };
+$("sugerida").onclick = () => { $("palavra").value = duvidas[duvAtual].sug; $("form-duv").requestSubmit(); };
 $("form-duv").onsubmit = e => {
   e.preventDefault();
   const x = duvidas[duvAtual], novo = $("palavra").value.trim(), k = chave(pag().n) + ":ok";

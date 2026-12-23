@@ -150,9 +150,13 @@ def gravar(pasta, trechos):
         if t != atual:
             f.write_text(t + "\n", encoding="utf-8")
     novos = {n for n, _, _ in trechos}
+    from aprender import carregar
+    from confianca import hash_texto
+    autos = carregar(pasta)              # páginas mudadas só pelo aprender.py
     for n in antes.keys() - novos:
         f = d / f"{n:04d}.txt"
-        if f.exists() and f.read_text(encoding="utf-8").strip() == antes[n]:
+        if f.exists() and ((t := f.read_text(encoding="utf-8")).strip() == antes[n]
+                           or hash_texto(t) == autos.get(n, {}).get("h")):
             f.unlink()
         elif f.exists():
             print(f"  AVISO: {f} tem correção de revisor, mas a página não existe mais no texto automático")

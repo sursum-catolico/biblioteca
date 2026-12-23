@@ -42,6 +42,14 @@ A correção chega como *pull request*, e você aprova com **Merge** (veja `work
 - Livros importados de um EPUB já pronto (sem escaneamento): ponha o `texto.md` na pasta e rode `python scripts/trechos.py SLUG`,
   que o divide em trechos (`paginas/`) para a revisão. A partir daí, corrija em `paginas/`; `origem.md` é só o texto automático.
 
+### O que o sistema aprende
+
+A cada publicação, `scripts/aprender.py` lê as correções aprovadas e aprende os erros que se repetem
+(«miscricordia», «laprimera»). Nas páginas que ninguém corrigiu ainda, faz sozinho as trocas seguras e
+deixa as outras como sugestão na página **Revisar**. Nunca muda uma página já corrigida.
+O que foi trocado fica em `livros/<livro>/automaticas.json`. Para vetar uma troca errada, desfaça-a numa
+correção comum. `python scripts/aprender.py --medir` mede o acerto.
+
 ## Año Cristiano
 
 Os 12 volumes (`livros/ano-cristiano-*`) são montados por `scripts/importar_ano_cristiano.py` com os textos do
