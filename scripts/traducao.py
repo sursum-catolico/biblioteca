@@ -16,17 +16,25 @@ glossario/memoria/    *.tsv com trechos de traduções LIVRES de outros (de, par
     python scripts/traducao.py dividir SLUG --livro X   original = livro X desta biblioteca
     python scripts/traducao.py contexto SLUG N          tudo o que se deve consultar antes de traduzir o trecho N
     python scripts/traducao.py conferir SLUG            omissões, parágrafos, notas, números e glossário
+    python scripts/traducao.py aprovar SLUG 1-12        aprova esses trechos (ou "todos"), com o texto de agora
+
+Cada trecho está "sem" revisão, "lido" (um voluntário clicou em «Li e está bom») ou "aprovado". Os dois últimos
+valem para o texto exato que foi lido ou aprovado: se ele muda, o trecho volta a precisar de revisão.
+aprovados.json guarda as aprovações. As leituras chegam pelo servidor de correções ao ramo "leituras" do git.
 """
 import argparse
 import csv
+import json
 import math
 import re
+import subprocess
 import sys
 import unicodedata
 from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+from confianca import hash_texto  # noqa: E402
 from comum import LANG_HTML, LIVROS, RAIZ, carregar_yaml, livros  # noqa: E402
 from paginas import intervalo, ler  # noqa: E402
 
@@ -160,7 +168,7 @@ def memoria(de, para, menos=None):
         if not eh_traducao(meta) or lingua(meta["traducao"]["de"]) != de or lingua(meta["idioma"]) != para:
             continue
         traduzidos, orig = dict(ler(pasta)), originais(pasta)
-        ok = set(orig) if meta["status"] == "revisado" else intervalo(meta["traducao"].get("aprovados"))
+        ok = {n for n, e in estados(pasta, lidos={}).items() if e == "aprovado"}
         for n in sorted(ok & orig.keys() & traduzidos.keys()):
             if (pasta.name, n) == menos:
                 continue
@@ -204,6 +212,46 @@ def contexto(slug, n):
     if n - 1 in trad:
         print(f"\n## Tradução do trecho anterior\n{trad[n - 1].strip()}")
     print(f"\n## Original\n{texto}")
+
+
+# ---------- estado de cada trecho ----------
+
+def leituras():
+    """{(livro, trecho, hash do texto)}: o que os voluntários leram e acharam bom (ramo "leituras")."""
+    r = subprocess.run(["git", "-C", str(RAIZ), "ls-tree", "-r", "--name-only", "origin/leituras", "leituras/"],
+                       capture_output=True, text=True)
+    achados = re.findall(r"^leituras/([a-z0-9-]+)/(\d+)/([0-9a-f]{12})-", r.stdout, flags=re.M)
+    return {(l, int(n), h) for l, n, h in achados}
+
+
+def aprovacoes(pasta):
+    f = Path(pasta) / "aprovados.json"
+    return {int(k): h for k, h in json.loads(f.read_text(encoding="utf-8")).items()} if f.exists() else {}
+
+
+def estados(pasta, lidos=None):
+    """{trecho: "sem" | "lido" | "aprovado"} de todos os trechos do original."""
+    lidos = leituras() if lidos is None else lidos
+    ok, trad, out = aprovacoes(pasta), dict(ler(pasta)), {}
+    for n in originais(pasta):
+        h = hash_texto(trad.get(n, ""))
+        vazio = not trad.get(n, "").strip()
+        out[n] = "sem" if vazio else "aprovado" if ok.get(n) == h else "lido" if (Path(pasta).name, n, h) in lidos else "sem"
+    return out
+
+
+def aprovar(slug, quais):
+    pasta, meta = achar(slug)
+    trad, graves = dict(ler(pasta)), {n: a for n, g, a in problemas(pasta, meta) if g}
+    pedidos = set(originais(pasta)) if quais == "todos" else intervalo(quais)
+    ruins = [f"trecho {n}: {graves.get(n, 'não existe')}" for n in sorted(pedidos) if n in graves or n not in trad]
+    if ruins:
+        sys.exit("Nada foi aprovado. Resolva antes:\n" + "\n".join(ruins))
+    ok = aprovacoes(pasta) | {n: hash_texto(trad[n]) for n in pedidos}
+    (pasta / "aprovados.json").write_text(
+        "{\n" + ",\n".join(f'"{n}": "{h}"' for n, h in sorted(ok.items())) + "\n}\n", encoding="utf-8")
+    es = list(estados(pasta).values())
+    print(f"{slug}: {es.count('aprovado')} de {len(es)} trechos aprovados")
 
 
 # ---------- conferir ----------
@@ -277,6 +325,9 @@ def main():
     c.add_argument("slug")
     c.add_argument("n", type=int)
     sub.add_parser("conferir").add_argument("slug")
+    v = sub.add_parser("aprovar")
+    v.add_argument("slug")
+    v.add_argument("quais", nargs="+", help='1-12, 15 ou "todos"')
     a = ap.parse_args()
     if a.cmd == "dividir":
         if bool(a.arquivo) == bool(a.livro):
@@ -284,6 +335,8 @@ def main():
         dividir(a.slug, a.arquivo, a.livro)
     elif a.cmd == "contexto":
         contexto(a.slug, a.n)
+    elif a.cmd == "aprovar":
+        aprovar(a.slug, " ".join(a.quais))
     else:
         sys.exit(1 if conferir(a.slug) else 0)
 

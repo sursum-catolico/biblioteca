@@ -20,13 +20,24 @@ es:
   rotulo: {automatico: automático, corrigido: corregido, revisado: revisado}
   linguas: {fr: francés, pt: portugués, es: español, en: inglés, la: latín, it: italiano, de: alemán}
   traducao_revisada: "Traducción del {lingua} hecha con IA y revisada por {revisor}"
+  traducao_em_revisao: "Traducción del {lingua} hecha con IA, en revisión"
   traducao_sem_revisor: "Traducción del {lingua} hecha con IA, todavía sin revisar"
   status_traducao:
     automatico: Traducción automática — todavía sin revisar
-    corrigido: Traducción corregida — revisión final en curso
+    corrigido: Traducción en revisión
     revisado: Traducción revisada
   rotulo_traducao: traducción propia
   legenda_traducao: Traducida para esta biblioteca con IA, a partir de un original de dominio público
+  traducao_revisada_anonima: "Traducción del {lingua} hecha con IA y revisada"
+  progresso: "{revisados} de {total} pasajes revisados"
+  corrigir_trecho: "Corregir este pasaje"
+  bilingue_dica: "El lápiz ✎ al lado de cada párrafo sirve para corregirlo."
+  porta_ocr: "Comparar con el escaneo"
+  porta_ocr_texto: "Para cualquiera que lea el idioma del libro. Se ve la página antigua al lado del texto y se corrige lo que esté distinto."
+  porta_ocr_lista: "Libros que necesitan ayuda ({n})"
+  porta_trad: "Revisar una traducción"
+  porta_trad_texto: "Para quien lea los dos idiomas. Se ve el original al lado de la traducción: se corrige lo que haga falta o se avisa que está bien."
+  porta_trad_vazia: "Todavía no hay traducciones para revisar."
   bilingue: Original y traducción
   erro_traducao: "¿Encontró un error en la traducción? <a href=\"revisar/\">Corríjalo aquí</a>, comparando con el original. No hace falta registrarse."
   baixar_epub: EPUB (Kindle, Kobo, celular)
@@ -41,8 +52,8 @@ es:
   colaborar_html: |
     <h1>Cómo colaborar</h1>
     <p>Esta biblioteca es gratuita y está hecha entre muchos. Los textos vienen de escaneos antiguos y pasan por OCR, así que siempre hay algo para corregir.</p>
-    <h2>Corregir un error</h2>
-    <p>Abra el libro y haga clic en <b>Ayudar a revisar</b>. Verá la página escaneada junto al texto: corrija lo que esté distinto y haga clic en <b>Enviar corrección</b>. No hace falta registrarse. Cada corrección se revisa antes de entrar al libro.</p>
+    {portas}
+    <p>Cada corrección se revisa antes de entrar al libro. No hace falta registrarse.</p>
     <h2>Revisar un libro entero</h2>
     <p>Los libros marcados como <em>automático</em> o <em>corregido</em> necesitan una lectura atenta, página por página. Si quiere adoptar un libro o un capítulo, <a href="{issues}/new?title=Quiero%20revisar%3A%20">avise cuál</a>, para que dos personas no revisen la misma parte.</p>
     <h2>Sugerir un libro</h2>
@@ -65,13 +76,24 @@ pt:
   rotulo: {automatico: automático, corrigido: corrigido, revisado: revisado}
   linguas: {fr: francês, pt: português, es: espanhol, en: inglês, la: latim, it: italiano, de: alemão}
   traducao_revisada: "Tradução do {lingua} feita com IA e revisada por {revisor}"
+  traducao_em_revisao: "Tradução do {lingua} feita com IA, em revisão"
   traducao_sem_revisor: "Tradução do {lingua} feita com IA, ainda sem revisão"
   status_traducao:
     automatico: Tradução automática — ainda sem revisão
-    corrigido: Tradução corrigida — revisão final em andamento
+    corrigido: Tradução em revisão
     revisado: Tradução revisada
   rotulo_traducao: tradução própria
   legenda_traducao: Traduzida para esta biblioteca com IA, a partir de um original em domínio público
+  traducao_revisada_anonima: "Tradução do {lingua} feita com IA e revisada"
+  progresso: "{revisados} de {total} trechos revisados"
+  corrigir_trecho: "Corrigir este trecho"
+  bilingue_dica: "O lápis ✎ ao lado de cada parágrafo serve para corrigi-lo."
+  porta_ocr: "Comparar com o escaneamento"
+  porta_ocr_texto: "Para qualquer pessoa que leia a língua do livro. A página antiga aparece ao lado do texto, e você corrige o que estiver diferente."
+  porta_ocr_lista: "Livros que precisam de ajuda ({n})"
+  porta_trad: "Revisar uma tradução"
+  porta_trad_texto: "Para quem lê as duas línguas. O original aparece ao lado da tradução: corrija o que for preciso ou avise que está bom."
+  porta_trad_vazia: "Ainda não há traduções para revisar."
   bilingue: Original e tradução
   erro_traducao: "Achou um erro na tradução? <a href=\"revisar/\">Corrija aqui</a>, comparando com o original. Não precisa de cadastro."
   baixar_epub: EPUB (Kindle, Kobo, celular)
@@ -86,8 +108,8 @@ pt:
   colaborar_html: |
     <h1>Como colaborar</h1>
     <p>Esta biblioteca é gratuita e feita a muitas mãos. Os textos vêm de escaneamentos antigos e passam por OCR, então sempre há o que corrigir.</p>
-    <h2>Corrigir um erro</h2>
-    <p>Abra o livro e clique em <b>Ajudar a revisar</b>. Você verá a página escaneada ao lado do texto: corrija o que estiver diferente e clique em <b>Enviar correção</b>. Não precisa de cadastro. Cada correção é conferida antes de entrar no livro.</p>
+    {portas}
+    <p>Cada correção é conferida antes de entrar no livro. Não precisa de cadastro.</p>
     <h2>Revisar um livro inteiro</h2>
     <p>Livros marcados como <em>automático</em> ou <em>corrigido</em> precisam de uma leitura atenta, página por página. Se quiser adotar um livro inteiro ou um capítulo, <a href="{issues}/new?title=Quero%20revisar%3A%20">avise qual</a>, para que duas pessoas não revisem a mesma parte.</p>
     <h2>Sugerir um livro</h2>
@@ -110,13 +132,24 @@ en:
   rotulo: {automatico: automatic, corrigido: corrected, revisado: reviewed}
   linguas: {fr: French, pt: Portuguese, es: Spanish, en: English, la: Latin, it: Italian, de: German}
   traducao_revisada: "Translated from {lingua} with AI and reviewed by {revisor}"
+  traducao_em_revisao: "Translated from {lingua} with AI, under review"
   traducao_sem_revisor: "Translated from {lingua} with AI, not yet reviewed"
   status_traducao:
     automatico: Automatic translation — not yet reviewed
-    corrigido: Corrected translation — final review in progress
+    corrigido: Translation under review
     revisado: Reviewed translation
   rotulo_traducao: our translation
   legenda_traducao: Translated for this library with AI, from a public-domain original
+  traducao_revisada_anonima: "Translated from {lingua} with AI and reviewed"
+  progresso: "{revisados} of {total} passages reviewed"
+  corrigir_trecho: "Fix this passage"
+  bilingue_dica: "Use the pencil ✎ next to a paragraph to correct it."
+  porta_ocr: "Compare with the scan"
+  porta_ocr_texto: "For anyone who reads the language of the book. You see the old page next to the text and correct whatever differs."
+  porta_ocr_lista: "Books that need help ({n})"
+  porta_trad: "Review a translation"
+  porta_trad_texto: "For those who read both languages. You see the original next to the translation: correct what is needed or tell us it is fine."
+  porta_trad_vazia: "There are no translations to review yet."
   bilingue: Original and translation
   erro_traducao: "Found a mistake in the translation? <a href=\"revisar/\">Fix it here</a> by comparing with the original. No account needed."
   baixar_epub: EPUB (Kindle, Kobo, phone)
@@ -131,8 +164,8 @@ en:
   colaborar_html: |
     <h1>How to help</h1>
     <p>This library is free and built by many hands. The texts come from old scans and go through OCR, so there is always something to fix.</p>
-    <h2>Fix a mistake</h2>
-    <p>Open a book and click <b>Help proofread</b>. You will see the scanned page next to the text: correct anything that differs and click <b>Send correction</b>. No account needed. Every correction is checked before it goes into the book.</p>
+    {portas}
+    <p>Every correction is checked before it goes into the book. No account needed.</p>
     <h2>Proofread a whole book</h2>
     <p>Books marked <em>automatic</em> or <em>corrected</em> need a careful page-by-page reading. If you would like to adopt a book or a chapter, <a href="{issues}/new?title=I%20want%20to%20proofread%3A%20">tell us which</a>, so two people don't review the same part.</p>
     <h2>Suggest a book</h2>

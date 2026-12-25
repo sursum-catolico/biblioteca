@@ -63,7 +63,6 @@ daqui preparam, conferem e publicam.
    traducao:
      de: fra                # língua do original
      revisor:               # quem revisou; enquanto vazio, o site diz "ainda sem revisão"
-     aprovados:             # trechos que o revisor aprovou, ex.: 1-12. Entram na memória
      tom: fiel e sóbrio
    ```
 2. `python scripts/traducao.py dividir SLUG original.md` corta o original em trechos (`original/0001.txt`…).
@@ -72,7 +71,13 @@ daqui preparam, conferem e publicam.
    aprovados parecidos e o trecho anterior. A tradução vai em `paginas/NNNN.txt`, com os mesmos parágrafos.
 4. `python scripts/traducao.py conferir SLUG` acusa omissões, parágrafos, notas e números diferentes e termos
    fora do glossário. Ele não julga o sentido: isso é do revisor.
-5. Tire o `publicar: false`. O site ganha a leitura "Original e tradução" e a página **Revisar** com o original ao lado.
+5. Troque por `publicar: revisao`: o livro aparece só em **Cómo colaborar**, para os voluntários revisarem.
+   Cada trecho está *sem revisão*, *lido* (um voluntário clicou em "Li e está bom") ou *aprovado*.
+   As correções chegam como *pull request*, com o tipo (sentido, estilo, termo, doutrina).
+6. Para aprovar: **Actions → Biblioteca → Run workflow**, campo **aprovar**, por exemplo `vida-intelectual 1-12`.
+   A aprovação vale para o texto daquele momento; se ele mudar, aprove de novo. Os trechos aprovados entram na
+   memória, e o livro só vira "revisado" com todos aprovados.
+7. Tire o `publicar:` para pôr o livro no catálogo. O site ganha a leitura "Original e tradução" e a página **Revisar** com o original ao lado.
 
 O glossário é `glossario/termos.yml`. Em `glossario/memoria/*.tsv` vão trechos de traduções **livres** de outros;
 nunca de traduções protegidas, porque o repositório é público.

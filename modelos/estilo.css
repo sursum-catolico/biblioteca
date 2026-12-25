@@ -56,3 +56,16 @@ main.bilingue{max-width:76rem}
 .par>div:first-child{color:var(--suave)}
 .par h1,.par h2,.par h3{font-size:1.2rem;font-weight:normal;color:var(--acento);margin:1.5rem 0 .3rem}
 @media(max-width:640px){.par{grid-template-columns:1fr;gap:.5rem;border-bottom:1px solid var(--linha);padding:.9rem 0}.par>div:first-child{font-size:.92em}.par p{text-align:left}}
+.par{position:relative;padding-right:1.9rem}
+.par .corrigir{position:absolute;right:0;top:.55rem;text-decoration:none;font-size:1rem;padding:.1rem .35rem;color:var(--suave)}
+.par .corrigir:hover,.par .corrigir:focus{color:var(--acento)}
+.progresso{color:var(--suave);font:500 .85rem system-ui,sans-serif}
+.portas{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0}
+.portas section{border:1px solid var(--linha);border-top:4px solid var(--ouro);border-radius:4px;background:#fff;padding:1rem 1.1rem}
+.portas h2{font-weight:normal;font-size:1.25rem;color:var(--acento);margin:0 0 .4rem}
+.portas h3{font:600 .85rem system-ui,sans-serif;margin:1rem 0 .3rem}
+.portas p{margin:0 0 .7rem;font-size:.97rem}
+.portas ul{margin:.4rem 0 0;padding-left:1.1rem;font-size:.95rem}
+.portas small,.portas .vazio{color:var(--suave)}
+.portas summary{cursor:pointer;color:var(--acento)}
+@media(max-width:640px){.portas{grid-template-columns:1fr}}

@@ -10,6 +10,10 @@ on:
         description: "Slug de um livro para refazer o OCR do zero (opcional)"
         required: false
         default: ""
+      aprovar:
+        description: "Aprovar trechos de uma tradução: pasta e trechos, ex.: vida-intelectual 1-12 (opcional)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -44,6 +48,12 @@ jobs:
             tesseract-ocr-lat tesseract-ocr-ita tesseract-ocr-fra tesseract-ocr-deu
           pip install -q pyyaml weasyprint pillow
 
+      - name: Aprovar trechos de uma tradução
+        if: inputs.aprovar != ''
+        env:
+          APROVAR: ${{ inputs.aprovar }}
+        run: set -f; python scripts/traducao.py aprovar -- $APROVAR
+
       - name: OCR dos livros novos
         env:
           REFAZER: ${{ inputs.refazer }}
@@ -70,7 +80,9 @@ jobs:
           fi
 
       - name: Construir o site (EPUB, PDF, páginas)
-        run: python scripts/construir.py
+        run: |
+          git fetch -q origin +leituras:refs/remotes/origin/leituras || true   # leituras dos voluntários
+          python scripts/construir.py
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

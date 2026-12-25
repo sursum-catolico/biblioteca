@@ -87,6 +87,9 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
 .mapa .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.6rem,1fr));gap:.25rem;margin-top:.75rem}
 .mapa .grade button{font:inherit;padding:.4rem 0;border:1px solid transparent;border-radius:3px;background:#f1ece2;color:var(--tinta);cursor:pointer}
 .mapa .grade .alta{background:#f0c9c0;color:#6b1a12}.mapa .grade .media{background:#f7e3b0;color:#5c420a}.mapa .grade .feita{background:#dcebd9;color:#24502a}
+.nivel.lida,.mapa .grade .lida{background:#e3e8f0;color:#2c3e5c}
+.campos select{font:inherit;padding:.5rem .6rem;border:1px solid var(--linha);border-radius:4px;background:#fff;color:var(--tinta);grid-column:1/-1}
+[hidden]{display:none!important}
 .mapa .grade .fora{background:none;color:#9a9087}
 .mapa .grade .aqui{border-color:var(--tinta)}
 .barra .livro{border:0;padding:0}
@@ -132,7 +135,7 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
     <details class="dicas" id="dicas-traducao" hidden>
       <summary>Como revisar a tradução (leia antes da primeira vez)</summary>
       <ul>
-        <li>O original está ao lado. Corrija o que mudar o sentido, faltar, sobrar ou soar mal.</li>
+        <li>O original está ao lado. Corrija o que mudar o sentido, faltar, sobrar ou soar mal. Se estiver tudo bem, clique em <b>Li e está bom</b>.</li>
         <li>Mantenha os mesmos parágrafos do original, na mesma ordem.</li>
         <li>Siga o glossário. Se um termo não couber ali, explique no comentário.</li>
         <li>Não copie de outra tradução publicada: ela pode ter direitos de autor.</li>
@@ -154,6 +157,13 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
       </ul>
     </details>
     <div class="campos">
+      <select id="tipo" aria-label="Tipo de correção" hidden>
+        <option value="">O que você corrigiu? (opcional)</option>
+        <option value="sentido">Sentido: a tradução dizia outra coisa</option>
+        <option value="estilo">Estilo: estava certo, mas soava mal</option>
+        <option value="termo">Termo: palavra técnica ou glossário</option>
+        <option value="doutrina">Doutrina: convém consultar um padre</option>
+      </select>
       <input id="nome" placeholder="Seu nome (opcional, para os créditos)" maxlength="80" autocomplete="name">
       <input id="nota" placeholder="Comentário (opcional)" maxlength="300">
     </div>
@@ -170,7 +180,8 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
 </div>
 
 <details class="mapa" id="mapa" hidden><summary>Mapa do livro: <span id="resumo"></span></summary>
-  <div class="chave"><span class="nivel alta">muitas dúvidas</span><span class="nivel media">algumas</span><span class="nivel">poucas ou nenhuma</span><span class="nivel feita">já corrigida ou conferida</span></div>
+  <div class="chave" id="chave-traducao" hidden><span class="nivel">falta revisar</span><span class="nivel lida">lido por um voluntário</span><span class="nivel feita">aprovado</span></div>
+  <div class="chave" id="chave-ocr"><span class="nivel alta">muitas dúvidas</span><span class="nivel media">algumas</span><span class="nivel">poucas ou nenhuma</span><span class="nivel feita">já corrigida ou conferida</span></div>
   <div class="grade" id="grade"></div>
 </details>
 
@@ -225,16 +236,18 @@ function localizar(p, texto){
   });
   return res.sort((a, b) => a.ini - b.ini);
 }
-function feita(p){ return p.corrigida || guarda.get(chave(p.n) + ":enviada") || guarda.get(chave(p.n) + ":conferida"); }
+function feita(p){ return p.corrigida || (p.estado && p.estado !== "sem") || guarda.get(chave(p.n) + ":enviada") || guarda.get(chave(p.n) + ":conferida"); }
 function nivel(p){
   if (p.fora) return "fora";
+  if (CFG.traducao) return p.estado === "aprovado" ? "feita" : feita(p) ? "lida" : "baixa";
   if (feita(p)) return "feita";
   return p.q >= ALTA ? "alta" : p.q >= MEDIA ? "media" : "baixa";
 }
 // Ordem de navegação: a fila de prioridade só tem páginas do livro ainda não conferidas.
 function ordenar(){
   fila = paginas.map((_, i) => i);
-  if (modo === "prioridade")
+  if (modo === "prioridade" && CFG.traducao) fila = fila.filter(i => !feita(paginas[i]));
+  else if (modo === "prioridade")
     fila = fila.filter(i => paginas[i].q > 0 && !["fora", "feita"].includes(nivel(paginas[i])))
                .sort((a, b) => paginas[b].q - paginas[a].q || a - b);
 }
@@ -254,16 +267,16 @@ function cabecalho(){
   $("total").textContent = modo === "prioridade" && k >= 0 ? `${k + 1}ª de ${fila.length}` : `de ${paginas.length}`;
   document.querySelectorAll("#modo button").forEach(b => b.setAttribute("aria-pressed", b.dataset.modo === modo));
   $("nivel").className = "nivel " + nv;
-  $("nivel").textContent = !p.d ? "" : nv === "fora" ? "não entra no livro" : nv === "feita" ? "já corrigida ou conferida"
+  $("nivel").textContent = CFG.traducao ? { feita: "aprovado", lida: "já revisado", baixa: "falta revisar" }[nv] : !p.d ? "" : nv === "fora" ? "não entra no livro" : nv === "feita" ? "já corrigida ou conferida"
     : n ? `${n} ${n === 1 ? "trecho duvidoso" : "trechos duvidosos"}` : "sem trechos duvidosos";
-  $("conferida").hidden = !p.d || p.fora || !!feita(p) || mudou();
+  $("conferida").hidden = CFG.traducao ? !!feita(p) || mudou() : !p.d || p.fora || !!feita(p) || mudou();
 }
 function mapa(){
-  if (!CFG.confianca) return;
-  const c = { alta: 0, media: 0, baixa: 0, feita: 0, fora: 0 };
+  if (!CFG.confianca && !CFG.traducao) return;
+  const c = { lida: 0, alta: 0, media: 0, baixa: 0, feita: 0, fora: 0 };
   $("grade").innerHTML = paginas.map((p, i) => { const nv = nivel(p); c[nv]++;
-    return `<button class="${nv}${i === atual ? " aqui" : ""}" data-i="${i}" title="${p.q} trechos duvidosos">${nome(p)}</button>`; }).join("");
-  $("resumo").textContent = `${c.alta} páginas com muitas dúvidas, ${c.media} com algumas, já vistas: ${c.feita}`;
+    return `<button class="${nv}${i === atual ? " aqui" : ""}" data-i="${i}" title="${CFG.traducao ? "" : p.q + " trechos duvidosos"}">${nome(p)}</button>`; }).join("");
+  $("resumo").textContent = CFG.traducao ? `${c.lida + c.feita} de ${paginas.length} trechos revisados, ${c.feita} aprovados` : `${c.alta} páginas com muitas dúvidas, ${c.media} com algumas, já vistas: ${c.feita}`;
 }
 
 // Destaques: uma cópia invisível do texto fica atrás da caixa de edição e só mostra as marcas.
@@ -333,7 +346,27 @@ $("form-duv").onsubmit = e => {
     ? "Trechos conferidos. Se puder, passe os olhos pelo resto da página e clique em <b>Enviar correção</b>."
     : "Trechos conferidos. Se o resto da página também estiver certo, clique em <b>Conferi, nada a corrigir</b>.");
 };
-$("conferida").onclick = () => { guarda.set(chave(pag().n) + ":conferida", "1"); seguir(); };
+// Tradução: "Li e está bom" avisa o servidor, que conta o trecho como lido.
+async function leitura(){
+  const p = pag();
+  $("conferida").disabled = true;
+  try {
+    const d = CFG.worker ? await mandar({ tipo: "leitura", livro: CFG.slug, pagina: p.n, original: p.texto, texto: p.texto,
+      nome: $("nome").value, nota: $("nota").value, site: $("mel").value, captcha: tokenCaptcha }) : {};
+    if (!d.leitura) throw new Error("o servidor não registrou a leitura");
+    guarda.set(chave(p.n) + ":conferida", "1"); $("nota").value = "";
+    seguir();
+  } catch (e) { aviso("erro", "Não deu para registrar: " + e.message + ". Tente de novo em instantes."); }
+  if (window.turnstile) { turnstile.reset(); tokenCaptcha = ""; }
+  atualizar();
+}
+async function mandar(dados){
+  const r = await fetch(CFG.worker, { method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(dados) });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok || !d.ok) throw new Error(d.erro || `Erro ${r.status}`);
+  return d;
+}
+$("conferida").onclick = () => { if (CFG.traducao) return leitura(); guarda.set(chave(pag().n) + ":conferida", "1"); seguir(); };
 // Depois de enviar ou conferir: vai para a seguinte, sem perder o lugar na fila.
 function seguir(){ const i = vizinha(1); ordenar(); if (existe(i)) { mostrar(i); scrollTo(0, 0); } else { cabecalho(); mapa(); aviso("ok", "Era a última página da lista. Obrigado!"); } }
 document.querySelectorAll("#modo button").forEach(b => b.onclick = () => {
@@ -420,9 +453,12 @@ function imagemPdf(p){
 function mudou(){ return $("texto").value.trim() !== pag().texto.trim(); }
 
 function atualizar(){
+  if (!paginas.length) return;      // o anti-robô pode responder antes de o livro carregar
   const m = mudou();
   $("enviar").disabled = !m || (CFG.turnstile && !tokenCaptcha);
   $("desfazer").disabled = !m;
+  $("conferida").disabled = CFG.traducao && !!(CFG.turnstile && !tokenCaptcha);
+  $("tipo").hidden = !CFG.traducao || !m;
   $("estado").textContent = m ? "Mudanças não enviadas" : "";
   cabecalho();
 }
@@ -460,18 +496,14 @@ $("enviar").onclick = async () => {
   }
   $("enviar").disabled = true; $("estado").textContent = "Enviando…";
   try {
-    const r = await fetch(CFG.worker, {
-      method: "POST", headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({ livro: CFG.slug, pagina: p.n, original: p.texto, texto: $("texto").value,
-        nome: $("nome").value, nota: $("nota").value, site: $("mel").value, captcha: tokenCaptcha })
-    });
-    const d = await r.json().catch(() => ({}));
-    if (!r.ok || !d.ok) throw new Error(d.erro || `Erro ${r.status}`);
+    await mandar({ livro: CFG.slug, pagina: p.n, original: p.texto, texto: $("texto").value,
+      nome: $("nome").value, nota: $("nota").value, classe: $("tipo").value, site: $("mel").value, captcha: tokenCaptcha });
+    $("tipo").value = "";
     guarda.set(chave(p.n) + ":enviada", "1");
     $("selo-enviada").style.display = "inline-block";
     cabecalho(); mapa();
-    aviso("ok", `Obrigado! Sua correção da página ${nome(p)} foi enviada e entra no livro depois de aprovada.
-      <a href="#" id="seguir">Ir para a próxima página →</a>`);
+    aviso("ok", `Obrigado! Sua correção foi enviada e entra no livro depois de aprovada.
+      <a href="#" id="seguir">Continuar →</a>`);
     $("seguir").onclick = e => { e.preventDefault(); seguir(); };
     $("estado").textContent = "";
     if (window.turnstile) { turnstile.reset(); tokenCaptcha = ""; }
@@ -506,7 +538,11 @@ fetch("paginas.json").then(r => r.json()).then(d => {
     $("modo").hidden = $("mapa").hidden = false;
     modo = guarda.get("rev:modo") || "prioridade";
   }
-  if (CFG.traducao) { $("dicas-ocr").hidden = true; $("dicas-traducao").hidden = false; }
+  if (CFG.traducao) { $("dicas-ocr").hidden = true; $("dicas-traducao").hidden = false;
+    $("conferida").textContent = "Li e está bom"; $("modo").hidden = $("mapa").hidden = false;
+    $("chave-ocr").hidden = true; $("chave-traducao").hidden = false;
+    document.querySelector("[data-modo=prioridade]").textContent = "Falta revisar";
+    modo = guarda.get("rev:modo") || "prioridade"; }
   document.body.classList.toggle("sem-scan", !CFG.traducao && !paginas.some(p => p.img || p.pdf));
   ordenar();
   const i = m ? paginas.findIndex(p => p.n === +m[1]) : fila[0] ?? 0;
