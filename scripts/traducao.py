@@ -100,11 +100,13 @@ def blocos_de_texto(texto):
     return res
 
 
-def dividir(slug, arquivo=None, livro=None):
+def dividir(slug, arquivo=None, livro=None, acrescentar=False):
     pasta = LIVROS / slug
     destino = pasta / "original"
-    if destino.exists() and any(destino.glob("*.txt")):
-        sys.exit(f"{destino} já existe. Apague a pasta para dividir de novo (os números dos trechos podem mudar).")
+    antes = len(list(destino.glob("*.txt"))) if destino.exists() else 0
+    if antes and not acrescentar:
+        sys.exit(f"{destino} já existe. Apague a pasta para dividir de novo (os números dos trechos podem mudar), "
+                 "ou use --acrescentar para pôr mais capítulos no fim.")
     if livro:
         import trechos
         from limpar import limpar
@@ -115,7 +117,7 @@ def dividir(slug, arquivo=None, livro=None):
     partes = trechos_de(blocos_de_texto(texto))
     destino.mkdir(parents=True, exist_ok=True)
     (pasta / "paginas").mkdir(exist_ok=True)
-    for n, bs in enumerate(partes, 1):
+    for n, bs in enumerate(partes, antes + 1):
         ps = [p for b in bs for p in b[1:] if p]
         marca = f"<!-- p. {min(ps)}" + (f"-{max(ps)}" if max(ps) > min(ps) else "") + " -->\n" if ps else ""
         (destino / f"{n:04d}.txt").write_text(marca + "\n\n".join(b[0] for b in bs) + "\n", encoding="utf-8")
@@ -324,6 +326,7 @@ def main():
     d.add_argument("slug")
     d.add_argument("arquivo", nargs="?")
     d.add_argument("--livro")
+    d.add_argument("--acrescentar", action="store_true", help="mais capítulos, depois dos trechos que já existem")
     c = sub.add_parser("contexto")
     c.add_argument("slug")
     c.add_argument("n", type=int)
@@ -335,7 +338,7 @@ def main():
     if a.cmd == "dividir":
         if bool(a.arquivo) == bool(a.livro):
             ap.error("diga o arquivo do original ou --livro")
-        dividir(a.slug, a.arquivo, a.livro)
+        dividir(a.slug, a.arquivo, a.livro, a.acrescentar)
     elif a.cmd == "contexto":
         contexto(a.slug, a.n)
     elif a.cmd == "aprovar":
