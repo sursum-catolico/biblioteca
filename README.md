@@ -69,6 +69,7 @@ daqui preparam, conferem e publicam.
    Opcional: o escaneamento do original em `fonte.pdf`, com `<!-- p. N -->` no texto onde muda a página.
 3. `python scripts/traducao.py contexto SLUG N` mostra o que consultar antes de traduzir: glossário, trechos
    aprovados parecidos e o trecho anterior. A tradução vai em `paginas/NNNN.txt`, com os mesmos parágrafos.
+   Nota nossa: `^[… (Nota de esta edición.)]`.
 4. `python scripts/traducao.py conferir SLUG` acusa omissões, parágrafos, notas e números diferentes e termos
    fora do glossário. Ele não julga o sentido: isso é do revisor.
 5. Troque por `publicar: revisao`: o livro aparece só em **Cómo colaborar**, para os voluntários revisarem.

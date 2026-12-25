@@ -1,0 +1,14 @@
+titulo: La vida intelectual
+autor: A.-D. Sertillanges, O.P.
+autor_falecimento: 1948
+ano: 1921
+edicao_origem: "Original: La vie intellectuelle, París, Éditions de la Revue des Jeunes, 1921"
+idioma: spa
+status: automatico        # calculado pelos trechos aprovados
+publicar: revisao         # só em "Cómo colaborar"; tirar quando estiver pronto para o catálogo
+fonte_url: https://archive.org/download/lavieintellectue00sert/lavieintellectue00sert.pdf
+descricao: "El espíritu, las condiciones y los métodos del trabajo intelectual, según santo Tomás de Aquino. Traducción nueva, hecha directamente del francés de 1921. Por ahora: prólogo y capítulo I."
+traducao:
+  de: fra
+  revisor:
+  tom: sobrio y vigoroso, frase breve; trata al lector de usted; español rioplatense culto, sin voseo

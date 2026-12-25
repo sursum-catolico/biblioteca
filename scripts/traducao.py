@@ -40,6 +40,8 @@ from paginas import intervalo, ler  # noqa: E402
 
 GLOSSARIO = RAIZ / "glossario"
 TAMANHO = 1800                       # letras por trecho, mais ou menos
+# nota acrescentada por nós: ^[… (Nota de esta edición.)]
+NOTA_NOSSA = re.compile(r"\((?:Nota de esta edición|Nota desta edição|Editor's note)\.?\)\]")
 PAGINA = re.compile(r"<!--\s*p\.\s*(\d+)(?:-(\d+))?\s*-->[ \t]*\n?")
 
 
@@ -280,8 +282,9 @@ def problemas(pasta, meta):
         elif [re.match(r"#*", x)[0] for x in a] != [re.match(r"#*", x)[0] for x in b]:
             out.append((n, True, "títulos em lugares diferentes"))
         ta, tb = "\n".join(a), "\n".join(b)
-        if ta.count("^[") != tb.count("^["):
-            out.append((n, True, f"{ta.count('^[')} notas no original, {tb.count('^[')} na tradução"))
+        notas = ta.count("^["), tb.count("^[") - len(NOTA_NOSSA.findall(tb))
+        if notas[0] != notas[1]:
+            out.append((n, True, f"{notas[0]} notas no original, {notas[1]} na tradução"))
         na, nb = (Counter(re.findall(r"\d+", t)) for t in (ta, tb))
         if na != nb:
             out.append((n, False, "números diferentes: " + ", ".join(sorted((na - nb) + (nb - na)))))

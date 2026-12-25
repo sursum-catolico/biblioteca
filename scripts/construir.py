@@ -250,7 +250,11 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
     with tempfile.TemporaryDirectory() as tmp:
         # livro montado de outro texto: sem PDF aqui (pdf_revisao aponta para o PDF de outro site nosso)
         origem = trechos.ler_origem(pasta)
-        pdf = None if origem else obter_pdf(pasta, meta, tmp)
+        try:
+            pdf = None if origem else obter_pdf(pasta, meta, tmp)
+        except OSError as erro:            # o site do escaneamento não respondeu: sai sem as imagens desta vez
+            print(f"::warning::{pasta.name}: não deu para baixar o escaneamento ({erro})")
+            pdf = None
         rev.mkdir(parents=True, exist_ok=True)
         imagens = renderizar(pdf, rev / "img", meta, dpi=110, formato="jpg", largura_max=900) if pdf else []
     paginas = [{"n": n, "texto": t, "img": f"img/{n:04d}.jpg" if n <= len(imagens) else None}

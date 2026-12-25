@@ -58,3 +58,33 @@
   pt: recolhimento
   evitar: {es: [concentración], pt: [concentração]}
   situacao: proposto
+- fr: consacré
+  es: consagrado
+  pt: consagrado
+  nota: Em Sertillanges, o intelectual entregue a Deus e à verdade. Não quer dizer "de renome".
+  fonte: La vie intellectuelle, cap. I
+  situacao: proposto
+- fr: [isolé, isolement]
+  es: [aislado, aislamiento]
+  pt: [isolado, isolamento]
+  nota: Sertillanges opõe o isolamento, que esteriliza, à solidão (solitude), que vivifica.
+  fonte: La vie intellectuelle, cap. I, II
+  situacao: proposto
+- fr: solitude
+  es: soledad
+  pt: solidão
+  situacao: proposto
+- fr: appel
+  es: llamado
+  pt: chamado
+  evitar: {es: [llamamiento], pt: [chamamento]}
+  nota: Na Argentina, "llamado"; na Espanha seria "llamada".
+  situacao: proposto
+- lat: verbum
+  grc: λόγος
+  fr: verbe
+  es: verbo
+  pt: verbo
+  evitar: {es: [palabra], pt: [palavra]}
+  nota: O verbo mental, conceito que o intelecto forma; com maiúscula, o Verbo divino.
+  situacao: proposto
