@@ -86,7 +86,11 @@ def processar(pasta, meta, refazer=False):
     if tem_paginas(pasta) and not refazer:
         return False
     with tempfile.TemporaryDirectory() as tmp:
-        resultados = reconhecer(pasta, meta, tmp)
+        try:
+            resultados = reconhecer(pasta, meta, tmp)
+        except OSError as erro:            # link fora do ar: os outros livros e o site seguem
+            print(f"::warning::{pasta.name}: não deu para baixar o PDF ({erro}); tento na próxima publicação")
+            return False
     if resultados is None:
         if not (pasta / "texto.md").exists():
             print(f"- {pasta.name}: sem fonte.pdf nem fonte_url, pulando")
