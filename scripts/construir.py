@@ -18,6 +18,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).parent))
 import aprender  # noqa: E402
 import confianca  # noqa: E402
+import traducao  # noqa: E402
 import trechos  # noqa: E402
 from comum import RAIZ, config, lang_html, livros  # noqa: E402
 from limpar import limpar  # noqa: E402
@@ -85,8 +86,13 @@ def previa(titulo, descricao, url, imagem, tipo="website", locale="es"):
             f'<meta name="twitter:card" content="summary_large_image">')
 
 
-def ficha(meta):
+def ficha(meta, t=None):
     partes = [meta.get("edicao_origem"), meta.get("tradutor") and f"Trad. {meta['tradutor']}"]
+    if traducao.eh_traducao(meta) and t:
+        tr = meta["traducao"]
+        lingua = t["linguas"].get(traducao.lingua(tr["de"]), tr["de"])
+        partes.append(t["traducao_revisada" if tr.get("revisor") else "traducao_sem_revisor"]
+                      .format(lingua=lingua, revisor=tr.get("revisor", "")))
     return " · ".join(p for p in partes if p)
 
 
@@ -103,7 +109,8 @@ def construir_livro(pasta, meta, cfg, repo):
     if revisavel:
         # o livro é montado a partir das páginas revisadas
         texto = destino / f"{slug}.md"
-        texto.write_text(trechos.montar(pasta, meta) if (pasta / "origem.md").exists()
+        texto.write_text(montar_traducao(pasta) if traducao.eh_traducao(meta)
+                         else trechos.montar(pasta, meta) if (pasta / "origem.md").exists()
                          else limpar(ler(pasta), meta), encoding="utf-8")
         construir_revisao(pasta, meta, cfg, repo, destino)
     else:
@@ -111,10 +118,14 @@ def construir_livro(pasta, meta, cfg, repo):
     titulo, autor, lang = meta.get("titulo", slug), meta.get("autor", ""), lang_html(meta)
     i = ui(cfg, lang)
     t = TEXTOS[i]
+    trad = traducao.eh_traducao(meta)
+    status_texto = t["status_traducao" if trad else "status"].get(meta["status"], meta["status"])
+    if trad:
+        construir_bilingue(pasta, meta, cfg, i, destino)
 
     with tempfile.NamedTemporaryFile("w", suffix=".yml", delete=False, encoding="utf-8") as f:
         yaml.safe_dump({"title": titulo, "author": autor, "lang": lang,
-                        "rights": "Domínio público", "publisher": t["nome"]},
+                        "rights": meta.get("direitos") or ("Original em domínio público" if trad else "Domínio público"), "publisher": t["nome"]},
                        f, allow_unicode=True)
         metafile = f.name
 
@@ -128,8 +139,8 @@ def construir_livro(pasta, meta, cfg, repo):
         if repo else "#")
     if revisavel:
         erro_url = "revisar/"
-    variaveis = {"slug": slug, "ficha": ficha(meta), "status": meta["status"],
-                 "status_texto": t["status"].get(meta["status"], meta["status"]),
+    variaveis = {"slug": slug, "ficha": ficha(meta, t), "status": meta["status"],
+                 "status_texto": status_texto, "bilingue": t["bilingue"] if trad else "",
                  "descricao": meta.get("descricao", ""), "fonte_url": meta.get("fonte_url", ""),
                  "revisar": "1" if revisavel else "",
                  "topo": topo(cfg, i, "../"),
@@ -140,7 +151,7 @@ def construir_livro(pasta, meta, cfg, repo):
                  "meta_descricao": html.escape(t["meta_livro"].format(titulo=titulo, autor=autor)),
                  "baixar_epub": t["baixar_epub"], "baixar_pdf": t["baixar_pdf"],
                  "baixar_md": t["baixar_md"], "ajudar": t["ajudar"], "original": t["original"],
-                 "erro": t["erro_revisar" if meta.get("pdf_revisao") or not (pasta / "origem.md").exists()
+                 "erro": t["erro_traducao"] if trad and revisavel else t["erro_revisar" if meta.get("pdf_revisao") or not (pasta / "origem.md").exists()
                            else "erro_revisar_texto"] if revisavel else
                          t["erro_aviso"].format(url=html.escape(erro_url))}
     vs = [a for k, v in variaveis.items() if v for a in ("-V", f"{k}={v}")]
@@ -153,7 +164,7 @@ def construir_livro(pasta, meta, cfg, repo):
                            capture_output=True, text=True, check=True).stdout
     e = html.escape
     pagina = (f'<html lang="{lang}"><body><section class="rosto"><h1>{e(titulo)}</h1>'
-              f'<p class="autor">{e(autor)}</p><p class="ficha">{e(ficha(meta))}<br>'
+              f'<p class="autor">{e(autor)}</p><p class="ficha">{e(ficha(meta, t))}<br>'
               f'{e(t["nome"])}</p></section>{corpo}</body></html>')
     HTML(string=pagina).write_pdf(destino / f"{slug}.pdf",
                                   stylesheets=[CSS(filename=str(MODELOS / "pdf.css"))])
@@ -162,7 +173,49 @@ def construir_livro(pasta, meta, cfg, repo):
         shutil.copy(texto, destino / f"{slug}.md")
     os.unlink(metafile)
     return {"slug": slug, "titulo": titulo, "autor": autor, "idioma": lang,
-            "status": meta["status"], "ano": meta.get("ano"), "descricao": meta.get("descricao", "")}
+            "status": meta["status"], "ano": meta.get("ano"), "traducao": trad, "descricao": meta.get("descricao", "")}
+
+
+def montar_traducao(pasta):
+    """O livro traduzido: cada trecho começa e termina em fim de parágrafo, então basta juntar."""
+    from limpar import montar_prontas
+    pags = [(n, t) for n, t in ler(pasta) if t.strip()]
+    return montar_prontas(pags, {n for n, _ in pags})
+
+
+def construir_bilingue(pasta, meta, cfg, i, destino):
+    """Leitura lado a lado: original e tradução, parágrafo por parágrafo."""
+    e, t, trad = html.escape, TEXTOS[i], dict(ler(pasta))
+    de, para = traducao.lingua(meta["traducao"]["de"]), lang_html(meta)
+    pares = []
+    for n, (orig, _, _) in traducao.originais(pasta).items():
+        if not trad.get(n, "").strip():
+            continue
+        a, b = traducao.paragrafos(orig), traducao.paragrafos(trad[n])
+        # se os parágrafos não batem, o trecho inteiro vira uma linha só
+        pares += zip(a, b) if len(a) == len(b) else [("\n\n".join(a), "\n\n".join(b))]
+    # tudo num pandoc só, com uma marca entre as células
+    marca = "\n\nCELULACELULA\n\n"
+    corpo = subprocess.run(["pandoc", "-f", "markdown-smart-auto_identifiers", "-t", "html"], check=True, capture_output=True, text=True,
+                           input=marca.join(x for p in pares for x in p)).stdout
+    corpo, _, notas = corpo.partition('<section id="footnotes"')
+    if not notas:
+        corpo, _, notas = corpo.partition('<section class="footnotes')
+        abre = '<section class="footnotes'
+    else:
+        abre = '<section id="footnotes"'
+    cel = corpo.split("<p>CELULACELULA</p>")
+    linhas = "".join(f'<div class="par"><div lang="{de}">{cel[k]}</div><div lang="{para}">{cel[k + 1]}</div></div>'
+                     for k in range(0, len(cel) - 1, 2))
+    titulo = f'{meta.get("titulo")} — {t["bilingue"]}'
+    (destino / "bilingue").mkdir(exist_ok=True)
+    (destino / "bilingue" / "index.html").write_text(
+        f'<!DOCTYPE html><html lang="{i}"><head><meta charset="utf-8">'
+        f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(titulo)}</title>'
+        f'<link rel="stylesheet" href="../../estilo.css"></head><body>{topo(cfg, i, "../../")}'
+        f'<main class="bilingue"><p><a href="../">← {e(meta.get("titulo"))}</a></p>'
+        f'<p class="ficha">{e(ficha(meta, t))}</p>{linhas}{abre + notas if notas else ""}</main></body></html>',
+        encoding="utf-8")
 
 
 @functools.cache
@@ -191,6 +244,8 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
             if meta.get("pdf_revisao"):
                 p["pdf"] = n if n < 1000 else (n - 1000) // 10
                 p["rotulo"] = f"{p['pdf']}" + ("" if n < 1000 else "bcdefghij"[n % 10 - 1])
+    if traducao.eh_traducao(meta):
+        preparar_traducao(pasta, meta, paginas, len(imagens))
     # trechos duvidosos do OCR (confianca.json): prioridade das páginas e destaques no texto
     certeza, fora = confianca.carregar(pasta), intervalo(meta.get("paginas_ignorar"))
     # páginas em que só o aprender.py mexeu não contam como corrigidas; "e" = erros que se repetem
@@ -209,13 +264,27 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
     rc = cfg.get("revisao") or {}
     conf = {"slug": meta["slug"], "titulo": meta.get("titulo", meta["slug"]),
             "worker": rc.get("worker_url", ""), "turnstile": rc.get("turnstile_sitekey", ""),
-            "confianca": bool(certeza), "pdf": pdf_url, "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
+            "confianca": bool(certeza), "traducao": traducao.eh_traducao(meta), "de": traducao.lingua(meta["traducao"]["de"]) if traducao.eh_traducao(meta) else "", "pdf": pdf_url, "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
     modelo = (MODELOS / "revisar.html").read_text(encoding="utf-8")
     (rev / "index.html").write_text(
         modelo.replace("__CONFIG__", json.dumps(conf, ensure_ascii=False))
               .replace("__TITULO__", html.escape(conf["titulo"]))
               .replace("__BIBLIOTECA__", html.escape(conf["biblioteca"])),
         encoding="utf-8")
+
+
+def preparar_traducao(pasta, meta, paginas, imagens):
+    """Página "Revisar" de uma tradução: o original ao lado, com os termos do glossário e os avisos."""
+    de, para = traducao.lingua(meta["traducao"]["de"]), traducao.lingua(meta["idioma"])
+    orig, termos, avisos = traducao.originais(pasta), traducao.glossario(), {}
+    for n, _, aviso in traducao.problemas(pasta, meta):
+        avisos.setdefault(n, []).append(aviso)
+    ok = intervalo(meta["traducao"].get("aprovados"))
+    for p in paginas:
+        texto, a, b = orig.get(p["n"], ("", None, None))
+        p.update(original=texto, img=None, avisos=avisos.get(p["n"], []), aprovado=p["n"] in ok,
+                 termos=[traducao.verbete(t, de, para) for t in traducao.termos_em(texto, de, para, termos)],
+                 scans=[f"img/{k:04d}.jpg" for k in range(a, b + 1) if k <= imagens] if a else [])
 
 
 BUSCA_JS = """<script>
@@ -245,14 +314,16 @@ def construir_catalogo(itens, cfg, repo):
             f'data-busca="{e((x["titulo"] + " " + x["autor"]).lower())}">'
             f'<h2 lang="{e(x["idioma"])}">{e(x["titulo"])}</h2><p>{e(x["autor"])}'
             f'{" · " + str(x["ano"]) if x.get("ano") else ""} · '
-            f'<span class="selo {e(x["status"])}" title="{e(t["status"].get(x["status"], ""))}">'
+            + (f'<span class="selo traducao">{e(t["rotulo_traducao"])}</span> ' if x["traducao"] else "") +
+            f'<span class="selo {e(x["status"])}" title="{e(t["status_traducao" if x["traducao"] else "status"].get(x["status"], ""))}">'
             f'{e(t["rotulo"].get(x["status"], x["status"]))}</span></p></a>'
             for x in itens)
         # legenda dos selos (só os que aparecem), já que o "title" não funciona no celular
-        presentes = [k for k in ("automatico", "corrigido", "revisado") if any(x["status"] == k for x in itens)]
+        presentes = [k for k in ("automatico", "corrigido", "revisado") if any(x["status"] == k and not x["traducao"] for x in itens)]
         legenda = ('<p class="legenda">' + " · ".join(
             f'<span class="selo {k}">{e(t["rotulo"][k])}</span> {e(t["status"][k])}' for k in presentes)
-            + '</p>') if presentes else ""
+            + (f' · <span class="selo traducao">{e(t["rotulo_traducao"])}</span> {e(t["legenda_traducao"])}'
+               if any(x["traducao"] for x in itens) else "") + '</p>') if presentes else ""
         filtros = ""
         if len(langs) > 1:
             filtros = ('<div class="filtros"><button class="ativo" data-idioma="">' + e(t["todos"]) + '</button>'
@@ -322,6 +393,9 @@ def main():
         shutil.copy(arq, DIST / arq.name)
     itens = []
     for pasta, meta in livros():
+        if meta.get("publicar") is False:
+            print(f"- {pasta.name}: em preparação (publicar: false), pulando")
+            continue
         if not (pasta / "texto.md").exists() and not tem_paginas(pasta):
             print(f"- {pasta.name}: ainda sem texto (aguardando OCR), pulando")
             continue

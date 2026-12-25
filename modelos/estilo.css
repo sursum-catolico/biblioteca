@@ -48,3 +48,11 @@ main>h2{font-weight:normal;font-size:1.25rem;color:var(--acento);margin:2rem 0 .
 .filtros button{font:500 .85rem system-ui,sans-serif;border:1px solid var(--linha);background:#fff;color:var(--tinta);padding:.35rem .75rem;border-radius:999px;cursor:pointer}
 .filtros button.ativo{background:var(--acento);border-color:var(--acento);color:#fff}
 .legenda{font-size:.85rem;color:#6b6058;line-height:2;margin-top:1.5rem}
+/* traduções próprias */
+.selo.traducao{background:#ece2ee;color:#5a2c63}
+main.bilingue{max-width:76rem}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:0 2.2rem;padding:.55rem 0}
+.par p{margin:0;text-align:justify;hyphens:auto}
+.par>div:first-child{color:var(--suave)}
+.par h1,.par h2,.par h3{font-size:1.2rem;font-weight:normal;color:var(--acento);margin:1.5rem 0 .3rem}
+@media(max-width:640px){.par{grid-template-columns:1fr;gap:.5rem;border-bottom:1px solid var(--linha);padding:.9rem 0}.par>div:first-child{font-size:.92em}.par p{text-align:left}}

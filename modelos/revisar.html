@@ -44,6 +44,17 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
 .sem-scan .mesa{grid-template-columns:minmax(0,48rem);justify-content:center}
 .sem-scan .scan{height:auto;min-height:0;max-height:none;position:static}
 .sem-scan .scan .sem{padding:.7rem .9rem;margin:0}
+/* traduções: o original ao lado */
+.modo[hidden],.nivel:empty{display:none}
+.original{padding:.9rem 1.1rem;font:17px/1.6 "Iowan Old Style",Palatino,Georgia,serif}
+.original p{margin:0 0 1em;white-space:pre-wrap}
+.original h3{font-size:1.1rem;font-weight:normal;color:var(--acento);margin:0 0 .8em}
+.original details{font:.9rem system-ui,sans-serif;border-top:1px solid var(--linha);padding-top:.6rem}
+.termos,.avisos{border:1px solid var(--linha);border-left:4px solid var(--ouro);border-radius:4px;background:#fff;padding:.6rem .8rem;line-height:1.5}
+.avisos{border-left-color:#c8641e}
+.termos ul,.avisos ul{margin:.3rem 0 0;padding-left:1.1rem}
+.termos small{color:var(--suave)}
+.termos[hidden],.avisos[hidden]{display:none}
 /* revisão por prioridade */
 .modo{display:flex;border:1px solid var(--linha);border-radius:4px;overflow:hidden}
 .modo button{font:inherit;padding:.4rem .65rem;border:0;background:#fff;color:var(--tinta);cursor:pointer}
@@ -114,9 +125,21 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
       </form>
       <button class="btn sec" id="sugerida" hidden></button>
     </div>
+    <div class="avisos" id="avisos" hidden></div>
+    <details class="termos" id="termos" hidden></details>
     <div class="papel"><div class="fundo" id="fundo" aria-hidden="true"></div>
     <textarea id="texto" spellcheck="true" aria-label="Texto da página"></textarea></div>
-    <details class="dicas">
+    <details class="dicas" id="dicas-traducao" hidden>
+      <summary>Como revisar a tradução (leia antes da primeira vez)</summary>
+      <ul>
+        <li>O original está ao lado. Corrija o que mudar o sentido, faltar, sobrar ou soar mal.</li>
+        <li>Mantenha os mesmos parágrafos do original, na mesma ordem.</li>
+        <li>Siga o glossário. Se um termo não couber ali, explique no comentário.</li>
+        <li>Não copie de outra tradução publicada: ela pode ter direitos de autor.</li>
+        <li>As notas ficam dentro de <code>^[ ]</code>, no lugar da chamada.</li>
+      </ul>
+    </details>
+    <details class="dicas" id="dicas-ocr">
       <summary>Como revisar (leia antes da primeira vez)</summary>
       <ul>
         <li>Os trechos em amarelo são os que o computador leu com menos certeza. Confira cada um no recorte da imagem: se estiver certo, confirme; se não, escreva como está no original. Pode haver erros fora deles.</li>
@@ -325,7 +348,7 @@ function mostrar(i){
   const p = pag();
   $("num").value = nome(p);
   $("titulo-pag").textContent = p.rotulo?.includes(".") ? `Día ${p.rotulo.split(".")[0]}, trecho ${p.rotulo.split(".")[1]}`
-    : `${p.img || p.pdf ? "Página" : "Trecho"} ${nome(p)}`;
+    : `${CFG.traducao ? "Trecho" : p.img || p.pdf ? "Página" : "Trecho"} ${nome(p)}`;
   if (!$("secao").hidden) $("secao").value = [...$("secao").options].map(o => +o.value).filter(v => v <= atual).pop() ?? "";
   $("scan").classList.remove("zoom");
   folhear(p);
@@ -342,7 +365,28 @@ function mostrar(i){
   else if (seg && seg.pdf) imagemPdf(seg);
 }
 
+function el(nome, texto){ const x = document.createElement(nome); x.textContent = texto; return x; }
+function italicos(b){   // *assim* em itálico
+  const p = el("p", ""); b.split(/\*([^*]+)\*/).forEach((x, k) => p.append(k % 2 ? el("i", x) : x)); return p;
+}
+function mostrarOriginal(p){
+  const o = el("div", ""); o.className = "original"; o.lang = CFG.de;
+  p.original.split(/\n\s*\n/).forEach(b => o.append(/^#/.test(b) ? el("h3", b.replace(/^#+ /, "")) : italicos(b)));
+  if (p.scans.length) {
+    const d = el("details", ""); d.append(el("summary", "Ver a página escaneada"));
+    p.scans.forEach(s => { const i = new Image(); i.loading = "lazy"; i.src = s; i.alt = "Página escaneada do original"; d.append(i); });
+    o.append(d);
+  }
+  $("scan").replaceChildren(o);
+  $("avisos").hidden = !p.avisos.length; $("avisos").replaceChildren(el("b", "Conferir neste trecho:"), el("ul", ""));
+  p.avisos.forEach(a => $("avisos").lastChild.append(el("li", a)));
+  $("termos").hidden = !p.termos.length; $("termos").replaceChildren(el("summary", `Glossário (${p.termos.length})`), el("ul", ""));
+  p.termos.forEach(t => { const li = el("li", `${t.o} → ${t.t} `);
+    li.append(el("small", [t.e && `evitar: ${t.e}`, t.n, t.ok ? "" : "(proposto)"].filter(Boolean).join(". "))); $("termos").lastChild.append(li); });
+}
+
 function folhear(p){
+  if (CFG.traducao) return mostrarOriginal(p);
   $("scan").innerHTML = p.img
     ? `<div class="folha"><img src="${p.img}" alt="Escaneamento da página ${nome(p)}"></div>`
     : `<p class="sem">${!p.pdf ? "Este livro ainda não tem a imagem das páginas. Corrija só o que for claramente erro de leitura." : p.semImagem ? "Não deu para abrir a imagem. Recarregue a página." : "Carregando a imagem…"}</p>`;
@@ -462,7 +506,8 @@ fetch("paginas.json").then(r => r.json()).then(d => {
     $("modo").hidden = $("mapa").hidden = false;
     modo = guarda.get("rev:modo") || "prioridade";
   }
-  document.body.classList.toggle("sem-scan", !paginas.some(p => p.img || p.pdf));
+  if (CFG.traducao) { $("dicas-ocr").hidden = true; $("dicas-traducao").hidden = false; }
+  document.body.classList.toggle("sem-scan", !CFG.traducao && !paginas.some(p => p.img || p.pdf));
   ordenar();
   const i = m ? paginas.findIndex(p => p.n === +m[1]) : fila[0] ?? 0;
   mostrar(i >= 0 ? i : 0);

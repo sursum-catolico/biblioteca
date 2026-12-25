@@ -18,6 +18,17 @@ es:
     corrigido: Texto corregido — revisión final en curso
     revisado: Edición revisada
   rotulo: {automatico: automático, corrigido: corregido, revisado: revisado}
+  linguas: {fr: francés, pt: portugués, es: español, en: inglés, la: latín, it: italiano, de: alemán}
+  traducao_revisada: "Traducción del {lingua} hecha con IA y revisada por {revisor}"
+  traducao_sem_revisor: "Traducción del {lingua} hecha con IA, todavía sin revisar"
+  status_traducao:
+    automatico: Traducción automática — todavía sin revisar
+    corrigido: Traducción corregida — revisión final en curso
+    revisado: Traducción revisada
+  rotulo_traducao: traducción propia
+  legenda_traducao: Traducida para esta biblioteca con IA, a partir de un original de dominio público
+  bilingue: Original y traducción
+  erro_traducao: "¿Encontró un error en la traducción? <a href=\"revisar/\">Corríjalo aquí</a>, comparando con el original. No hace falta registrarse."
   baixar_epub: EPUB (Kindle, Kobo, celular)
   baixar_pdf: PDF
   baixar_md: Texto (Markdown)
@@ -52,6 +63,17 @@ pt:
     corrigido: Texto corrigido — revisão final em andamento
     revisado: Edição revisada
   rotulo: {automatico: automático, corrigido: corrigido, revisado: revisado}
+  linguas: {fr: francês, pt: português, es: espanhol, en: inglês, la: latim, it: italiano, de: alemão}
+  traducao_revisada: "Tradução do {lingua} feita com IA e revisada por {revisor}"
+  traducao_sem_revisor: "Tradução do {lingua} feita com IA, ainda sem revisão"
+  status_traducao:
+    automatico: Tradução automática — ainda sem revisão
+    corrigido: Tradução corrigida — revisão final em andamento
+    revisado: Tradução revisada
+  rotulo_traducao: tradução própria
+  legenda_traducao: Traduzida para esta biblioteca com IA, a partir de um original em domínio público
+  bilingue: Original e tradução
+  erro_traducao: "Achou um erro na tradução? <a href=\"revisar/\">Corrija aqui</a>, comparando com o original. Não precisa de cadastro."
   baixar_epub: EPUB (Kindle, Kobo, celular)
   baixar_pdf: PDF
   baixar_md: Texto (Markdown)
@@ -86,6 +108,17 @@ en:
     corrigido: Corrected text — final review in progress
     revisado: Reviewed edition
   rotulo: {automatico: automatic, corrigido: corrected, revisado: reviewed}
+  linguas: {fr: French, pt: Portuguese, es: Spanish, en: English, la: Latin, it: Italian, de: German}
+  traducao_revisada: "Translated from {lingua} with AI and reviewed by {revisor}"
+  traducao_sem_revisor: "Translated from {lingua} with AI, not yet reviewed"
+  status_traducao:
+    automatico: Automatic translation — not yet reviewed
+    corrigido: Corrected translation — final review in progress
+    revisado: Reviewed translation
+  rotulo_traducao: our translation
+  legenda_traducao: Translated for this library with AI, from a public-domain original
+  bilingue: Original and translation
+  erro_traducao: "Found a mistake in the translation? <a href=\"revisar/\">Fix it here</a> by comparing with the original. No account needed."
   baixar_epub: EPUB (Kindle, Kobo, phone)
   baixar_pdf: PDF
   baixar_md: Text (Markdown)

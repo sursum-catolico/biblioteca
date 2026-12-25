@@ -311,6 +311,8 @@ def modelos(linhas, vistas):
     textos, revisados, das = defaultdict(list), defaultdict(list), defaultdict(list)
     onde = {}
     for pasta, meta in livros():
+        if meta.get("traducao"):           # tradução própria: as correções são de estilo, não de OCR
+            continue
         l = onde[pasta.name] = lingua(meta)
         if l not in DICIONARIOS:
             continue
@@ -339,7 +341,7 @@ def principal():
     total = 0
     for pasta, meta in livros():
         m = ms.get(lingua(meta))
-        if not m or not (pasta / "paginas").is_dir():
+        if not m or meta.get("traducao") or not (pasta / "paginas").is_dir():
             continue
         autos, certeza = carregar(pasta), {} if (pasta / "origem.md").exists() else carregar_confianca(pasta)
         novas = 0

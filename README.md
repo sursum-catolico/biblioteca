@@ -50,6 +50,33 @@ deixa as outras como sugestão na página **Revisar**. Nunca muda uma página j�
 O que foi trocado fica em `livros/<livro>/automaticas.json`. Para vetar uma troca errada, desfaça-a numa
 correção comum. `python scripts/aprender.py --medir` mede o acerto.
 
+## Traduções
+
+Para obras sem tradução livre já publicada. Tudo roda sem API: a tradução é feita num chat, e as ferramentas
+daqui preparam, conferem e publicam.
+
+1. Crie `livros/<slug>/meta.yml` com `publicar: false` (o livro não sai no site enquanto isso) e o bloco:
+
+   ```yaml
+   idioma: spa              # língua da tradução
+   publicar: false
+   traducao:
+     de: fra                # língua do original
+     revisor:               # quem revisou; enquanto vazio, o site diz "ainda sem revisão"
+     aprovados:             # trechos que o revisor aprovou, ex.: 1-12. Entram na memória
+     tom: fiel e sóbrio
+   ```
+2. `python scripts/traducao.py dividir SLUG original.md` corta o original em trechos (`original/0001.txt`…).
+   Opcional: o escaneamento do original em `fonte.pdf`, com `<!-- p. N -->` no texto onde muda a página.
+3. `python scripts/traducao.py contexto SLUG N` mostra o que consultar antes de traduzir: glossário, trechos
+   aprovados parecidos e o trecho anterior. A tradução vai em `paginas/NNNN.txt`, com os mesmos parágrafos.
+4. `python scripts/traducao.py conferir SLUG` acusa omissões, parágrafos, notas e números diferentes e termos
+   fora do glossário. Ele não julga o sentido: isso é do revisor.
+5. Tire o `publicar: false`. O site ganha a leitura "Original e tradução" e a página **Revisar** com o original ao lado.
+
+O glossário é `glossario/termos.yml`. Em `glossario/memoria/*.tsv` vão trechos de traduções **livres** de outros;
+nunca de traduções protegidas, porque o repositório é público.
+
 ## Año Cristiano
 
 Os 12 volumes (`livros/ano-cristiano-*`) são montados por `scripts/importar_ano_cristiano.py` com os textos do

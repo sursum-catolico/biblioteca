@@ -1,0 +1,60 @@
+# Glossário das traduções próprias.
+#
+# lat, fr, es, pt, en   como o termo aparece em cada língua. Serve de origem ou de destino.
+#                       Uma forma ou uma lista. O plural em -s/-es é reconhecido; "virtu*" casa o que começa assim.
+# grc                   o termo grego, para consulta
+# evitar                {es: [...], pt: [...]}: traduções a não usar
+# nota                  quando vale e quando não
+# fonte                 de onde veio a escolha (tradutor, obra, lugar)
+# situacao              proposto | aprovado (só o Fernando aprova)
+#
+# Referência principal: Suma teológica, trad. Hilario Abad de Aparicio (1880-1883), conferida com o latim.
+# Os verbetes abaixo são só para começar: propostos pelo Claude, ainda não conferidos nessa tradução.
+
+- lat: [habitus, habitu*, habitibus]
+  grc: ἕξις
+  es: hábito
+  pt: hábito
+  evitar: {es: [costumbre], pt: [costume]}
+  nota: Qualidade estável que dispõe a potência a agir bem ou mal. "Costume" traduz consuetudo.
+  situacao: proposto
+- lat: [studiositas, studiositat*]
+  fr: studiosité
+  es: estudiosidad
+  pt: estudiosidade
+  nota: Virtude que modera o desejo de saber (II-II, q. 166). O vício oposto é a curiosidade.
+  situacao: proposto
+- lat: [curiositas, curiositat*]
+  fr: curiosité
+  es: curiosidad
+  pt: curiosidade
+  nota: No sentido moral, vício oposto à estudiosidade (II-II, q. 167).
+  situacao: proposto
+- lat: [caritas, caritat*, charitas, charitat*]
+  grc: ἀγάπη
+  fr: charité
+  es: caridad
+  pt: caridade
+  evitar: {es: [beneficencia], pt: [beneficência]}
+  nota: Virtude teologal.
+  situacao: proposto
+- lat: [intellectus, intellectu*]
+  grc: νοῦς
+  fr: [intellect, intelligence]
+  es: [entendimiento, intelecto, inteligencia]
+  pt: [intelecto, entendimento, inteligência]
+  nota: Como potência da alma, "entendimiento" / "intelecto". Como hábito dos princípios, "inteligência".
+  situacao: proposto
+- lat: [prudentia*]
+  grc: φρόνησις
+  fr: prudence
+  es: prudencia
+  pt: prudência
+  evitar: {es: [cautela], pt: [cautela]}
+  nota: Virtude cardeal, reta razão do agir.
+  situacao: proposto
+- fr: recueillement
+  es: recogimiento
+  pt: recolhimento
+  evitar: {es: [concentración], pt: [concentração]}
+  situacao: proposto
