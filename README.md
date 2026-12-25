@@ -91,6 +91,15 @@ corrigido (`fiel/`) quando existe, senão o OCR. As páginas daqui (`paginas/`) 
 publicação, sem perder as correções feitas na página **Revisar** (ver `scripts/trechos.py`). Essas correções não vão sozinhas para o podcast.
 Os títulos dos dias ficam em `scripts/ano-cristiano-titulos.yml`.
 
+## Programa de OCR no navegador
+
+`https://sursum-catolico.github.io/biblioteca/ocr/` (fora do menu). Quem abre solta os PDFs, o programa lê e corrige
+no próprio computador da pessoa, e as dúvidas são revisadas com a imagem ao lado do texto. Os PDFs não são enviados ao site.
+Em **Baixar → Pasta para a Biblioteca** sai um .zip: descompacte e ponha a pasta em `livros/`.
+
+O código está em `modelos/ocr/`. A cada publicação, `scripts/programa_ocr.py` junta a ele o vocabulário dos livros e as
+correções aprovadas. `frequencias.json.gz` vem do projeto [wordfreq](https://github.com/rspeer/wordfreq) (dados CC BY-SA 4.0).
+
 ## Refazer o OCR de um livro
 
 Vá em **Actions → Biblioteca → Run workflow** e escreva o nome da pasta do livro. Isso **apaga as páginas revisadas** e refaz tudo do zero,

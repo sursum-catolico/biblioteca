@@ -18,6 +18,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).parent))
 import aprender  # noqa: E402
 import confianca  # noqa: E402
+import programa_ocr  # noqa: E402
 import traducao  # noqa: E402
 import trechos  # noqa: E402
 from comum import RAIZ, config, lang_html, livros  # noqa: E402
@@ -462,6 +463,10 @@ def main():
         itens.append(construir_livro(pasta, meta, cfg, repo))
     construir_catalogo(itens, cfg, repo)
     construir_sitemap(itens, cfg, repo)
+    try:
+        programa_ocr.construir(DIST / "ocr" / "index.html")
+    except Exception as erro:              # o programa de OCR nunca impede a publicação dos livros
+        print(f"::warning::programa de OCR: não saiu desta vez ({erro!r})")
     (DIST / ".nojekyll").touch()
     print(f"Site gerado em dist/ com {len(itens)} livro(s).")
 
