@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OCR de Livros</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--papel:#fbf8f2;--folha:#fff;--tinta:#2a2420;--suave:#6b6058;--linha:#dcd2c2;--acento:#7a1f1f;--marca:#fbe6a2;--aqui:#f3b27a;--caixa:#c8641e;--ok:#dcebd9;--okt:#24502a;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+[hidden]{display:none!important}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--linha);background:var(--folha);border-radius:5px;padding:.55rem .9rem;min-height:42px}
+button:hover:not(:disabled){border-color:var(--acento)}
+button:disabled{opacity:.45;cursor:default}
+button.p{background:var(--acento);border-color:var(--acento);color:#fff;font-weight:600}
+button.liso{border-color:transparent;background:none;color:var(--acento)}
+:focus-visible{outline:2px solid var(--caixa);outline-offset:1px}
+input:not([type=checkbox]):not([type=file]),select{border:1px solid var(--linha);background:var(--folha);border-radius:5px;padding:.5rem .65rem;min-height:42px}
+main{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+h1{font:normal 2rem/1.15 var(--serif);margin:0 0 1rem}
+h2{font:normal 1.35rem/1.25 var(--serif);margin:0}
+.soltar{display:grid;place-items:center;text-align:center;gap:.5rem;border:2px dashed #bcae98;border-radius:8px;background:var(--folha);padding:2.6rem 1rem;cursor:pointer}
+.soltar.sobre{border-color:var(--acento);background:#f8ece4}
+.soltar b{font:normal 1.4rem var(--serif)}
+.soltar span,.fraco{color:var(--suave);font-size:.92rem}
+.livro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 1rem;align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--linha)}
+.livro .est{color:var(--suave);font-size:.95rem}
+.livro .ac{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:flex-end}
+.livro .barra{grid-column:1/-1;height:8px;border-radius:4px;background:#ebe3d5;overflow:hidden}
+.livro .barra i{display:block;height:100%;background:var(--acento);transition:width .4s}
+.erro{color:#8f1d1d}
+dialog{border:1px solid var(--linha);border-radius:8px;background:var(--papel);color:inherit;padding:1.4rem;width:min(34rem,94vw);max-height:92vh;overflow:auto}
+dialog::backdrop{background:rgba(42,36,32,.45)}
+dialog .c{display:grid;gap:.3rem;margin:.9rem 0}
+dialog .ck{display:flex;gap:.6rem;align-items:flex-start;margin:.8rem 0}
+dialog .ck input{width:20px;height:20px;flex:none;margin-top:.15rem}
+dialog .fim{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+.lista{display:grid;gap:.5rem;margin-top:1rem}.lista button{text-align:left;padding:.7rem .9rem}.lista small{display:block;color:var(--suave)}
+/* revisão */
+#rev{display:flex;flex-direction:column;height:100dvh}
+.topo{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;padding:.55rem 1rem;border-bottom:1px solid var(--linha)}
+.topo .t{flex:1 1 10rem;font:1.1rem var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.modo{display:flex}.modo button{border-radius:0;margin-left:-1px}.modo button:first-child{border-radius:5px 0 0 5px}.modo button:last-child{border-radius:0 5px 5px 0}
+.modo button[aria-pressed=true]{background:var(--acento);border-color:var(--acento);color:#fff}
+.nav{display:flex;gap:.35rem;align-items:center}.nav input{width:4.4rem;text-align:center}
+.mesa{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:0}
+.scan{overflow:auto;background:#e9e2d6;border-right:1px solid var(--linha);padding:.6rem}
+.folha{position:relative;margin:0 auto;background:#fff}.folha img{display:block;width:100%}
+.folha i{position:absolute;border:2px solid var(--caixa);background:rgba(243,178,122,.28);border-radius:3px;pointer-events:none}
+.lado{overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:.9rem}
+.lupa{background:var(--folha);border:1px solid var(--linha);border-radius:8px;padding:.9rem;display:grid;gap:.65rem;position:sticky;top:0;z-index:2;box-shadow:0 3px 10px rgba(42,36,32,.09)}
+.linha{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.lupa .conta{flex:1;color:var(--suave);font-size:.92rem}
+.recorte{position:relative;overflow:hidden;background:#f4f0e8;border-radius:4px;height:110px}
+.recorte img{position:absolute;max-width:none}.recorte i{position:absolute;border-bottom:3px solid var(--caixa)}
+.lupa input{flex:1 1 9rem;font:1.35rem var(--serif)!important}
+.sug button{font:1.1rem var(--serif);background:#fdf5df}
+.papel{position:relative;background:var(--folha);border-radius:5px;flex:none}
+.papel textarea,.fundo{display:block;width:100%;margin:0;padding:1rem;border:1px solid var(--linha);border-radius:5px;font:18px/1.6 var(--serif);white-space:pre-wrap;overflow-wrap:break-word;letter-spacing:normal}
+.papel textarea{position:relative;background:transparent;resize:none;overflow:hidden}
+.fundo{position:absolute;inset:0;border-color:transparent;color:transparent;pointer-events:none}
+.fundo mark{color:transparent;background:var(--marca);border-radius:2px}.fundo mark.a{background:var(--aqui);box-shadow:0 0 0 2px var(--caixa)}
+.papel.fora textarea{color:#a39a8f;text-decoration:line-through}
+.aviso{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);background:var(--tinta);color:#fff;border-radius:7px;padding:.7rem 1rem;display:flex;gap:.8rem;align-items:center;z-index:9;max-width:94vw}
+.aviso button{background:#fff;color:var(--tinta);min-height:36px;padding:.35rem .7rem;flex:none}
+.fimrev{background:var(--ok);color:var(--okt);border-radius:8px;padding:1.1rem}
+.troca{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem .8rem;align-items:center;background:var(--folha);border:1px solid var(--linha);border-radius:6px;padding:.6rem .8rem}
+.troca.aqui{border-color:var(--caixa);box-shadow:0 0 0 1px var(--caixa)}
+.troca span{font:1.15rem var(--serif);cursor:pointer}
+@media(max-width:820px){#rev{height:auto;min-height:100dvh}.mesa{display:block}.scan{height:36vh;border-right:0;border-bottom:1px solid var(--linha);position:sticky;top:0;z-index:3}.lupa{position:static}.lado{overflow:visible}.livro{grid-template-columns:minmax(0,1fr)}.livro .ac{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main id="ini">
+  <h1>OCR de Livros</h1>
+  <label class="soltar" id="soltar"><b>Solte os PDFs aqui</b><span>ou clique para escolher. Pode pôr vários de uma vez.</span><input type="file" id="arq" accept="application/pdf,.pdf" multiple hidden></label>
+  <p class="fraco" id="geral">Os livros ficam só neste navegador; nada é enviado. Na primeira vez é preciso internet para baixar os idiomas. Enquanto lê, deixe esta aba aberta e o computador ligado.</p>
+  <div id="livros"></div>
+  <p><button class="liso" id="abrir-copia">Abrir uma cópia de segurança</button><input type="file" id="arq-copia" accept=".zip" hidden></p>
+</main>
+
+<section id="rev" hidden>
+  <div class="topo">
+    <button id="voltar">← Livros</button><div class="t" id="r-tit"></div>
+    <div class="modo" id="modo"><button data-m="duv">Dúvidas</button><button data-m="pag">Página por página</button><button data-m="auto">Trocas automáticas</button></div>
+    <div class="nav"><button id="ant" aria-label="Página anterior">‹</button><input id="num" inputmode="numeric" aria-label="Página"><span id="tot"></span><button id="prox" aria-label="Próxima página">›</button></div>
+    <button id="lente" aria-label="Aumentar a imagem">Zoom</button><button id="baixar-r">Baixar</button>
+  </div>
+  <div class="mesa"><div class="scan" id="scan"></div>
+  <div class="lado" id="lado">
+    <div class="fimrev" id="fimrev" hidden></div>
+    <div class="lupa" id="lupa" hidden>
+      <div class="linha"><span class="conta" id="conta"></span><button id="desfaz">Desfazer</button><button id="d-ant" aria-label="Dúvida anterior">‹</button><button id="d-prox" aria-label="Pular para a próxima dúvida">›</button></div>
+      <div class="recorte" id="recorte"></div>
+      <form class="linha" id="form"><input id="pal" aria-label="Como está escrito no original" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"><button class="p" id="conf">Está certo</button><button type="button" id="apaga">Apagar</button></form>
+      <div class="linha sug" id="sug"></div>
+    </div>
+    <div id="autos" class="lado" style="padding:0;overflow:visible" hidden></div>
+    <div class="linha" id="acoes"><strong id="r-pag" style="flex:1"></strong><button id="titulo">Marcar como título</button><button id="fora"></button></div>
+    <div class="papel" id="papel"><div class="fundo" id="fundo" aria-hidden="true"></div><textarea id="texto" spellcheck="false" aria-label="Texto da página"></textarea></div>
+    <p class="fraco" id="dica">Enter confirma e passa para a próxima dúvida. Não modernize a ortografia: escreva como está na imagem. Pode corrigir direto no texto também; tudo é salvo sozinho.</p>
+  </div></div>
+</section>
+
+<dialog id="d-novo"><form method="dialog"><h2 id="n-tit"></h2>
+  <div class="c"><label for="n-lang">Idioma do livro</label><select id="n-lang"><option value="auto">Descobrir sozinho</option><option value="spa">Espanhol</option><option value="por">Português</option><option value="eng">Inglês</option><option value="fra">Francês</option><option value="ita">Italiano</option><option value="deu">Alemão</option><option value="lat">Latim</option></select></div>
+  <label class="ck"><input type="checkbox" id="n-lat" checked><span>Tem trechos em latim</span></label>
+  <label class="ck"><input type="checkbox" id="n-dupla" checked><span>Ler cada página duas vezes<br><span class="fraco">Demora mais, mas sobra menos para você revisar.</span></span></label>
+  <div class="c"><label for="n-spread">Páginas duplas (duas páginas do livro em cada folha do PDF)</label><select id="n-spread"><option value="auto">Descobrir sozinho</option><option value="sim">Sim, cortar ao meio</option><option value="nao">Não cortar</option></select></div>
+  <div class="fim"><button value="nao" formnovalidate>Cancelar</button><button class="p" value="sim">Começar</button></div></form></dialog>
+<dialog id="d-baixar"><h2>Baixar</h2>
+  <div class="c"><label for="b-tit">Título</label><input id="b-tit"></div><div class="c"><label for="b-aut">Autor</label><input id="b-aut"></div>
+  <p class="fraco" id="b-falta"></p>
+  <div class="lista"><button class="p" data-b="epub">EPUB para o Kindle</button><button data-b="pdf">PDF diagramado (A5)<small>Abre a janela de impressão; escolha “Salvar como PDF”.</small></button><button data-b="txt">Texto (.txt)</button><button data-b="bib">Pasta para a Biblioteca no GitHub (.zip)<small>Páginas, dúvidas e PDF, no formato do repositório.</small></button><button data-b="copia">Cópia de segurança (.zip)<small>Para continuar em outro computador ou guardar.</small></button></div>
+  <div class="fim"><button data-b="fecha">Fechar</button></div></dialog>
+<dialog id="d-apagar"><h2>Apagar este livro?</h2><p>O PDF, o texto e as suas correções saem deste navegador. Não dá para desfazer.</p><div class="fim"><button data-a="nao">Cancelar</button><button class="p" data-a="sim">Apagar</button></div></dialog>
+<div class="aviso" id="aviso" hidden role="status"></div>
+
+<script type="application/octet-stream" id="dados">__DADOS__</script>
+<script>__NUCLEO__</script>
+<script>__APP__</script>
+</body></html>

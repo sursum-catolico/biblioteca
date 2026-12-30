@@ -50,6 +50,39 @@ deixa as outras como sugestão na página **Revisar**. Nunca muda uma página j�
 O que foi trocado fica em `livros/<livro>/automaticas.json`. Para vetar uma troca errada, desfaça-a numa
 correção comum. `python scripts/aprender.py --medir` mede o acerto.
 
+## Traduções
+
+Para obras sem tradução livre já publicada. Tudo roda sem API: a tradução é feita num chat, e as ferramentas
+daqui preparam, conferem e publicam.
+
+1. Crie `livros/<slug>/meta.yml` com `publicar: false` (o livro não sai no site enquanto isso) e o bloco:
+
+   ```yaml
+   idioma: spa              # língua da tradução
+   publicar: false
+   traducao:
+     de: fra                # língua do original
+     revisor:               # quem revisou; enquanto vazio, o site diz "ainda sem revisão"
+     tom: fiel e sóbrio
+   ```
+2. `python scripts/traducao.py dividir SLUG original.md` corta o original em trechos (`original/0001.txt`…).
+   Opcional: o escaneamento do original em `fonte.pdf`, com `<!-- p. N -->` no texto onde muda a página.
+3. `python scripts/traducao.py contexto SLUG N` mostra o que consultar antes de traduzir: glossário, trechos
+   aprovados parecidos e o trecho anterior. A tradução vai em `paginas/NNNN.txt`, com os mesmos parágrafos.
+   Nota nossa: `^[… (Nota de esta edición.)]`.
+4. `python scripts/traducao.py conferir SLUG` acusa omissões, parágrafos, notas e números diferentes e termos
+   fora do glossário. Ele não julga o sentido: isso é do revisor.
+5. Troque por `publicar: revisao`: o livro aparece só em **Cómo colaborar**, para os voluntários revisarem.
+   Cada trecho está *sem revisão*, *lido* (um voluntário clicou em "Li e está bom") ou *aprovado*.
+   As correções chegam como *pull request*, com o tipo (sentido, estilo, termo, doutrina).
+6. Para aprovar: **Actions → Biblioteca → Run workflow**, campo **aprovar**, por exemplo `vida-intelectual 1-12`.
+   A aprovação vale para o texto daquele momento; se ele mudar, aprove de novo. Os trechos aprovados entram na
+   memória, e o livro só vira "revisado" com todos aprovados.
+7. Tire o `publicar:` para pôr o livro no catálogo. O site ganha a leitura "Original e tradução" e a página **Revisar** com o original ao lado.
+
+O glossário é `glossario/termos.yml`. Em `glossario/memoria/*.tsv` vão trechos de traduções **livres** de outros;
+nunca de traduções protegidas, porque o repositório é público.
+
 ## Año Cristiano
 
 Os 12 volumes (`livros/ano-cristiano-*`) são montados por `scripts/importar_ano_cristiano.py` com os textos do
@@ -57,6 +90,15 @@ repositório [ano-cristiano](https://github.com/sursum-catolico/ano-cristiano), 
 corrigido (`fiel/`) quando existe, senão o OCR. As páginas daqui (`paginas/`) são atualizadas a cada
 publicação, sem perder as correções feitas na página **Revisar** (ver `scripts/trechos.py`). Essas correções não vão sozinhas para o podcast.
 Os títulos dos dias ficam em `scripts/ano-cristiano-titulos.yml`.
+
+## Programa de OCR no navegador
+
+`https://sursum-catolico.github.io/biblioteca/ocr/` (fora do menu). Quem abre solta os PDFs, o programa lê e corrige
+no próprio computador da pessoa, e as dúvidas são revisadas com a imagem ao lado do texto. Os PDFs não são enviados ao site.
+Em **Baixar → Pasta para a Biblioteca** sai um .zip: descompacte e ponha a pasta em `livros/`.
+
+O código está em `modelos/ocr/`. A cada publicação, `scripts/programa_ocr.py` junta a ele o vocabulário dos livros e as
+correções aprovadas. `frequencias.json.gz` vem do projeto [wordfreq](https://github.com/rspeer/wordfreq) (dados CC BY-SA 4.0).
 
 ## Refazer o OCR de um livro
 

@@ -4,6 +4,9 @@
 // em nome do dono do repositório, uma proposta (pull request) no GitHub.
 // Nada entra no livro sem a aprovação de quem administra o repositório.
 //
+// Nas traduções, "Li e está bom" (tipo: "leitura") não muda o livro: só deixa um arquivo pequeno no ramo
+// "leituras", com o hash do texto lido, para o site contar os trechos revisados.
+//
 // Variáveis (Settings → Variables and Secrets do Worker):
 //   GITHUB_TOKEN      (segredo) token fine-grained com Contents e Pull requests em leitura e escrita
 //   TURNSTILE_SECRET  (segredo) chave secreta do Turnstile (anti-robô)
@@ -41,7 +44,9 @@ export default {
       return responder({ ok: false, erro: "Livro ou página inválidos" }, 400);
     if (texto.length > LIMITE_TEXTO || original.length > LIMITE_TEXTO)
       return responder({ ok: false, erro: "Texto grande demais" }, 400);
-    if (original.trim().length > 300 && texto.trim().length < original.trim().length * 0.3)
+    const leitura = d.tipo === "leitura";
+    const classe = ["sentido", "estilo", "termo", "doutrina"].includes(d.classe) ? d.classe : "";
+    if (!leitura && original.trim().length > 300 && texto.trim().length < original.trim().length * 0.3)
       return responder({ ok: false, erro: "A mudança apaga quase todo o texto da página; se a página deve mesmo ficar vazia, explique no comentário e avise o administrador" }, 400);
 
     // anti-robô
@@ -76,6 +81,12 @@ export default {
       const arquivo = `livros/${livro}/paginas/${String(pagina).padStart(4, "0")}.txt`;
       const atual = await gh(`/contents/${arquivo}?ref=main`);
       const textoAtual = decodificar(atual.content);
+      if (leitura) {
+        if (textoAtual.trim() !== original.trim())
+          return responder({ ok: false, erro: "O texto mudou desde que a página foi aberta; recarregue a página" }, 409);
+        await registrarLeitura(gh, livro, pagina, textoAtual, nome, nota);
+        return responder({ ok: true, leitura: true });
+      }
       const novo = texto.replace(/\r\n/g, "\n").trim() + "\n";
       if (novo.trim() === textoAtual.trim()) return responder({ ok: true, igual: true });
 
@@ -95,6 +106,7 @@ export default {
       const mudouDepois = textoAtual.trim() !== original.trim();
       const corpo = [
         `Correção enviada pela página de revisão${autoria}.`,
+        classe ? `\nTipo: **${classe}**` : "",
         nota ? `\n> ${nota.replace(/\n/g, " ")}` : "",
         env.ORIGEM ? `\nVer a página escaneada: ${env.ORIGEM}/${env.REPO.split("/")[1]}/${livro}/revisar/#p=${pagina}` : "",
         mudouDepois ? "\n⚠️ A página foi alterada depois que o revisor a abriu. Confira se esta correção não desfaz outra já aprovada." : "",
@@ -102,7 +114,7 @@ export default {
       ].join("\n");
       const pr = await gh("/pulls", {
         method: "POST",
-        body: JSON.stringify({ title: `Correção: ${livro}, p. ${pagina}${autoria}`, head: ramo, base: "main", body: corpo }),
+        body: JSON.stringify({ title: `Correção${classe ? ` (${classe})` : ""}: ${livro}, p. ${pagina}${autoria}`, head: ramo, base: "main", body: corpo }),
       });
       return responder({ ok: true, pr: pr.html_url });
     } catch (e) {
@@ -110,6 +122,29 @@ export default {
     }
   },
 };
+
+async function registrarLeitura(gh, livro, pagina, texto, nome, nota) {
+  const soma = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(texto.trim()));
+  const hash = [...new Uint8Array(soma)].map(b => b.toString(16).padStart(2, "0")).join("").slice(0, 12);   // = hash_texto()
+  const arquivo = `leituras/${livro}/${String(pagina).padStart(4, "0")}/${hash}-${crypto.randomUUID().slice(0, 8)}.json`;
+  const gravar = () => gh(`/contents/${arquivo}`, {
+    method: "PUT",
+    body: JSON.stringify({
+      message: `Leitura: ${livro}, trecho ${pagina}`, branch: "leituras",
+      content: codificar(JSON.stringify({ nome, nota, data: new Date().toISOString() }) + "\n"),
+    }),
+  });
+  for (let vez = 1; ; vez++) {
+    try { return await gravar(); } catch (e) {
+      if (vez === 4) throw e;
+      if (e.message.startsWith("GitHub 404")) {      // primeira leitura de todas: cria o ramo
+        const main = await gh("/git/ref/heads/main");
+        await gh("/git/refs", { method: "POST", body: JSON.stringify({ ref: "refs/heads/leituras", sha: main.object.sha }) }).catch(() => {});
+      } else if (!e.message.startsWith("GitHub 409")) throw e;   // 409: duas leituras ao mesmo tempo
+      await new Promise(ok => setTimeout(ok, 300 * vez));
+    }
+  }
+}
 
 function codificar(texto) {
   const bytes = new TextEncoder().encode(texto);

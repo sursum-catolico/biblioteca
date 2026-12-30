@@ -81,10 +81,16 @@ def reconhecer(pasta, meta, tmp):
 def processar(pasta, meta, refazer=False):
     if meta.get("ocr") is False:
         return False  # texto montado por outro script (ex.: Año Cristiano)
+    if meta.get("traducao"):
+        return False  # tradução própria: o escaneamento é do original (ver traducao.py)
     if tem_paginas(pasta) and not refazer:
         return False
     with tempfile.TemporaryDirectory() as tmp:
-        resultados = reconhecer(pasta, meta, tmp)
+        try:
+            resultados = reconhecer(pasta, meta, tmp)
+        except OSError as erro:            # link fora do ar: os outros livros e o site seguem
+            print(f"::warning::{pasta.name}: não deu para baixar o PDF ({erro}); tento na próxima publicação")
+            return False
     if resultados is None:
         if not (pasta / "texto.md").exists():
             print(f"- {pasta.name}: sem fonte.pdf nem fonte_url, pulando")
