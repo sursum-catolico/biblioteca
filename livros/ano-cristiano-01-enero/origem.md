@@ -1,171 +1,157 @@
 <!-- 10 -->
 # Día 1. La Circuncision de nuestro Señor Jesucristo
 
-EL misterio de la Circuncision de nuestro Señor Jesucristo se puede llamar el gran misterio de sus humillaciones, la primitiva prenda de nuestra salvacion, Ja consumacion de la ley antigua, y como las arras ó el primer sello del nuevo Testamento,
+El misterio de la Circuncision de nuestro Señor Jesucristo se puede llamar el gran misterio de sus humillaciones, la primitiva prenda de nuestra salvacion, la consumacion de la ley antigua, y como las arras ó el primer sello del nuevo Testamento.
 
-Habiendo Dios escogido para sí un pueblo entre todas las naciones del mundo, ordenó que fuese la cir- 'euncision el distintivo que le diferenciase de todas. Todos los hijos varones que tuvicreis, dijo Dios a Abraham (1), serán-circuncidados : y esta circuncisión serú la señal de la alianza que hay entre mí y vosotros. Como este era el carácter singular del pueblo que, descendiendo de Abraham: , estaba destinado para heredero de las bendiciones prometidas á su posteridad ,
+Habiendo Dios escogido para sí un pueblo entre todas las naciones del mundo, ordenó que fuese la circuncision el distintivo que le diferenciase de todas. Todos los hijos varones que tuviéreis, dijo Dios á Abraham, serán circuncidados: y esta circuncision será la señal de la alianza que hay entre mí y vosotros. Como este era el carácter singular del pueblo que, descendiendo de Abraham, estaba destinado para heredero de las bendiciones prometidas á su posteridad,
 
-<!-- 11 -->
-1) Gen. 17. t. 1 era menester que Jesucristo fuesé marcado con este sello, como aquel cn quien habia de ser bendita esta descendencia, para mostrar que cra hijo de Abraham, de cuyo linaje estaba profetizado y prometido que habia de nacer el Mesas.
+<!-- 11 + -->
+era menester que Jesucristo fuese marcado con este sello, como aquel en quien habia de ser bendita esta descendencia, para mostrar que era hijo de Abraham, de cuyo linaje estaba profetizado y prometido que habia de nacer el Mesías.
 
-Sujctósc el Hijo de Dios voluntariamente á esta ley de humillación , aunque por ningun titulo estaba obligado a ella, Habiase ordenado la circuncision como remedio para purificar la carne del pecado original; y la deJesuscristo estaba limpia de toda mancha. Pero como se cargó del empleo de Salvador de los hombres, fué menester, dice sar Agustin, que se cargase tambien con la marca de pecador , para que pudiese tambien cargar sobre sus espaldas la pena correspondiente al pecado.
+Sujetóse el Hijo de Dios voluntariamente á esta ley de humillacion, aunque por ningun título estaba obligado á ella. Habíase ordenado la circuncision como remedio para purificar la carne del pecado original; y la de Jesucristo estaba limpia de toda mancha. Pero como se cargó del empleo de Salvador de los hombres, fué menester, dice san Agustin, que se cargase tambien con la marca de pecador, para que pudiese tambien cargar sobre sus espaldas la pena correspondiente al pecado.
 
-Para desempeñar perfectamente el titulo de Salvador, prosigue el mismo santo Padrc, era menester un Justo, en quien por una parte se complaciese Dios infinitamentc, y a quien por otra pudiese tratar como pecador, á fin de hallar cr sus trabajos y cn sus merecimientos una plena satisfaccion , proporcionada a la majestad de la Divinidad ofendida, y al rigor de su justicia.
+Para desempeñar perfectamente el título de Salvador, prosigue el mismo santo Padre, era menester un Justo, en quien por una parte se complaciese Dios infinitamente, y á quien por otra pudiese tratar como pecador, á fin de hallar en sus trabajos y en sus merecimientos una plena satisfaccion, proporcionada á la majestad de la Divinidad ofendida, y al rigor de su justicia.
 
-Hasta que se perfeccionó este misterio no habia habido en cl mundo propiamente Jesus, ó Salvador, que fuese hostia de propiciacion por nuestros pecados. Ni en aquel divino Niño encontraba Dios cosa que no sirviesc de objeto á sus divinas complacencias, Circun- cidóse, y luego que aquel querido Hijo se dejó ver con apariencia de pecador, unió en su persona las dos cualidades necesarias para Salvador del mundo ; porque sin dejar de ser Hijo querido , fué tambien la victima que pedia cl mismo Dios. Por eso no tomó el nombre de Salvador hasta cl dia de su circuncisión , y este fué, hablando en rigor, el dia en que cchandose a cuestas la carga de nuestros pecados, hizo
+Hasta que se perfeccionó este misterio no habia habido en el mundo propiamente Jesus, ó Salvador, que fuese hostia de propiciacion por nuestros pecados. Ni en aquel divino Niño encontraba Dios cosa que no sirviese de objeto á sus divinas complacencias. Circuncidóse, y luego que aquel querido Hijo se dejó ver con apariencia de pecador, unió en su persona las dos cualidades necesarias para Salvador del mundo; porque sin dejar de ser Hijo querido, fué tambien la victima que pedia el mismo Dios. Por eso no tomó el nombre de Salvador hasta el dia de su circuncision, y este fué, hablando en rigor, el dia en que echándose á cuestas la carga de nuestros pecados, hizo
 
 <!-- 12 + -->
-solemne obligacion de satisfacer por ellos. Vida pobre y oscura, vida laboriosa y humillada, oprobios, suplicios Y muerte de cruz, todo fué efecto de la dura obligacion que contrajo en este misterio. Nada padeció en su pasion, ni durante el curso de su vida, que tro hubiese aceptado libremente en su circuncisión.
+solemne obligacion de satisfacer por ellos. Vida pobre y oscura, vida laboriosa y humillada, oprobios, suplicios y muerte de cruz, todo fué efecto de la dura obligacion que contrajo en este misterio. Nada padeció en su pasion, ni durante el curso de su vida, que no hubiese aceptado libremente en su circuncision.
 
-Las demas humillaciones del Salvador fueron cn ciertá manera ilustres, por la brillantez de algun milágro : la presenite careció de todo esplendor que la ilustrase; porque en ella tomó la señal, la confusion y el remedio del pecado. Es verdad que semejante humillación cn el verdádero Hijo de Dios fué tan asombrosa comó lo pudicra ser cel mayor de todos los prodigios.
+Las demas humillaciones del Salvador fueron en cierta manera ilustres, por la brillantez de algun milagro: la presente careció de todo esplendor que la ilustrase; porque en ella tomó la señal, la confusion y el remedio del pecado. Es verdad que semejante humillacion en el verdadero Hijo de Dios fué tan asombrosa como lo pudiera ser el mayor de todos los prodigios.
 
-Desde estc dia se puede decir propiamente que comenzó la redericion del mundo, y que Jesucristo tomó posesion de $u empleo de Salvador, haciendo las primeras funciones de tal por la primera efusion de sarigre. ¡O qué poderoso motivo de amor y de reconocimiento son estas primicias de sus dolores! ¿Qué serra de nosotros si no hubiéramos logrado tan dulce Salvador? ¿Pcro qué sera de nosotros e no nos aprovechaámos de todo lo que este divino Salvador padeció para salvarnos? E.
+Desde este dia se puede decir propiamente que comenzó la redencion del mundo, y que Jesucristo tomó posesion de su empleo de Salvador, haciendo las primeras funciones de tal por la primera efusion de sangre. ¡Oh qué poderoso motivo de amor y de reconocimiento son estas primicias de sus dolores! ¿Qué sería de nosotros si no hubiéramos logrado tan dulce Salvador? ¿Pero qué será de nosotros si no nos aprovechamos de todo lo que este divino Salvador padeció para salvarnos?
 
-Muchas razones alegan los santos Padres para que el Hijo de Dios quisiese sujetarse á la ley de la circuncisión. Primera : quiso , dice san Epifanio, quitar á los ludíos el aparente pretexto que tendrian para no reconocerle; si fuera incircunciso. Segunda : era la circúncision de institucion divina, y 110 pretendia dispensarse de clla el Salvador. Ter cerá : quiso convenecr con esta dolorosa ceremonia , dice santo Tomás; que era. hombre verdadero , contra el error de los mániquéos, que solo le concedian un cuerpo fantastico y aparente ; coitra los ápolinaristas, que le
+Muchas razones alegan los santos Padres para que el Hijo de Dios quisiese sujetarse á la ley de la circuncision. Primera: quiso, dice san Epifanio, quitar á los Judíos el aparente pretexto que tendrian para no reconocerle, si fuera incircunciso. Segunda: era la circuncision de institucion divina, y no pretendia dispensarse de ella el Salvador. Tercera: quiso convencer con esta dolorosa ceremonia, dice santo Tomás, que era hombre verdadero, contra el error de los maniquéos, que solo le concedian un cuerpo fantástico y aparente; contra los apolinaristas, que le
 
 <!-- 13 + -->
-atribuian uno espiritual y sustancial á la misma divinidad ; contra los valentinianos, que defendian que el cuerpo de Cristo era de materia celeste. Cuarta : quiso dar ejemplo de perfecta obediencia á la ley en todas las circunstancias que esta prescribia. Quinta : quiso , dice el Apostol , cargarse él mismo con el yugo de aquella ley que venia a abolir, poniendo fin á todas las ceremonias legales, al mismo tiempo que él las observaba : porque con aquel acto. de Religion él solo daba mas gloria que le podian dar todos los hombres juntos, por la mas exacta observancia de la ley hasta el fin de todos los siglos.
+atribuian uno espiritual y sustancial á la misma divinidad; contra los valentinianos, que defendian que el cuerpo de Cristo era de materia celeste. Cuarta: quiso dar ejemplo de perfecta obediencia á la ley en todas las circunstancias que esta prescribia. Quinta: quiso, dice el Apóstol, cargarse él mismo con el yugo de aquella ley que venia á abolir, poniendo fin á todas las ceremonias legales, al mismo tiempo que él las observaba: porque con aquel acto de Religion él solo daba mas gloria que le podian dar todos los hombres juntos, por la mas exacta observancia de la ley hasta el fin de todos los siglos.
 
-Es muy probable que el Salvador del mundo fué circuncidado en Belen, y, segun san Epifanio, el el mismo portal donde nació. La ley nada determinaba, ni en órden al lugar, ni en órden al ministerio de aquella operacion. Hizose aloctavo dia de su nacimiento, segun lo ordenaba la misma ley ; porque habiendo venido el Salvador del mundo para cumplir la ley y los profetas, y para llenar perfectamente todas las obligaciones de la Religion, quiso observar esta ley hasta en las mas menudas circunstancias.*
+Es muy probable que el Salvador del mundo fué circuncidado en Belen, y, segun san Epifanio, en el mismo portal donde nació. La ley nada determinaba, ni en órden al lugar, ni en órden al ministerio de aquella operacion. Hízose al octavo dia de su nacimiento, segun lo ordenaba la misma ley; porque habiendo venido el Salvador del mundo para cumplir la ley y los profetas, y para llenar perfectamente todas las obligaciones de la Religion, quiso observar esta ley hasta en las mas menudas circunstancias.
 
-Acostumbraban entonces los Judíos no poner nombre alos hijos hasta el dia de su circuncision. No era precepto expreso de Dios, sino estilo inconcuso, fundado acaso en el ejemplo de Abram, a quien Dius mudó este nombre en el de Abraham el dia en que le mandó se circuncidase. Por otra parte, parecia puesto en razon que, para dar al niño aquel nombre por donde habia de ser conocido en el pueblo de Dios, se aguardase al dia en que habia de ser incorporado en el mismo pueblo por medio del sacramento instituido por Dios para este efecto. Y es verosímil que, por la misma razon, nosotros tambien ponemos nombre a los niños en el Bautismo, por cuyo medio se hacen miembros del cuerpo mistico de Jesucristo. y son
+Acostumbraban entonces los Judíos no poner nombre á los hijos hasta el dia de su circuncision. No era precepto expreso de Dios, sino estilo inconcuso, fundado acaso en el ejemplo de Abram, á quien Dios mudó este nombre en el de Abraham el dia en que le mandó se circuncidase. Por otra parte, parecia puesto en razon que, para dar al niño aquel nombre por donde habia de ser conocido en el pueblo de Dios, se aguardase al dia en que habia de ser incorporado en el mismo pueblo por medio del sacramento instituido por Dios para este efecto. Y es verosímil que, por la misma razon, nosotros tambien ponemos nombre á los niños en el Bautismo, por cuyo medio se hacen miembros del cuerpo místico de Jesucristo, y son
 
 <!-- 14 + -->
-parte del serdadero pueblo de Dios, pasando á ser hijos de la santa Iglesia.
+parte del verdadero pueblo de Dios, pasando á ser hijos de la santa Iglesia.
 
-Recibió el Hijo de Dios el nombre de Jesus en el dia de la circuncision , como el ángel se lo habia prevenido a la santisima Virgen , antes que le concibiese en sus entrañas (1). Parirás un hijo á quien pondrás por nombre Jesus ; porque salvará á su pueblo, y le librarú de sus pecados.
+Recibió el Hijo de Dios el nombre de Jesus en el dia de la circuncision, como el ángel se lo habia prevenido á la santísima Virgen, antes que le concibiese en sus entrañas. Parirás un hijo á quien pondrás por nombre Jesus; porque salvará á su pueblo, y le librará de sus pecados.
 
-¡Oh mi Dios, y cuántos misterios se encierran en este solo misterio! ¡ Qué lecciones tan importantes nos da! ¡Qué ardor, qué ansia la de Jesucristo por cumplir todas las obligaciones de la Religion! ¡Con qué exactitud obedeció a la ley! ¿Pudo anticiparse mas a darnos las mayores muestras de amor? ¿Pudiéramos nosotros lograr otro Salvador mas digno de todo nuestro corazon , mas acreedor a todos nuestros respetos? ¿Podíamos nunca tener ejemplar, ni modelo mas perfecto? ¡O Dios mio, y cuánto condena esta exacta obediencia de Jesucristo aquellas demasiadas indulgencias, aquellas vanas interpretaciones de la ley, aquellas frivolas dispensas con que pretendemos eximirnos de ella! ¡Cuánto confunde nuestro orgullo esta anticipada humillacion del Salvador! ¡Qué remedio tan poderoso serian estas primicias de sus dolores para curar las delicadezas de nuestro amor propio, si nos embebiéramos bien en el espíritu de este misterio !
+¡Oh mi Dios, y cuántos misterios se encierran en este solo misterio! ¡Qué lecciones tan importantes nos da! ¡Qué ardor, qué ansia la de Jesucristo por cumplir todas las obligaciones de la Religion! ¡Con qué exactitud obedeció á la ley! ¿Pudo anticiparse mas á darnos las mayores muestras de amor? ¿Pudiéramos nosotros lograr otro Salvador mas digno de todo nuestro corazon, mas acreedor á todos nuestros respetos? ¿Podíamos nunca tener ejemplar, ni modelo mas perfecto? ¡Oh Dios mio, y cuánto condena esta exacta obediencia de Jesucristo aquellas demasiadas indulgencias, aquellas vanas interpretaciones de la ley, aquellas frívolas dispensas con que pretendemos eximirnos de ella! ¡Cuánto confunde nuestro orgullo esta anticipada humillacion del Salvador! ¡Qué remedio tan poderoso serian estas primicias de sus dolores para curar las delicadezas de nuestro amor propio, si nos embebiéramos bien en el espíritu de este misterio!
 
-Acabóse en Jesucristo la circuncisión antigua, porque él mismo vino á establecer la nueva; pero no nos dejó, dice el Apóstol, una circuncision exterior de la carne : In expoliatione corporis carnis , sino una Circuncision interior del corazon, que se hace con el fervor del espíritu (2) : Circumcisio cordis in spiritu, Sin esta circuncision del corazon , es decir , sin cortar
+Acabóse en Jesucristo la circuncision antigua, porque él mismo vino á establecer la nueva; pero no nos dejó, dice el Apóstol, una circuncision exterior de la carne: In expoliatione corporis carnis, sino una circuncision interior del corazon, que se hace con el fervor del espíritu: Circumcisio cordis in spiritu. Sin esta circuncision del corazon, es decir, sin cortar
 
-<!-- 15 -->
-11) Math. 1, — (9) Colos. 2 los deseos inquietos y vanos, los deseos mundanos y desordenados, los deseos inmoderados é ilícitos que acen dentra del corazon,que le estragan y corrompen; en fin, sin aquella mortificacion generosa y perseverante de nuestras pasiones, vanamente nos preciamos de discípulos de Cristo, solo porque exteriormente estamos, por decirlo así, marcados con su sello.
+<!-- 15 + -->
+los deseos inquietos y vanos, los deseos mundanos y desordenados, los deseos inmoderados é ilícitos que nacen dentro del corazon, que le estragan y corrompen; en fin, sin aquella mortificacion generosa y perseverante de nuestras pasiones, vanamente nos preciamos de discípulos de Cristo, solo porque exteriormente estamos, por decirlo así, marcados con su sello.
 
-Esta interior reforma del corazon humano es latyue llama san Pablo propiamente la circuncision de la ley de gracia, cuando dice que nosotros los que servimos á Dios, somos hoy la misma circuncisión (1) : Nos enim sumas circumeisio, qui spiritu servimus Deo.. Es la vida cristiana una vida de circuncisión y de cruz. Por mas que lo resista el amor propio, por mas que la carne repugne, no se puede reconocer el verdadero cristiano sino por este sello. Quien no tiene este espiritu de mortificacion interior, debe ser reputado, por decirlo así, como incircunciso.
+Esta interior reforma del corazon humano es la que llama san Pablo propiamente la circuncision de la ley de gracia, cuando dice que nosotros los que servimos á Dios, somos hoy la misma circuncision: Nos enim sumus circumcisio, qui spiritu servimus Deo. Es la vida cristiana una vida de circuncision y de cruz. Por mas que lo resista el amor propio, por mas que la carne repugne, no se puede reconocer el verdadero cristiano sino por este sello. Quien no tiene este espíritu de mortificacion interior, debe ser reputado, por decirlo así, como incircunciso.
 
-Es de notar que la fiesta de este dia, antiquísima ert la Iglesia por la devocion que siempre tuvieron los fieles á este misterio , se celebra ya” con titulo de la oc tava de la Natividad de nuestro Señor Jesucristo , ya con el dela Circuncision, y ya con el de la fiesta particular de la santisima Virgen
+Es de notar que la fiesta de este dia, antiquísima en la Iglesia por la devocion que siempre tuvieron los fieles á este misterio, se celebra ya con título de la octava de la Natividad de nuestro Señor Jesucristo, ya con el de la Circuncision, y ya con el de la fiesta particular de la santísima Vírgen.
 
-En el Sacramentario romano, el papa san Gregorio junta Ja memoria de Ja circuncision de Jesucristo con la octava de su Natividad, y con la solemnidad de la santísima Virgen su madre. La Iglesia con el mismo espiritu parece que tambien celebra hoy estas tres solemnidades en el oficio y en la misa del dia; porque el intróito, el gradual y el ofertorio son de la octava de la Natiy idad; la epístola y el evangelio son del misterio de la Circuncision; Y las oraciones son en honor de la santísima Virgen, que, habiendo tenido tanta
+En el Sacramentario romano, el papa san Gregorio junta la memoria de la circuncision de Jesucristo con la octava de su Natividad, y con la solemnidad de la santísima Vírgen su madre. La Iglesia con el mismo espíritu parece que tambien celebra hoy estas tres solemnidades en el oficio y en la misa del dia; porque el intróito, el gradual y el ofertorio son de la octava de la Natividad; la epístola y el evangelio son del misterio de la Circuncision; y las oraciones son en honor de la santísima Vírgen, que, habiendo tenido tanta
 
-<!-- 16 -->
-(4) Philipp. 5 arte en estos misterios, no era razon quedase olvidada en la solemnidad de este dia.
+<!-- 16 + -->
+parte en estos misterios, no era razon quedase olvidada en la solemnidad de este dia.
 
 Fué singular disposicion de la divina Providencia, que, siendo el dia de hoy el primero del año civil segun el modo de computar de los Romanos, que daban entonces la ley á todo el universo, fuese tambien el primero del año cristiano.
 
-Acostumbraban los gentiles, per una especie de antigua supersticion, celebrar con toda suerte de desórdenes el primer dia de enero en honor del dios Jano y de la diosa de las estrenas; pcro habiendo sido santificado este dia par el Salvador del mundo con las primicias de su sangre, no perdonó la Igicsia medio ni arbitrio alguno para mover a los fieles á santificarle con piedad verdaderamente cristiana, aboliendo la memoria delas profanidades gentílicas conla modestia edificativa, y con los ejercicios de penitencia y de devocion, en que desea se empleen todos sus hijos.
+Acostumbraban los gentiles, por una especie de antigua supersticion, celebrar con toda suerte de desórdenes el primer dia de enero en honor del dios Jano y de la diosa de las estrenas; pero habiendo sido santificado este dia por el Salvador del mundo con las primicias de su sangre, no perdonó la Iglesia medio ni arbitrio alguno para mover á los fieles á santificarle con piedad verdaderamente cristiana, aboliendo la memoria de las profanidades gentílicas con la modestia edificativa, y con los ejercicios de penitencia y de devocion, en que desea se empleen todos sus hijos.
 
-Habiéndose introducido poco á poco, aun entre los cristianos, los regocijos profanos de las calendas de enero, encendieron el zelo de los santos Padres contra la fiesta de las estrenas; y en' los primeros siglos de la Iglesia introdujeron en ella el ayuno de los tres dias últimos del año y de los tres primeros del siguiente, como se lee en el cánon diez y siete del segundo concilio Turonense. Pero destruido despues enteramente el paganismo, Ja misma Iglesia tuvo por mas conveniente quitar el ayuno universal en todo el tiempo que hay desde la Natividad hasta la Epifanía , reputandole por tiempo pascual (1) : Omni die festivitates sunt ; Y se contentó con inspirar a los fieles un grande horror de las costumbres paganas, exhortándoios a santificar el primer dia del año y los sigtientes con extraordinaria edificacion y piedad.
-
-(1) Cane. Turon. cún, 17,
+Habiéndose introducido poco á poco, aun entre los cristianos, los regocijos profanos de las calendas de enero, encendieron el zelo de los santos Padres contra la fiesta de las estrenas; y en los primeros siglos de la Iglesia introdujeron en ella el ayuno de los tres dias últimos del año y de los tres primeros del siguiente, como se lee en el cánon diez y siete del segundo concilio Turonense. Pero destruido despues enteramente el paganismo, la misma Iglesia tuvo por mas conveniente quitar el ayuno universal en todo el tiempo que hay desde la Natividad hasta la Epifanía, reputándole por tiempo pascual: Omni die festivitates sunt; y se contentó con inspirar á los fieles un grande horror de las costumbres paganas, exhortándolos á santificar el primer dia del año y los siguientes con extraordinaria edificacion y piedad.
 
 <!-- 17 -->
-¿Se podrá ver sin lágrimas, exclama el célebre Faustino ,lamentando las extravagancias de los paganos de su tiempo , se podra ver sin lágrimas 4 esos mentecatos corriendo de calle en calle desde los primeros dias del año, disfrazados con máscaras ridículas de todo género de figuras, dar brincos de alegría , porque se ven trasformados en fieras y en los mas viles animales? In istis diebus miseri homines sumunté formas adulteras ;- ali vestiuntur pellibus pecudum , gaudentes et exultantes, si taliter se in ferinas species transformaverint. Este es el verdadero origen de las fiestas del carnaval, y estos fueron los primeros autores de las máscaras.
+¿Se podrá ver sin lágrimas, exclama el célebre Faustino, lamentando las extravagancias de los paganos de su tiempo, se podrá ver sin lágrimas á esos mentecatos corriendo de calle en calle desde los primeros dias del año, disfrazados con máscaras ridículas de todo género de figuras, dar brincos de alegría, porque se ven trasformados en fieras y en los mas viles animales? In istis diebus miseri homines sumunt formas adulteras; alii vestiuntur pellibus pecudum, gaudentes et exultantes, si taliter se in ferinas species transformaverint. Este es el verdadero origen de las fiestas del carnaval, y estos fueron los primeros autores de las máscaras.
 
-Horrorizate, continúa este Padre, horrorizate de los escandalosos desórdenes que muchos cristianos no se avergilenzan de imitar : Quas adhuc plures in populo observare non erubescunt. No quiera Dios que jamás manches tus ojos con la vista de las extravagancias y de las locuras de esos insensatos : U oculi vestri, videndo luxuriam stultorum hominum , pollkzantur, El cristiano, que tiene algun pudor, nunca debe ser testigo de estos espectáculos.
+Horrorízate, continúa este Padre, horrorízate de los escandalosos desórdenes que muchos cristianos no se avergüenzan de imitar: Quas adhuc plures in populo observare non erubescunt. No quiera Dios que jamás manches tus ojos con la vista de las extravagancias y de las locuras de esos insensatos: Ut oculi vestri, videndo luxuriam stultorum hominum, polluantur. El cristiano, que tiene algun pudor, nunca debe ser testigo de estos espectáculos.
 
-Predicando san Agustin contra los excesos que se cometian en aquellos primeros dias, mirándolos como reliquias del paganismo; ¿es posible, decia, que sigais las mismas costumbres, y que cometais los mismos excesos que los paganos, vosotros que haceis profesion de ser cristianos (1)? ¿Quomodo aliud cre- dis, aliud speras, aliud amas? ¿Cómo se compone Yuestra religion con vuestras costumbres ? ¿Cómo se ajustan esas diversiones con vuestra fe y con vuestra esperanza? Hermanos mios, si de hoy en adelante quereis proceder como cristianos , esta debe ser vuestra conducta : Dant illi strenes, date vos eleemosynes,
-
-(1) Serm. 17.
+Predicando san Agustin contra los excesos que se cometian en aquellos primeros dias, mirándolos como reliquias del paganismo; ¿es posible, decia, que sigais las mismas costumbres, y que cometais los mismos excesos que los paganos, vosotros que haceis profesion de ser cristianos? Quomodo aliud credis, aliud speras, aliud amas? ¿Cómo se compone vuestra religion con vuestras costumbres? ¿Cómo se ajustan esas diversiones con vuestra fe y con vuestra esperanza? Hermanos mios, si de hoy en adelante quereis proceder como cristianos, esta debe ser vuestra conducta: Dant illi strenas, date vos eleemosynas.
 
 <!-- 18 -->
-Los gentiles, a titulo de estrenas, hacen hoy regalos supersticiosos; pues haced vosotros limosnas caritativas. Advocantur úl contationibus luxuriarum , advocate vos sermonibus scripturarum. ¿Concurren ellos á sus festines , convidados de las músicas peligrosas, de las voces halagúeñas y de los cantares provocati- YOS; juntaos vosotros en vuestras casas á conversaciones piadosas, 6 cuando menos, honestas. Currunt úlli ad theatrum, vos ad ecclesiam. ¿Corren ellos a las plazas, a los teatros; corred vosotros á las iglesias. Jnebriantur úlli, vos jejunate. Entréganse ellos á la embriaguez, á los excesos én banquetes desarreglados; santificad vosotros el primer dia del año con el ayuno. Si hodié non polestis jejunare, saltem cum sobrietate prandete. Y cuando por la solemnidad del dia os parezca que no es razon ayunar, por lo menos que reine la sobriedad en vuestras mesas, y procurad dar en todo buen ejemplo por medio de una cristiana modestia.
+Los gentiles, á título de estrenas, hacen hoy regalos supersticiosos; pues haced vosotros limosnas caritativas. Advocantur illi cantationibus luxuriarum, advocate vos sermonibus scripturarum. ¿Concurren ellos á sus festines, convidados de las músicas peligrosas, de las voces halagüeñas y de los cantares provocativos; juntaos vosotros en vuestras casas á conversaciones piadosas, ó cuando menos, honestas. Currunt illi ad theatrum, vos ad ecclesiam. ¿Corren ellos á las plazas, á los teatros; corred vosotros á las iglesias. Inebriantur illi, vos jejunate. Entréganse ellos á la embriaguez, á los excesos en banquetes desarreglados; santificad vosotros el primer dia del año con el ayuno. Si hodie non polestis jejunare, saltem cum sobrietate prandete. Y cuando por la solemnidad del dia os parezca que no es razon ayunar, por lo menos que reine la sobriedad en vuestras mesas, y procurad dar en todo buen ejemplo por medio de una cristiana modestia.
 
 ### Martirologio romano
 
-La Circuncision de N. S. Jesucristo, y la Octava de su Natividad.
+La Circuncision de nuestro Señor Jesucristo, y la Octava de su Natividad.
 
-En Roma san Almaquio, mártir, á quien los gladiatores dieron muerte por órden de Alipio, prefecto de Ja ciudad, porque habia dicho públicamente : Hoy es la octava de la Natividad del Señor ; renunciad al culto supersticioso de los idolos y absteneos en adelante de ofrecer sacrificios impuros.
+En Roma san Almaquio, mártir, á quien los gladiatores dieron muerte por órden de Alipio, prefecto de la ciudad, porque habia dicho públicamente: Hoy es la octava de la Natividad del Señor; renunciad al culto supersticioso de los ídolos y absteneos en adelante de ofrecer sacrificios impuros.
 
-En el mismo lugar, sobre la via Apiana, treinta soldados, mártires, coronados bajo el emperador Diocleciano,
+En el mismo lugar, sobre la vía Apiana, treinta soldados, mártires, coronados bajo el emperador Diocleciano.
 
-Tambien en Roma, santa Martina , virgen, la que, despues de haber sufrido diversos tormentos bajo el emperador Alejandro, obtuvo en fin Ja palma del martirio, muriendo degollada. Se celebra su fiesta el 30 de este mes. A.
+Tambien en Roma, santa Martina, virgen, la que, despues de haber sufrido diversos tormentos bajo el emperador Alejandro, obtuvo en fin la palma del martirio, muriendo degollada. Se celebra su fiesta el 30 de este mes.
 
 <!-- 19 -->
-En Espoleto, san Concordia, sacerdote y mártir, el cual, en tiempo del emperador Antonino, fué primeramente apaleado , despues extendido sobre el caballete, en seguida sufrió largo tiempo en una cárcel, donde vino a consolarie un ángel, y acabó en fin su vida por la espada.
+En Espoleto, san Concordio, sacerdote y mártir, el cual, en tiempo del emperador Antonino, fué primeramente apaleado, despues extendido sobre el caballete, en seguida sufrió largo tiempo en una cárcel, donde vino á consolarle un ángel, y acabó en fin su vida por la espada.
 
 El mismo dia, san Magno, mártir.
 
-En Cesarea, en Capadocia, la muerte de san Basilio, obispo, cuya fiesta se solemniza principalmente el catorce de junio, día en que fué consagrado obispo. D
+En Cesarea, en Capadocia, la muerte de san Basilio, obispo, cuya fiesta se solemniza principalmente el catorce de junio, dia en que fué consagrado obispo.
 
-En Africa, san Fulgencio, obispo de Ruspa, quien, durante la persecucion de Jos Vándalos, sufrió mucho de parte de los arrianos, á causa de su gran zelo por la fe católica junto con la -eminencia de su saber, y fué desterrado a Cerdeña; despues habiendo recibido permiso para volver á su diócesis, murió alli en paz, tan recomendable por sus predicaciones, como por la santidad de su vida.
+En Africa, san Fulgencio, obispo de Ruspa, quien, durante la persecucion de los Vándalos, sufrió mucho de parte de los arrianos, á causa de su gran zelo por la fe católica junto con la eminencia de su saber, y fué desterrado á Cerdeña; despues habiendo recibido permiso para volver á su diócesis, murió allí en paz, tan recomendable por sus predicaciones, como por la santidad de su vida.
 
-En, Chieti, en el Abruzo citerior, la fiesta de san Justino, obispo de esta ciudad, ilustre por su santidad y milagros.
+En Chieti, en el Abruzo citerior, la fiesta de san Justino, obispo de esta ciudad, ilustre por su santidad y milagros.
 
-En un monasterio de la diócesis de Leon (1), situado sobre el monte Jou, san Oyando, abad , cuya vida ha sido llena de virtudes Y de milagros.
+En un monasterio de la diócesis de Leon de Francia, situado sobre el monte Jou, san Oyando, abad, cuya vida ha sido llena de virtudes y de milagros.
 
 En Suviñi, san Odilon, abad de Cluni, que fué el primero que dispuso se hiciese en sus monasterios la conmemoracion de todos los fieles difuntos al dia siguiente de la fiesta de todos los Santos, práctica que ha sido aprobada y recibida despues por la Iglesia universal.
 
-En el monte Senario, en Toscana, el beato Bonfilio, confesor, uno de los siete fundadores de la órden de Servitas, el cual, habiendo bonrado á ala santa Vírgen
+En el monte Senario, en Toscana, el beato Bonfilio, confesor, uno de los siete fundadores de la órden de Servitas, el cual, habiendo honrado á la santa Vírgen
 
-(1) Leon de Francia : este monaslerio fué erigido en obispado hajo él nombre de san Claudio, en47 13, Y restáblecido en 1817.
+<!-- 20 + -->
+con un zelo ardiente, fué llamado por ella á gozar de la felicidad del cielo.
 
-<!-- 20 -->
-con un zclo ardiente, fué llamado por ella á gozar de la felicidad del cielo,
+En Alejandría, santa Eufrosina, virgen, que se distinguió en su monasterio por una severa abstinencia, y por milagros.
 
-En Alejandría, santa Eufrosina, virgen , que se distinguió en su monasterio por una severa abstinencia, y por milagros.
+Y en otras partes se hace la fiesta y la conmemoracion de otros muchos santos Mártires, Confesores y santas Vírgenes.
 
-Y en otras partes se hace la fiesta y la conmemoracion de otros muchos santos Mártires, Confesores y santas Virgenes.
-
-Se responde : Alabado y glorificado sca Dios eternamente (1).
+Se responde: Alabado y glorificado sea Dios eternamente.
 
 La misa de este dia es del misterio, y la oracion es la que se sigue.
 
-Deus, qui salulis «ternee , B, Mario virginitale fecunda, humano generi premia prestitisti : tribue, quesumus, ub ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitae suscipere Dominum — nostrum — Jesum Christuín Filium tuum; qui teeum vivil el regnat, in unitale Spivitus sancti Deus per omnia secula seculorum. Amen.
+Deus, qui salutis æternæ, beatæ Mariæ virginitate fecunda, humano generi præmia præstitisti: tribue, quæsumus, ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitæ suscipere Dominum nostrum Jesum Christum Filium tuum; qui tecum vivit et regnat, in unitate Spiritus sancti Deus, per omnia sæcula sæculorum. Amen.
 
-Dios, que comunicaste la salvacion eterna á todo el género humano, por la fecunda virginidad de la bicnaventurada virgen María ; suplicámoste nos concedas que experimentemos en nuestras necesidades, cuan poderosa es para con vos la intercesion de aquella por quier recibimos al Autor de la vida nuestro Señor Jesucristo, que como Dios verdadero vive y . reina contigo, y con el Espiritu Santo, por los siglos de los si= glos. Amen.
+Dios, que comunicaste la salvacion eterna á todo el género humano, por la fecunda virginidad de la bienaventurada vírgen María; suplicámoste nos concedas que experimentemos en nuestras necesidades, cuán poderosa es para con vos la intercesion de aquella por quien recibimos al Autor de la vida nuestro Señor Jesucristo, que como Dios verdadero vive y reina contigo, y con el Espíritu Santo, por los siglos de los siglos. Amen.
 
-La epistola es del apostot san Pablo, sacada del cap. 2 de su carta á Tito.
+La epístola es del apóstol san Pablo, sacada del cap. 2 de su carta á Tito.
 
-Charissime : Apparuit grata Dei Salvatoris nostri omnibus hominibus , erudiens nos , ut ubnegantes impiclalem, cl se-
+Charissime: Apparuit gratia Dei Salvatoris nostri omnibus hominibus, erudiens nos, ut abnegantes impietatem, et
 
-Carísimo : La gracia de Dios nuestro Salvador se manifestó * á todos los hombres , enseñándonos que , renunciando á la
+<!-- 21 + -->
+sæcularia desideria, sobrie, et juste, et pie vivamus in hoc sæculo, expectantes beatam spem, et adventum gloriæ magni Dei, et Salvatoris nostri Jesu Christi: qui dedit semetipsum pro nobis, ut nos redimeret ab omni iniquitate, et mundaret sibi populum acceptabilem, sectatorem bonorum operum. Hæc loquere, et exhortare in Christo Jesu Domino nostro.
 
-(1) Estas mismas palabras sc dicen cada dia al fin del Martirologio.
-
-<!-- 21 -->
-eularia desideria, sobric, el juste, el pie vivamus in hoc seculo, expectantes beatam spem, el adventum gloriae magni Dei, el Salvatoris nostri Jesu Christi : qui dedif semetipsum pro nobis, ut nos redimerel ah omni -iniquitale , et mundaret sibi populun: acceptabilem, secialorem bonorum operum, Heac loquere, el exhortare in Christo Jesu Domino nostro.
-
-impiedad y á los deseos mundanos, vivamos en este siglo con templanza, con justicia y con piedad, aguardando la bienaventurada esperanza, y la: venida de la gloria del gran
-
-Dios, y nuestro Satvador Jesucrislo, el cual se entregó por nosotros, para redimirnos de toda iniquidad, y purificar para si nn pueblo digno por su zelo por las buenas obras. Esto has de hablar y persuadir en Cristo Jestis nuestro Señor.
+Carísimo: La gracia de Dios nuestro Salvador se manifestó á todos los hombres, enseñándonos que, renunciando á la impiedad y á los deseos mundanos, vivamos en este siglo con templanza, con justicia y con piedad, aguardando la bienaventurada esperanza, y la venida de la gloria del gran Dios, y nuestro Salvador Jesucristo, el cual se entregó por nosotros, para redimirnos de toda iniquidad, y purificar para sí un pueblo digno por su zelo por las buenas obras. Esto has de hablar y persuadir en Cristo Jesus nuestro Señor.
 
 ### Nota
 
-« Estando san Pablo en Nicópolis, ciudad de la » Tracia a la entrada de Macedonia, escribió esta » carta á su amado discípulo Tito, á quien habia hecho » obispo de Creta ó de Candía; encomendandole el » cuidado de aquella iglesia, y fué hácia el año 66 de
-
-Cristo,
+Estando san Pablo en Nicópolis, ciudad de la Tracia á la entrada de Macedonia, escribió esta carta á su amado discípulo Tito, á quien habia hecho obispo de Creta ó de Candía, encomendándole el cuidado de aquella iglesia, y fué hácia el año 66 de Cristo.
 
 <!-- 22 -->
 ### Reflexiones
 
-La gracia del Salvador se manifestó ú todos los hombres. ¡Gran consuelo! saber por boca del mismo Apóstol que ninguno de los hombres fué exceptuado de esta gracia! Aparecióse para nuestra instruccion. A la verdad toda la vida de Jesucristo, propiamente hablando , no fué mas que una leccion continuada. Ella nos enseña á renunciar la impiedad y las relajaciones del siglo : ella nos enseña á vivir con templanza, segun Ja justicia, y con piedad. Estas tres virtudes comprenden en si otras muchas. Cumplimos con lo que debemos a Dios, por medio de una piedad humilde y sincera ; con lo que debemos al prójimo, siguiendo Jas leyes de la justicia ; con lo que nos debemos á nosotros mismos, moderando nuestro amor propio y domando nuestras pasiones. Sobre estos solos principios se forma el verdadero cristiano. Renunciando á los desórdenes del siglo, a las máximas y al espíritu del mundo, se forma el cristiano verdadero; no hay otro medio. Esta es la primera obligacion que confrajimos en el bautismo; ¿y es esta la obligacion que desempeñamos con mayor exactitud? Aquellas personas mundanas, aquellas víctimas de la profanidad, del interés, de la ambicion , ¿renunciaron las vanidades del siglo? ¿Viven por ventura segun las leyes dela templanza, de la justicia y de la piedad? ¿Pueden decir con verdad que esperan la bienaventuranza eterna, que este es el fin de su esperanza? ¿Pero en quién fundarán esta esperanza? ¿Será acaso en Jesucristo comoSalvador, ó como Juez? Pero ¿sera en Jesucristo como Salvador, cuando no quieren seguir sus leyes, cuando deshonran su religion , cuando menosprecian sus máximas? ¿Sera en Jesucristo como Juez? Mas consultemos, examinemos bien, si somos parte de
+La gracia del Salvador se manifestó á todos los hombres. ¡Gran consuelo! saber por boca del mismo Apóstol, que ninguno de los hombres fué exceptuado de esta gracia. Aparecióse para nuestra instruccion. A la verdad toda la vida de Jesucristo, propiamente hablando, no fué mas que una leccion continuada. Ella nos enseña á renunciar la impiedad y las relajaciones del siglo: ella nos enseña á vivir con templanza, segun la justicia, y con piedad. Estas tres virtudes comprenden en sí otras muchas. Cumplimos con lo que debemos á Dios, por medio de una piedad humilde y sincera; con lo que debemos al prójimo, siguiendo las leyes de la justicia; con lo que nos debemos á nosotros mismos, moderando nuestro amor propio y domando nuestras pasiones. Sobre estos solos principios se forma el verdadero cristiano. Renunciando á los desórdenes del siglo, á las máximas y al espíritu del mundo, se forma el cristiano verdadero; no hay otro medio. Esta es la primera obligacion que contrajimos en el bautismo; ¿y es esta la obligacion que desempeñamos con mayor exactitud? Aquellas personas mundanas, aquellas víctimas de la profanidad, del interés, de la ambicion, ¿renunciaron las vanidades del siglo? ¿Viven por ventura segun las leyes de la templanza, de la justicia y de la piedad? ¿Pueden decir con verdad que esperan la bienaventuranza eterna, que este es el fin de su esperanza? ¿Pero en quién fundarán esta esperanza? ¿Será acaso en Jesucristo como Salvador, ó como Juez? Pero ¿será en Jesucristo como Salvador, cuando no quieren seguir sus leyes, cuando deshonran su religion, cuando menosprecian sus máximas? ¿Será en Jesucristo como Juez? Mas consultemos, examinemos bien, si somos parte de
 
 <!-- 23 + -->
-aquel pueblo puro y perfecto, que es el objeto de sus complacencias, de aquel pueblo á quien mira como á la mejor obra de sus divinas manos , que debe ser su gloria, su corona y su alegría. ¿Honramos por ventura a Jesucristo con unas costumbres tan poco cristianas? Predicad estas cosas. Ciertamente no seria mehester mas para convertirnos, si nosotros mismos no pusiéramos tantos estorbos á nuestra conversion. ¡O qué materia tan abundante de reflexiones! ; Quiera Dios que no lo sea tambien de penetrantes remordimientos !
+aquel pueblo puro y perfecto, que es el objeto de sus complacencias, de aquel pueblo á quien mira como á la mejor obra de sus divinas manos, que debe ser su gloria, su corona y su alegría. ¿Honramos por ventura á Jesucristo con unas costumbres tan poco cristianas? Predicad estas cosas. Ciertamente no seria menester mas para convertirnos, si nosotros mismos no pusiéramos tantos estorbos á nuestra conversion. ¡Oh qué materia tan abundante de reflexiones! ¡Quiera Dios que no lo sea tambien de penetrantes remordimientos!
 
-El evangelio es del capitulo 2 de san Lucas.
+El evangelio es del capítulo 2 de san Lucas.
 
-In illo tempore : Poslquim — Enaquel tiempo: Despues de consummati sunt dies octo, ut cumplidos los ocho dias para circumcideretur puer : voca-  circuncidar al Niño, pusiéronle tum estnomen ejus Jesus, quod el nombre de Jesus, como le vocatrun est ab-angelo prius- habia llamado el ángel, antes quam in utero conciperetur. de ser concebido en el vientre.
+In illo tempore: Postquam consummati sunt dies octo, ut circumcideretur puer: vocatum est nomen ejus Jesus, quod vocatum est ab angelo priusquam in utero conciperetur.
 
-#### MEDITACIÓN SOBRE EL MISTERIO DE LA CIRCUNCISIÓN,
+En aquel tiempo: Despues de cumplidos los ocho dias para circuncidar al Niño, pusiéronle el nombre de Jesus, como le habia llamado el ángel, antes de ser concebido en el vientre.
+
+#### MEDITACIÓN SOBRE EL MISTERIO DE LA CIRCUNCISION.
 
 ### Punto primero
 
-Considera que caro costó á Jesucristo el empleo de Salvador de los hombres. Un nacimiento pobre , una vida labori 10sa y humillada, lágrimas de infinito precio no bastaron, 6 no se contentó con ellas, para adquirir el titulo de nuestro Salvador, Quiso que nuestra salvacion fuese de mas alto precio. Habiade comprarla con su muerte, y no recibió el nombre de Jesus hasta que derramó las primicias de su sangre; y esta primera efusion no fué mas que una como prenda de otra redencion mas abundante.
+Considera qué caro costó á Jesucristo el empleo de Salvador de los hombres. Un nacimiento pobre, una vida laboriosa y humillada, lágrimas de infinito precio no bastaron, ó no se contentó con ellas, para adquirir el título de nuestro Salvador. Quiso que nuestra salvacion fuese de mas alto precio. Habia de comprarla con su muerte, y no recibió el nombre de Jesus hasta que derramó las primicias de su sangre; y esta primera efusion no fué mas que una como prenda de otra redencion mas abundante.
 
-¡Oh mi dulce Jesus! y cuánto os cuesta el haberme amado tanto! ¿Pero qué ventaja sacais vos de un empleo tan gravoso ? En vuestra voluntad estuvo aceptar ó no aceptar la muerte, sin perder nada de
+¡Oh mi dulce Jesus, y cuánto os cuesta el haberme amado tanto! ¿Pero qué ventaja sacais vos de un empleo tan gravoso? En vuestra voluntad estuvo aceptar ó no aceptar la muerte, sin perder nada de
 
 <!-- 24 + -->
-vuestra infinita gloria; no ignorábais vos .que ibais a obligar a innumerables ingratos; pero el inmenso amor quenos teníais prevaleció sobre todo. ¿No seré yo sensible alguna vez á una caridad tan benéfica? ¡ Qué caro os cuesta, mi dulce Jesus, el empleo de Redentor, y el derecho, por decirlo así, de hacerme bien! ¡ Qué amor debo profesar á un Salvador tan benigno: ¿Y cuál ha sido hasta aquí mi reconocimiento ?
+vuestra infinita gloria; no ignorábais vos que ibais á obligar á innumerables ingratos; pero el inmenso amor que nos teníais prevaleció sobre todo. ¿No seré yo sensible alguna vez á una caridad tan benéfica? ¡Qué caro os cuesta, mi dulce Jesus, el empleo de Redentor, y el derecho, por decirlo así, de hacerme bien! ¡Qué amor debo profesar á un Salvador tan benigno! ¿Y cuál ha sido hasta aquí mi reconocimiento?
 
-No hay cosa mas opuesta a la majestad y á la santidad divina, que la humillacion que se funda en el pecado. Por todo pasa el Hijo de Dios cuando se trata de salvarnos : cargandose hoy con la marca de pecador, se carga tambien con toda la confusion que trae consigo ; compadecido de nuestra desgracia, prefiere la ignominia de la muerte, y muerte de cruz, a una vida dulce y tranquila. En esto se empeña por medio de su circuncision. Ninguna otra víctima de inferior precio bastaria para borrar el pecado del mundo; esto. es lo que cuesta nuestra salvacion. Concibamos por aquí lo que valen nuestras almas. Ciertamente era menester. amar mucho a los hombres, para quererlos salvar a tanta costa.
+No hay cosa mas opuesta á la majestad y á la santidad divina, que la humillacion que se funda en el pecado. Por todo pasa el Hijo de Dios cuando se trata de salvarnos: cargándose hoy con la marca de pecador, se carga tambien con toda la confusion que trae consigo; compadecido de nuestra desgracia, prefiere la ignominia de la muerte, y muerte de cruz, á una vida dulce y tranquila. En esto se empeña por medio de su circuncision. Ninguna otra víctima de inferior precio bastaria para borrar el pecado del mundo; esto es lo que cuesta nuestra salvacion. Concibamos por aquí lo que valen nuestras almas. Ciertamente era menester amar mucho á los hombres, para quererlos salvar á tanta costa.
 
-¡ Oh mi buen Jesus, qué dolor, qué confusion es la mia, por haber correspondido tan mal hasta aqui á una ternura tan prodigiosa! Apenas habeis nacido, cuando ya me mostrais el exceso de vuestro amor por la efusion de vuestra inocente sangre; y veisme aqui a mi, quiza en el fin de mis dias, que, habiendo sida tan gran pecador, acaso no os he correspondido con una sola lagrima. Pues á lo menos, Señor, dignaos de recibir lo que me restare de vida, que yo as la saerifico toda desde este mismo momento,
+¡Oh mi buen Jesus, qué dolor, qué confusion es la mia, por haber correspondido tan mal hasta aquí á una ternura tan prodigiosa! Apenas habeis nacido, cuando ya me mostrais el exceso de vuestro amor por la efusion de vuestra inocente sangre; y veisme aquí á mí, quizá en el fin de mis dias, que, habiendo sido tan gran pecador, acaso no os he correspondido con una sola lágrima. Pues á lo menos, Señor, dignaos de recibir lo que me restare de vida, que yo os la sacrifico toda desde este mismo momento.
 
 ### Punto segundo
-
-[Las páginas 16 y 17 faltan en el escaneo de la edición de París, 1864; este pasaje, hasta «la víspera de la Circuncision», se tomó de la misma traducción en la edición de Madrid, Gaspar y Roig, 1852.]
 
 Considera que es cierto que el Hijo de Dios vino al mundo para salvar á los hombres. Esto es así: ¿pero no es de temer, á vista de nuestras costumbres, que tambien haya venido para perder y para condenar á muchos? ¿No es cosa admirable que, costando tanto á Jesucristo el ser nuestro Salvador, queramos que nada nos cueste á nosotros el salvarnos? A él, solo el nombre de Salvador le cuesta efusion de sangre. ¿Y cuántas lágrimas nos ha costado á nosotros el nombre y la realidad de pecadores? La apariencia, la sombra sola del pecado bastó para que el Padre Eterno no perdonase al Santo de los santos. Y estando nosotros manchados con tantas culpas, ¿vivimos como si no tuviéramos que temer? Aunque Jesucristo fué invariablemente el objeto de las complacencias de su Padre, con todo eso, luego que consintió en parecer pecador, ¿con qué rigor le trató? ¿y á qué vida tan trabajosa no se condenó él mismo? ¡Cosa extraña! Nosotros somos verdaderamente pecadores, y en medio de eso queremos vivir entregados á la delicadeza y al regalo. ¿Cuándo ha de llegar el tiempo en que nuestra penitencia corresponda á nuestras culpas?
 
@@ -192,193 +178,199 @@ Jesus, sed para mí Jesus, y salvadme.
 <!-- 25 + -->
 Allí podemos repasar, como lo aconseja el profeta Isaías, todos los años pasados, y perdidos, en la amargura de nuestro corazon, suplicando fervorosamente al Señor que nos dé gracia para aprovecharnos mejor del que comienza. Este fin y este principio del año empleado tan santamente, no puede menos de producirnos mil bendiciones del cielo.
 
-3. Aquellas personas que no pudieren vacar á estos piadosos ejercicios por la noche, podrán madrugar mas de lo ordinario por la mañana, adelantándose á bendecir al Señor desde que comienza á rayar el dia, que todo debe consagrársele con particular fervor. Rezarán tambien la letanía de la Virgen, por la mañana al fin de la misa, y por la tarde cuando hagan Ja estacion y visita del Sacramento. En levantándose, rezarán el salmo 62 : Deus, Deus metus, ad te de luce vigilo; y es admirable devocion rezarle todas las mañanas al tiempo de vestirse, por ser muy oportuno para aquel tiempo.
+3. Aquellas personas que no pudieren vacar á estos piadosos ejercicios por la noche, podrán madrugar mas de lo ordinario por la mañana, adelantándose á bendecir al Señor desde que comienza á rayar el dia, que todo debe consagrársele con particular fervor. Rezarán tambien la letanía de la Virgen, por la mañana al fin de la misa, y por la tarde cuando hagan la estacion y visita del Sacramento. En levantándose, rezarán el salmo 62: Deus, Deus meus, ad te de luce vigilo; y es admirable devocion rezarle todas las mañanas al tiempo de vestirse, por ser muy oportuno para aquel tiempo.
 
 # Día 2. San Macario de Alejandría
 
-San Macario, de quien hoy hace mencion el Martirologio romano, nació cn Alejandría, gapital del inferior Egipto, al principio del cuarto siglo. Su nacimiento fué tan humilde, y sus padres tan pobres, que se vió obligado á pasar los primeros años en servicio de un panadero. E.
+San Macario, de quien hoy hace mencion el Martirologio romano, nació en Alejandría, capital del inferior Egipto, al principio del cuarto siglo. Su nacimiento fué tan humilde, y sus padres tan pobres, que se vió obligado á pasar los primeros años en servicio de un panadero.
 
-A Jos treinta años de su edad, movido de un fervoroso deseo de ser santo, se fué 4 sepultar en un espantoso desierto. Los primeros ejercicios de su soledad pasaron por prodigios de abstinencia. Por espacio de
+A los treinta años de su edad, movido de un fervoroso deseo de ser santo, se fué á sepultar en un espantoso desierto. Los primeros ejercicios de su soledad pasaron por prodigios de abstinencia. Por espacio de
 
 <!-- 27 + -->
-siete años no comió mas que yerbas crudas. Los tres años siguientes se contentó con cuatro ó cinco onzas de pan 'al día, y nunca durmió mas que dos horas.
+siete años no comió mas que yerbas crudas. Los tres años siguientes se contentó con cuatro ó cinco onzas de pan al día, y nunca durmió mas que dos horas.
 
-En tiempo de cuaresma doblaba sus austeridades. Una de ellasla pasó enteramente sin echarse ni sentarse, haciendo siempre orácion en pié ó de rodillas; y, por un milagro bien singular, no comia nibebia sino el domingo. No hubo hombre mas ingenioso en mortificar sus sentidos y en hacerlos padecer.
+En tiempo de cuaresma doblaba sus austeridades. Una de ellas la pasó enteramente sin echarse ni sentarse, haciendo siempre oracion en pié ó de rodillas; y, por un milagro bien singular, no comia ni bebia sino el domingo. No hubo hombre mas ingenioso en mortificar sus sentidos y en hacerlos padecer.
 
-Habiendo pisado un dia cierto insecto que le mordia, aunque ejecutó esta accion sin libertad, coh el primer movyimiento del dolor, le tuvo muy gr ande de esta que le pareció demasiada delicadeza, y se condenóá pasar seis meses en un desierto de Escitia, inhabitable por la multitud de insectos y de sabandijas, que ahuyentaban de él aun á las mismas fieras.
+Habiendo pisado un dia cierto insecto que le mordia, aunque ejecutó esta accion sin libertad, con el primer movimiento del dolor, le tuvo muy grande de esta que le pareció demasiada delicadeza, y se condenó á pasar seis meses en un desierto de Escitia, inhabitable por la multitud de insectos y de sabandijas, que ahuyentaban de él aun á las mismas fieras.
 
-Con estas mismas armas venció tambien al demonio de la impureza; porque, atormentado de los estímulos de la carne, se metió por otros seis meses en un barranco, infestado de avispas, cuyos aguijones eran tan penetrantes, que pasaban la piel de un jabalt. Salió de alli tan desfigurado, que no se le podia conocer sino por la voz, y el enemigo quedó tan corrido, que nunca volvió a tentarle en la misma especie,
+Con estas mismas armas venció tambien al demonio de la impureza; porque, atormentado de los estímulos de la carne, se metió por otros seis meses en un barranco, infestado de avispas, cuyos aguijones eran tan penetrantes, que pasaban la piel de un jabalí. Salió de allí tan desfigurado, que no se le podia conocer sino por la voz, y el enemigo quedó tan corrido, que nunca volvió á tentarle en la misma especie.
 
-En medio de tan excesivas penitencias, le parecia que era nada lo que hacia para salvarse. Lleno de bajisimos sentimientos de sí mismo, resolvió ir á buscar á otros solitarios para aprender de ellos las virtudes que a su parecer le faltaban. Tanta verdad es que la humildad fué siempre la virtud universal de todos los santos,
+En medio de tan excesivas penitencias, le parecia que era nada lo que hacia para salvarse. Lleno de bajísimos sentimientos de sí mismo, resolvió ir á buscar á otros solitarios para aprender de ellos las virtudes que á su parecer le faltaban. Tanta verdad es que la humildad fué siempre la virtud universal de todos los santos.
 
-Fué pues Macario al célebre desier to de Tabenas para aprovecharse de los ejemplos de tantos religiosos que florecian en él , cuya reputacion se habia extendido por todo el mundo, Pero, aunque se distrazó en traje de un pobre oficial , san Pacomio le conoció;
+Fué pues Macario al célebre desierto de Tabenas para aprovecharse de los ejemplos de tantos religiosos que florecian en él, cuya reputacion se habia extendido por todo el mundo. Pero, aunque se disfrazó en traje de un pobre oficial, san Pacomio le conoció;
 
-<!-- 28 -->
-y no pudiendo sufrir nuestro santo las honras que le hacian en aquella soledad, fué á buscar un asilo ásu humildad en los desiertos de Nitria. Pero no estuvo alli mucho tiempo; porque, informado el patriarca de Alejandría de su eminente virtud, le ordeno de presbitero, por mas que se resistió a ser elevado á esta sagrada dignidad.
+<!-- 28 + -->
+y no pudiendo sufrir nuestro santo las honras que le hacian en aquella soledad, fué á buscar un asilo á su humildad en los desiertos de Nitria. Pero no estuvo allí mucho tiempo; porque, informado el patriarca de Alejandría de su eminente virtud, le ordenó de presbítero, por mas que se resistió á ser elevado á esta sagrada dignidad.
 
-Luego que se vió revestido de tan superior carácter, solo pensó en hacer una vida mas penitente y mas perfecta. Dejó los desiertos conocidos, y se fué a sepultar en una de las mas horribles soledades de la Libia , que se llamó despues el yermo de las celdas, por las muchas que fabricaron en él los innumerables que concurrieron de todas partes.
+Luego que se vió revestido de tan superior carácter, solo pensó en hacer una vida mas penitente y mas perfecta. Dejó los desiertos conocidos, y se fué á sepultar en una de las mas horribles soledades de la Libia, que se llamó despues el yermo de las celdas, por las muchas que fabricaron en él los innumerables que concurrieron de todas partes.
 
-Aunque el deseo de nuestro santo era vivir solitario y desconocido, fué preciso rendirse á los ruegos de sus nuevos discípulos, que, queriendo imitar sus ejemplos, tenian tambien necesidad de sus exhortaciones, ni el órden de presbitero le permitia tener ocioso el sagrado ministerio que con él habia recibido; y así, trabajando en su propia perfeccion, se dejó persuadir á trabajar tambien en la de los prójimos. Pero las atenciones del zelo en nada dismmuyeron las de sus penitencias. Eran siempre eficaces sus sermones, porque iban acompañados con sus ejemplos. Ocupaba todo el tiempo en oracion, en ejercicios de caridad y en obras manuales.
+Aunque el deseo de nuestro santo era vivir solitario y desconocido, fué preciso rendirse á los ruegos de sus nuevos discípulos, que, queriendo imitar sus ejemplos, tenian tambien necesidad de sus exhortaciones, ni el órden de presbítero le permitia tener ocioso el sagrado ministerio que con él habia recibido; y así, trabajando en su propia perfeccion, se dejó persuadir á trabajar tambien en la de los prójimos. Pero las atenciones del zelo en nada disminuyeron las de sus penitencias. Eran siempre eficaces sus sermones, porque iban acompañados con sus ejemplos. Ocupaba todo el tiempo en oracion, en ejercicios de caridad y en obras manuales.
 
 Nunca dejó de hacer oracion cien veces entre dia, y casi toda la noche; de manera que se podia decir que su vida era una oracion continuada. En cierta ocasion pasó dos dias enteros con sus noches sin perder de vista á Dios un solo momento, y sin padecer la mas mínima distraccion.
 
 En medio de tener nuestro santo tan mortificados los sentidos, y de luchar perpetuamente contra los movimientos del corazon, permitió Dios, para
 
 <!-- 29 + -->
-purificarle mas, que fuese molestado la mayor parte de su vida con diferentes géneros de tentaciones. Eran las mas frecuentes unos violentos deseos de penitencias excesivas, grandes ansias de ejercitarse en - buenas obras que no le convenian, y continuos impulsos de emprender viajes de devocion que no le erannecesarios ; pero en todas estas tentaciones quedó siempre avergonzado el tentador.
+purificarle mas, que fuese molestado la mayor parte de su vida con diferentes géneros de tentaciones. Eran las mas frecuentes unos violentos deseos de penitencias excesivas, grandes ansias de ejercitarse en buenas obras que no le convenian, y continuos impulsos de emprender viajes de devocion que no le eran necesarios; pero en todas estas tentaciones quedó siempre avergonzado el tentador.
 
-Fatigado un dia de estos deseos importunos, se echó á cuestas un costal lleno de arena, y anduvo cargado con él por todo el desierto. Preguntado por uno de sus discipulos, porqué se cansaba inútilmente de aquella manera, respondió : Por atormentar á quien me alormenta, y por contentar el hipo que tengo de hacer viajes. Esta accion tan generosa desarmó al enemigo ; y dándose Dios por satisfecho de la humildad y de la paciencia de su siervo, le restituyó luego la paz del corazon, y le concedió tan grande imperio sobre los demonios, que bastaba acudir á Macario para librarse de todas las tentaciones.
+Fatigado un dia de estos deseos importunos, se echó á cuestas un costal lleno de arena, y anduvo cargado con él por todo el desierto. Preguntado por uno de sus discipulos, porqué se cansaba inútilmente de aquella manera, respondió: Por atormentar á quien me atormenta, y por contentar el hipo que tengo de hacer viajes. Esta accion tan generosa desarmó al enemigo; y dándose Dios por satisfecho de la humildad y de la paciencia de su siervo, le restituyó luego la paz del corazon, y le concedió tan grande imperio sobre los demonios, que bastaba acudir á Macario para librarse de todas las tentaciones.
 
-Sobre todo, tuvo don particular para descubrir y para vencer la malicia y los artificios del tentador. Reficre Paladio que, habiéndole consultado un dia sobre los pensamientos que se le habian ofrecido de dejar la oracion, á causa de las continuas distracciones que padecia en ella : Guardate bien, le respondió el santo, de dejarte vencer de una tentacion tan peligrosa; antes bien cuando scan mas importunas lus Tistracciones, entonces has de alargar la oracion un poco Ras , y has de responder al enemigo que si no sabes orar, por lo menos sabrás estarte en tu oratorio. Esto consejo tan saludable produjo luego su cfecto,
+Sobre todo, tuvo don particular para descubrir y para vencer la malicia y los artificios del tentador. Refiere Paladio que, habiéndole consultado un dia sobre los pensamientos que se le habian ofrecido de dejar la oracion, á causa de las continuas distracciones que padecia en ella: Guardate bien, le respondió el santo, de dejarte vencer de una tentacion tan peligrosa; antes bien cuando sean mas importunas las distracciones, entonces has de alargar la oracion un poco mas, y has de responder al enemigo que si no sabes orar, por lo menos sabrás estarte en tu oratorio. Este consejo tan saludable produjo luego su efecto.
 
-Lo mismo le sucedia con casí todas las palabras que articulaba. Pasando un dia el rio Nilo en compañía de dos coroneles del ejército del Emperador, le dijo uno de ellos: ; Dichosos vosotros los monjes, que así
+Lo mismo le sucedia con casi todas las palabras que articulaba. Pasando un dia el rio Nilo en compañía de dos coroneles del ejército del Emperador, le dijo uno de ellos: ¡Dichosos vosotros los monjes, que así
 
 <!-- 30 + -->
-os burlais del mundo ! Respondicie el santo : ¡ Y desventurados vosotros los cortesanos, porque no veis que el mundo se burla de vosotros ! Fueron tan eficaces estas palabras, que aquel oficial renunció luego su empleo, retiróse del mundo, y se hizo religioso.
+os burlais del mundo! Respondióle el santo: ¡Y desventurados vosotros los cortesanos, porque no veis que el mundo se burla de vosotros! Fueron tan eficaces estas palabras, que aquel oficial renunció luego su empleo, retiróse del mundo, y se hizo religioso.
 
-A la eminente virtud de nuestro santo parece que solo le faltaba tener alguna parte en Ja cruel persecucion que por aquel tiempo hácian los arrianos á la Iglesia; pero presto le hizo Dios esta merced. San Macario, invencible defensor de la divinidad de Jesucristo, fue desterrado por cl emperador Valente a una isla cuyos habitadores todos eran paganos; pero ápenas llegó a ella el glorioso confesor de Cristo, cuando se hizo cristiana toda la isla; lo que obligó á los arrianos ávolverle á enviar á su primera soledad. Allí, consumido al rigor de sus penitencias, admirado por sus emincntes virtudes, y dotado del don de profecía y de milagros, murió colmado de mncrecimientos el año de 405, a los ttoventa y nueve de su edad.
+A la eminente virtud de nuestro santo parece que solo le faltaba tener alguna parte en la cruel persecucion que por aquel tiempo hacian los arrianos á la Iglesia; pero presto le hizo Dios esta merced. San Macario, invencible defensor de la divinidad de Jesucristo, fué desterrado por el emperador Valente á una isla cuyos habitadores todos eran paganos; pero apenas llegó á ella el glorioso confesor de Cristo, cuando se hizo cristiana toda la isla; lo que obligó á los arrianos á volverle á enviar á su primera soledad. Allí, consumido al rigor de sus penitencias, admirado por sus eminentes virtudes, y dotado del don de profecía y de milagros, murió colmado de merecimientos el año de 405, á los noventa y nueve de su edad.
 
-SAN ISIDORO, ogisPO Y MÁRTIR.
+#### SAN ISIDORO, OBISPO Y MÁRTIR.
 
-San Isidoro, de quien este dia hace conmemoracion el Martirologio romano, segun nos instruyen varios escritores nacionales, fué natural de la ciudad de Sevilla, descendiente de ilustres y esclarecidos progenitores, que, interesados en la educacion del niño segun las máximas de la religion eristiana, hicieron desde luego eficaces sus deseos mediante sus hucnas disposiciones. Aplicado 4 las ciencias naturales, como se hailaba dotado de un ingenio excelente, hizo en ellas maravillosos progresos, de forma que va en su juventud estuvo reputado por uno de los sabios. Por 3U extraordinario mérito fué elevado a la
+San Isidoro, de quien este dia hace conmemoracion el Martirologio romano, segun nos instruyen varios escritores nacionales, fué natural de la ciudad de Sevilla, descendiente de ilustres y esclarecidos progenitores, que, interesados en la educacion del niño segun las máximas de la religion cristiana, hicieron desde luego eficaces sus deseos mediante sus buenas disposiciones. Aplicado á las ciencias naturales, como se hallaba dotado de un ingenio excelente, hizo en ellas maravillosos progresos, de forma que ya en su juventud estuvo reputado por uno de los sabios. Por su extraordinario mérito fué elevado á la
 
 <!-- 31 + -->
-dignidad de cónsul, ó de magistrado con este honor, introducida por los Romanos en las colonias de España, en cuyo Empleo se portó con tan universal reputacion, que el desempeño de todas sus obligaciones y cargos fué el mayor elogio y el mayor crédito del acierto de su eleccion. Procedia en todo con tanta prudencia , justificacion y rectitud ; que en él se admiraban todas las virtudes de los mas santos prelados eclesiásticos. Tbale disponiendo la divina Providencia para esta alta dignidad, á fin de que, despues de haber hecho en el un modelo de ministros perfectos en la republica, fuese asimismo ejemplar de los obispos mas santos en la Iglesia. Sucedió asi con efecto, pues, siendo notorid'en toda España la fama de su justificacion, y con especialidad la de su zelo ardiente por la religion católica, congregados los obispos comprovinciales , clero y pueblo, segun costumbre de aquellas edades, en la ciudad de Zarogoza, para elegir sucesor de Valerio III en aquella catedra, nombraron á Isidoro con general aplauso.
+dignidad de cónsul, ó de magistrado con este honor, introducida por los Romanos en las colonias de España, en cuyo empleo se portó con tan universal reputacion, que el desempeño de todas sus obligaciones y cargos fué el mayor elogio y el mayor crédito del acierto de su eleccion. Procedia en todo con tanta prudencia, justificacion y rectitud, que en él se admiraban todas las virtudes de los mas santos prelados eclesiásticos. Íbale disponiendo la divina Providencia para esta alta dignidad, á fin de que, despues de haber hecho en él un modelo de ministros perfectos en la república, fuese asimismo ejemplar de los obispos mas santos en la Iglesia. Sucedió así con efecto, pues, siendo notoria en toda España la fama de su justificacion, y con especialidad la de su zelo ardiente por la religion católica, congregados los obispos comprovinciales, clero y pueblo, segun costumbre de aquellas edades, en la ciudad de Zarogoza, para elegir sucesor de Valerio III en aquella cátedra, nombraron á Isidoro con general aplauso.
 
-Colocado en esta silla, este varon apostólico se mostró desde luego como padre y vigilante pastor en el cumplimiento de su ministerio episcopal, Surtió ron abundancia de saludables pastos á su rebaño, atendió á la reforma de sus costumbres, y no omitió diligencia alguna que pudiera contribuir á acreditar su gran vigilancia en órdenála disciplina eclesiástica. Basta, en comprobacion de su zelo, el especial elogio que mereció del sumo pontifice Hilario (en la deci- Sion de la consulta hecha por Ascanio, primado de Tarragona, y demas obispos comprovinciales ); sobre los justisimos procedimientos de nuestro santo contra Silvano, obispo de Calahorra, con motivo de la injusta consasracion que hizo este de cierto prelado, sín aprobacion ni consentimiento del metropolitano, y contra las reglas prescriptas en las
+Colocado en esta silla, este varon apostólico se mostró desde luego como padre y vigilante pastor en el cumplimiento de su ministerio episcopal. Surtió con abundancia de saludables pastos á su rebaño, atendió á la reforma de sus costumbres, y no omitió diligencia alguna que pudiera contribuir á acreditar su gran vigilancia en órden á la disciplina eclesiástica. Basta, en comprobacion de su zelo, el especial elogio que mereció del sumo pontifice Hilario (en la decision de la consulta hecha por Ascanio, primado de Tarragona, y demás obispos comprovinciales), sobre los justísimos procedimientos de nuestro santo contra Silvano, obispo de Calahorra, con motivo de la injusta consagracion que hizo este de cierto prelado, sin aprobacion ni consentimiento del metropolitano, y contra las reglas prescriptas en los
 
 <!-- 32 + -->
-sagrados Cánones; á quien no pudiendo separar del atentado con sus nerviosas cartas, como diestro en el manejo de negocios de esta gravedad, recurrió a los remedios mas fuertes y eficaces.
+sagrados Cánones; á quien no pudiendo separar del atentado con sus nerviosas cartas, como diestro en el manejo de negocios de esta gravedad, recurrió á los remedios mas fuertes y eficaces.
 
-No satisfecho con sús incesantes fatigas apostólicas dentro de los límites de su obispado, pasó á otras provincias infectadas con los errores de la herejta , a ilustrarlas con-la luz del Evangelio. Supo que Ayax, apóstata Gálata, inficionado con la peste. arriana, pervirtió á los Suevos, dueños de Galicia por entónces, auxiliado de Ramismundo su rey, manchado con el mismo contagio ; y, encendido de aquel zelo santo que constituye el caracter de los varones apostólicos, se presentó a defender la fe católica en la capital de Orense, llamada Anfiloquía en la antiguedad, cuya semejanza de denominacion con la de Antioquía, ha dado motivo á algunos escritores, que, arreglados al Martirologio romano, donde con facilidad se pudo cometer igual equivocacion, atribuyan a aquella ciudad de Grecia este héroe español, En este pueblo predicó con espíritu magnánimo contra la impiedad de los herejes arrianos, blasfemos sacrilegos, que se atrevieron a negar la consustancialidad de la segunda persona de la santisima Trinidad con el Eterno Padre, instruyendo á los oyentes en la verdadera inteligencia del dogma católico , conforme le cree y confiesa nuestra santa fe, en el inefable misterio de la Encarnacion; explicandoles con Ja mayor claridad las sentencias de la santa Escritura donde se apoya, y manifestandoles con la misma la perversa glosa con que los Arriattos las convertian en comprobacion de su impiedad.
+No satisfecho con sus incesantes fatigas apostólicas dentro de los límites de su obispado, pasó á otras provincias infectadas con los errores de la herejía, á ilustrarlas con la luz del Evangelio. Supo que Ayax, apóstata Gálata, inficionado con la peste arriana, pervirtió á los Suevos, dueños de Galicia por entónces, auxiliado de Ramismundo su rey, manchado con el mismo contagio; y, encendido de aquel zelo santo que constituye el carácter de los varones apostólicos, se presentó á defender la fe católica en la capital de Orense, llamada Anfiloquía en la antigüedad, cuya semejanza de denominacion con la de Antioquía, ha dado motivo á algunos escritores, que, arreglados al Martirologio romano, donde con facilidad se pudo cometer igual equivocacion, atribuyan á aquella ciudad de Grecia este héroe español. En este pueblo predicó con espíritu magnánimo contra la impiedad de los herejes arrianos, blasfemos sacrilegos, que se atrevieron á negar la consustancialidad de la segunda persona de la santísima Trinidad con el Eterno Padre, instruyendo á los oyentes en la verdadera inteligencia del dogma católico, conforme le cree y confiesa nuestra santa fe, en el inefable misterio de la Encarnacion; explicándoles con la mayor claridad las sentencias de la santa Escritura donde se apoya, y manifestándoles con la misma la perversa glosa con que los Arrianos las convertian en comprobacion de su impiedad.
 
-Como la herejía cuando t10 puede engañar á los hombres intenta perderles, y en defecto de razones recurre 4 los acostumbrados artificios de la malicia, vencidos los herejes por la predicacion de Isidoro, reconociendo Ja impresion que hacia su verdadera
+Como la herejía cuando no puede engañar á los hombres intenta perderles, y en defecto de razones recurre á los acostumbrados artificios de la malicia, vencidos los herejes por la predicacion de Isidoro, reconociendo la impresion que hacia su verdadera
 
 <!-- 33 + -->
-doctrina en el corazon de los fieles desengañados, no suficientes a intimidar la valentia de su espiritu las varias molestias é injurias que le causaron, tomaron el partido de darle muerte, como lo hicieron' clandestinamente en 2 de enero del año 466, rigiendo Hilario, sumo pontífice, la catedra apostólica , el reino de España Eurico, godo, y Ramismundo, arriano, el de Galicia.
+doctrina en el corazon de los fieles desengañados, no suficientes á intimidar la valentía de su espíritu las varias molestias é injurias que le causaron, tomaron el partido de darle muerte, como lo hicieron clandestinamente en 2 de enero del año 466, rigiendo Hilario, sumo pontífice, la cátedra apostólica, el reino de España Eurico, godo, y Ramismundo, arriano, el de Galicia.
 
-Arrojado el cuerpo del santo prelado al rio Miño, contiguo á dicho pueblo, extraido de él por los católicos, le dieron primeramente sepultura á sus orillas, trasladandole de allí, despues de 8 años, a la ciudad de Iviza, donde se venera de tiempo inmemorial con el correspondiente culto, cuya tradicion sobre lo dicho confirma la opinion de los escritores nacionales que estiman á nuestro santo originario de España,
+Arrojado el cuerpo del santo prelado al rio Miño, contiguo á dicho pueblo, extraido de él por los católicos, le dieron primeramente sepultura á sus orillas, trasladándole de allí, despues de 8 años, á la ciudad de Iviza, donde se venera de tiempo inmemorial con el correspondiente culto, cuya tradicion sobre lo dicho confirma la opinion de los escritores nacionales que estiman á nuestro santo originario de España.
 
 ### Martirologio romano
 
-La Octava de S. Estévan, primer mártir,
+La Octava de san Estévan, primer mártir.
 
-En Roma, la memoria de muchos santos mártires, quienes, despreciando un edicto del emperador Diocleciano (1), por el que ordenaba estc príncipe entregar
+En Roma, la memoria de muchos santos mártires, quienes, despreciando un edicto del emperador Diocleciano, por el que ordenaba este príncipe entregar
 
-(1) Diocleciano hizo formar este ediclo el año diez y nueve de su reinado, hácia el fin de febrero, Sin embargo no se publicó, como nota san Agustin ( Ciudad de Dios, lib. Xvi11, cap. 52), sino hácia la fiesta de la Pascua, al principio de la segunda persecución de la lglesia; y fué ejecutado con una crueldad extremada , segun las órdenes del emperador , que babia imaginado por este medio abolir enteramente el cristianismo, Hubo bastante número de cristianos débiles, en quienes el temor de los tormentos hizo tal impresion, que entregaron lodos los libros sagrados que tenian, y fueron calificados con el nombre de traditores; pero tambien bnbo muchos mas que prefirieron la muerte á entregar los libros á los perseguidores. Sin duda son estos bienaventurados mártires de los que hace hoy mencion el Martirologio ; y aunque no hayan sufrido todos En el mismo día, ni cu el mismo lugar, la Iglesia ha escogido el día
+<!-- 34 + -->
+los libros sagrados en manos de los oficiales de la justicia, prefirieron entregar sus cuerpos á los verdugos, mejor que abandonar á los perros las cosas santas.
 
-2 de enero para honrar la memoria de todos en general, y en este día se señala su fiesta en Roma 2
-
-<!-- 34 -->
-Jos libros sagrados en manos de los oficiales de la justicia, prefirieron entregar sús cuerpos á los verdugos, mejor que abandonar á los perros las cosas santas.
+(1) Diocleciano hizo formar este edicto el año diez y nueve de su reinado, hácia el fin de febrero. Sin embargo no se publicó, como nota san Agustin (Ciudad de Dios, lib. XVIII, cap. 52), sino hácia la fiesta de la Pascua, al principio de la segunda persecucion de la Iglesia; y fué ejecutado con una crueldad extremada, segun las órdenes del emperador, que habia imaginado por este medio abolir enteramente el cristianismo. Hubo bastante número de cristianos débiles, en quienes el temor de los tormentos hizo tal impresion, que entregaron todos los libros sagrados que tenian, y fueron calificados con el nombre de traditores; pero tambien hubo muchos mas que prefirieron la muerte á entregar los libros á los perseguidores. Sin duda son estos bienaventurados mártires de los que hace hoy mencion el Martirologio; y aunque no hayan sufrido todos en el mismo dia, ni en el mismo lugar, la Iglesia ha escogido el dia 2 de enero para honrar la memoria de todos en general, y en este dia se señala su fiesta en Roma.
 
 En Antioquía, el martirio de san Isidoro obispo.
 
-En Tomes, en la provincia del Ponto, los santos Argeo , Narciso y Marcelino su hermano, jóven toda: via : habiendo sido este alistado, en tiempo del emperador Licinio, entre los soldados nuevos, y rehusando marchar, fué golpeado cruelmente ; despues se le tuvo largo tiempo en una dura prision, y por último fué arrojado al mar, donde acabó su martirio. Sus hermanos fueron muertos con la espada.
+En Tomes, en la provincia del Ponto, los santos Argeo, Narciso y Marcelino su hermano, jóven todavía: habiendo sido este alistado, en tiempo del emperador Licinio, entre los soldados nuevos, y rehusando marchar, fué golpeado cruelmente; despues se le tuvo largo tiempo en una dura prision, y por último fué arrojado al mar, donde acabó su martirio. Sus hermanos fueron muertos con la espada.
 
 En Milan, san Martiniano, obispo.
 
-En Nitria, en Egipto, san Isidoro , obispo y confesor.
+En Nitria, en Egipto, san Isidoro, obispo y confesor.
 
 El mismo dia, san Siridion, obispo.
 
-En la Tebáida , S. Macario de Alejandría, abad.
+En la Tebáida, san Macario de Alejandría, abad.
 
 La misa es en honor de san Estévan protomártir, cuya octava celebra hoy la santa Iglesia; y la oracion es la que se sigue.
 
-Omnipotenssempiterne Deus, — Todo poderoso y sempiterno qui primitias MartyruminBea-— Dios , que consagraste las pri- 1i Levilz Stephani sanguine de-- micias de los mártires con la dicasti; tribue, queesumus, ut sangre del bienaventurado le- . pro nobís intercessor exislal , vita san Estevan; suplicimoste qui pro suis eliam persecutori-— nos concedas que interceda bus cxoravil Dominum nos- por nosotros aquel que intertrum Jesum Christum Filium cedió por sus mismos enemigos tuum, qui tecum vivit, el reg- á nuestro Señor Jesucristo, lijo mat... > tuyo, que vive y reina por los siglos de los siglos.
+Omnipotens sempiterne Deus, qui primitias Martyrum in Beati Levitæ Stephani sanguine dedicasti; tribue, quæsumus, ut pro nobis intercessor existat, qui pro suis etiam persecutoribus exoravit Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit, et regnat...
 
-La epistola es de los Actos de los Apóstoles, cap. 6 y 7. In dichus illis : Stephanus — En aquellos dias : Estevan , plenus grafía, el fortitudine , lleno de gracia y fortaleza, faciebat prodigia, cel signa obraba prodigios, y grandes
+Todo poderoso y sempiterno Dios, que consagraste las primicias de los mártires con la sangre del bienaventurado levita san Estevan; suplicámoste nos concedas que interceda por nosotros aquel que intercedió por sus mismos enemigos á nuestro Señor Jesucristo, hijo tuyo, que vive y reina por los siglos de los siglos.
+
+La epístola es de los Actos de los Apóstoles, cap. 6 y 7.
+
+In diebus illis: Stephanus plenus gratia et fortitudine, faciebat prodigia et signa
 
 <!-- 35 + -->
-magna in populo. Surrexerunt autem quidam de synagoga , que appellatur Libertinorum , el Cyrenensium, el Alexandrinorum : el eorum qui erant á Cilicia el Asia, disputantes cum Stephano : el non potevan! resistere sapientia , eb spiritui, qui loquebatur. Audientes sutein hee, dissecabantur cordibus suis, el stridebant dentibus in éum. Cum autem esset Stephanus plenus Spiritu sancto , intendens in_exlum, vidit gloriam Dei, el Jesum slantem A dextris virtutis Dei. bxclamantes autem voce mag- Ba, conlinuerunt aures suas , el impetum fecerunt unanimi— ter in cum, Et ejicientes cum “extra civilalem, lapidabant : cl festes ceposuerunt veslimenta sua secus pedes adolescentis, qui vocabatur Saulus, Et lapidabant Stephanum invocantem, el dicentem : Domine Jesu, suscipe spiritum meum. Posilis autern genilns, clamavit voce magna, dicens: Domine, ne statuas ¡llis hoc peccatum, El cum hoc dixisset, obdormivit in Domino.
+magna in populo. Surrexerunt autem quidam de synagoga, quæ appellatur Libertinorum, et Cyrenensium, et Alexandrinorum, et eorum qui erant a Cilicia et Asia, disputantes cum Stephano: et non poterant resistere sapientiæ et Spiritui qui loquebatur. Audientes autem hæc, dissecabantur cordibus suis, et stridebant dentibus in eum. Cum autem esset plenus Spiritu Sancto, intendens in cælum, vidit gloriam Dei, et Jesum stantem a dextris Dei. Et ait: Ecce video cælos apertos, et Filium hominis stantem a dextris Dei. Exclamantes autem voce magna, continuerunt aures suas, et impetum fecerunt unanimiter in eum. Et ejicientes eum extra civitatem, lapidabant: et testes deposuerunt vestimenta sua secus pedes adolescentis, qui vocabatur Saulus. Et lapidabant Stephanum invocantem, et dicentem: Domine Jesu, suscipe spiritum meum. Positis autem genibus, clamavit voce magna, dicens: Domine, ne statuas illis hoc peccatum. Et cum hoc dixisset, obdormivit in Domino.
 
-maravillas en el pueblo, Mas se levantaron algunos de la sinagoga, llamada de los Libertinos, de los de Cirene y Alejandría, y de los de Cilicia y Asia á disputar con Estevan; y no podian resistir á la sabiduría y al espiritu con que hablaba. Pero al oir sus razones reventaban de ira en su interior, y rechinaban los dienles contra él. Mas Estevan, que estaba lleno del Espiritu Santo, fijando los ojos en el cielo, vió la gloria de Dios, y á Jesus que estaba en pié á la diestra de Dios. Y dijo: Te aquí, veo los cielos abiertos, y al Hijo del hombre, que está en pié á la diestra de Dios. Pero ellos, clamando á grandes voces, se taparon los oidos, y se arrojaron todos á él. Y echándole fuera de la ciudad, le apedreaban : y los testigos dejaron sus vestidos á los piés de un jóven, que se llamaba Sáulo. Y apedreaban 4 Estevan, que oraba y decia : Señor Jesus, recibe mi espíritu; y puesto de rodillas, exclamó diciendo en alta voz : Señor, no les imputeis este pecado. Y dicho esta, durmió en el Señor.
+En aquellos dias: Estevan, lleno de gracia y fortaleza, obraba prodigios, y grandes maravillas en el pueblo. Mas se levantaron algunos de la sinagoga, llamada de los Libertinos, de los de Cirene y Alejandría, y de los de Cilicia y Asia á disputar con Estevan; y no podian resistir á la sabiduría y al espíritu con que hablaba. Pero al oir sus razones reventaban de ira en su interior, y rechinaban los dientes contra él. Mas Estevan, que estaba lleno del Espíritu Santo, fijando los ojos en el cielo, vió la gloria de Dios, y á Jesus que estaba en pié á la diestra de Dios. Y dijo: He aquí, veo los cielos abiertos, y al Hijo del hombre, que está en pié á la diestra de Dios. Pero ellos, clamando á grandes voces, se taparon los oidos, y se arrojaron todos á él. Y echándole fuera de la ciudad, le apedreaban: y los testigos dejaron sus vestidos á los piés de un jóven, que se llamaba Sáulo. Y apedreaban á Estevan, que oraba y decia: Señor Jesus, recibe mi espíritu; y puesto de rodillas, exclamó diciendo en alta voz: Señor, no les imputeis este pecado. Y dicho esto, durmió en el Señor.
 
 ### Nota
 
-« Llamase Actos de los Apóstoles el libro que com- » puso san Lucas, donde se reficren los hechos de los » Apóstoles, y de los primeros discípulos de
+Llámase Actos de los Apóstoles el libro que compuso san Lucas, donde se refieren los hechos de los Apóstoles, y de los primeros discípulos de
 
 <!-- 36 + -->
-Jesucristo desde la Ascension del Salvador hasta el primer viaje que hizo el Apostol á Roma, que fué por » los años de Jesucristo de 62. »
+Jesucristo desde la Ascension del Salvador hasta el primer viaje que hizo el Apóstol á Roma, que fué por los años de Jesucristo de 62.
 
 ### Reflexiones
 
-Jamás falta el ánimo á quien quiere. No solo esto, pero siempre tiene mucha fuerza el que es fiel a la gracia. No hay que atribuir nuestra flaqueza y nuestra cobardia sino á nuestra ninguna resistencia. Los santos no tuvieron ni menos estorbos, ni menos poderosos enemigos que nosotros ; pero fueron mas perseverantes en la oración, mas fieles á la gracia, y tuvieron mayor confianza en Dios.
+Jamás falta el ánimo á quien quiere. No solo esto, pero siempre tiene mucha fuerza el que es fiel á la gracia. No hay que atribuir nuestra flaqueza y nuestra cobardia sino á nuestra ninguna resistencia. Los santos no tuvieron ni menos estorbos, ni menos poderosos enemigos que nosotros; pero fueron mas perseverantes en la oracion, mas fieles á la gracia, y tuvieron mayor confianza en Dios.
 
-¡Qué maravillas no haría cada uno de nosotros en su estado, si solamente siguiera las inspiraciones del Espírita Santo, si la gracia fuera el móvil de todas sus acciones, si no tuvieran otro principio que la mayor glória de Dios! Pero es muy poco lo que hacemos; porque tenemos demasiada parte en todo lo que obramos.
+¡Qué maravillas no haría cada uno de nosotros en su estado, si solamente siguiera las inspiraciones del Espíritu Santo, si la gracia fuera el móvil de todas sus acciones, si no tuvieran otro principio que la mayor gloria de Dios! Pero es muy poco lo que hacemos; porque tenemos demasiada parte en todo lo que obramos.
 
-Es cosa verdaderamente admirable que tanta diversidad, tanto número de gentes hubiesen conspirado contra san Estevan ; pero nunca la muchedumbre se declaró por la piedad. Mas, ¿y qué puede cesta misma muchedumbre contra la.virtud verdadera? Envidias, zelos, calumnias, autoridad, tarde ó temprano todo cede á la prudencia cristiana, aunque no todo se rinda. Empléense en hora buena todos los artificios para desacreditar, para deslucir, para oprimir á los justos; no se les tocará en el pelo de la ropa, porque estan contados por el Señor todos los cabellos de su cabeza. La mas fea malicia solo conseguirá rabiar ella de despique, arrojar espumarajos, y dar diente con diente de pura cólera. Fué apedreado san Estevan, es verdad ; ¿pero
+Es cosa verdaderamente admirable que tanta diversidad, tanto número de gentes hubiesen conspirado contra san Estevan; pero nunca la muchedumbre se declaró por la piedad. Mas, ¿y qué puede esta misma muchedumbre contra la virtud verdadera? Envidias, zelos, calumnias, autoridad, tarde ó temprano todo cede á la prudencia cristiana, aunque no todo se rinda. Empléense en hora buena todos los artificios para desacreditar, para deslucir, para oprimir á los justos; no se les tocará en el pelo de la ropa, porque están contados por el Señor todos los cabellos de su cabeza. La mas fea malicia solo conseguirá rabiar ella de despique, arrojar espumarajos, y dar diente con diente de pura cólera. Fué apedreado san Estevan, es verdad; ¿pero
 
 <!-- 37 + -->
-qué importa, si al mismo tiempo estaba viendo los cielos abiertos ; si logró tener á Jesucristo por testigo de su combate; si estaba mirando en la gloria al mismo Dios que iba a ser la recompensa de sus trabajos? ¿Se puede por ventura decir que se pierde la vida cuando se da á tan alto precio? Ah! y cuánta verdad es que un volver los ojos hácia el cielo es capaz de extinguir todo el fuego de la persecucion mas sangrienta! Nunca está lejos Jesucristo de los que combaten por él. Y quien combate á vista de tan generoso dueño, ¿qué tendra que temer? Fácilmente se perdonan las injurias cuando se tiene presente a Jesucristo. El evangelio es del cap. 23 de san Mateo. In illo tempore : Dicebat Jesus lurbis Judxorum, el principibus Sacerdotum : Ecce ego
+qué importa, si al mismo tiempo estaba viendo los cielos abiertos; si logró tener á Jesucristo por testigo de su combate; si estaba mirando en la gloria al mismo Dios que iba á ser la recompensa de sus trabajos? ¿Se puede por ventura decir que se pierde la vida cuando se da á tan alto precio? ¡Ah, y cuánta verdad es que un volver los ojos hácia el cielo es capaz de extinguir todo el fuego de la persecucion mas sangrienta! Nunca está lejos Jesucristo de los que combaten por él. Y quien combate á vista de tan generoso dueño, ¿qué tendrá que temer? Fácilmente se perdonan las injurias cuando se tiene presente á Jesucristo.
 
-En aquel tiempo: Decia Jesus á los escribas y fariseos : Ved que envio á vosotros profetas, millo ad vos prophetas, et sapientes, el scribas, el ex illis occidetis , el crucifigelis : el ex eis flagellabilis in synagogis vestris , et persequemini de civitate in civitatem : ul veniat super vos omnis sanguisjustus, qui effusus est. super terram 3 sanguine Abel justi usque ad sanguinem Zacharias, fili Barachie, quem occidistis inter templum el altare. Amen dico vobis : venient hec omnia super generalionem istam. Jerusalem, Jerusalem, quee occidis Prophetas, et lapidas eos, qui ad te missi sunt, quolies volui congregare filios tuos, quemadmodum gallina congrega! pullos sues sub alas, el noluisti? Ecce velinquetur vobis y sabios y doctores , y de ellos mataréis y crucificaréis, y de ellos azotaréis en vuestras sinagogas , y los perseguiréis de ciudad en ciudad, para que venga sobre vosotros toda la sangre inocente que 3e ha derramado sobre la tierra, desde la sangre del justo Abel ltasta la sangre de Zacarías, hijo de Baraquías, á quien matásteis entre el temploy el altar. En verdad os digo que todas estas cosas vendrán sobre esta generacion. Jerusalen, Jerusalen , que matas á los profelas, y apedreas á los que te son enviados, ¿cuantas veces quise reunir tus hijos al modo que la gallina reune sus pollos debajo de las alas, y no quisiste? Lu
+El evangelio es del cap. 23 de san Mateo.
+
+In illo tempore: Dicebat Jesus turbis Judæorum, et principibus Sacerdotum: Ecce ego mitto ad vos prophetas, et sapientes, et scribas, et ex illis occidetis, et crucifigetis, et ex eis flagellabitis in synagogis vestris, et persequemini de civitate in civitatem: ut veniat super vos omnis sanguis justus, qui effusus est super terram, a sanguine Abel justi usque ad sanguinem Zachariæ, filii Barachiæ, quem occidistis inter templum et altare. Amen dico vobis, venient hæc omnia super generationem istam. Jerusalem, Jerusalem, quæ occidis prophetas, et lapidas eos qui ad te missi sunt, quoties volui congregare filios tuos, quemadmodum gallina congregat pullos suos sub alas, et noluisti? Ecce relinquetur vobis domus vestra deserta. Dico enim vobis, non me videbitis amodo, donec dicatis: Benedictus qui venit in nomine Domini.
+
+En aquel tiempo: Decia Jesus á los escribas y fariseos: Ved que envio á vosotros profetas, y sabios y doctores, y de ellos mataréis y crucificaréis, y de ellos azotaréis en vuestras sinagogas, y los perseguiréis de ciudad en ciudad, para que venga sobre vosotros toda la sangre inocente que se ha derramado sobre la tierra, desde la sangre del justo Abel hasta la sangre de Zacarías, hijo de Baraquías, á quien matásteis entre el templo y el altar. En verdad os digo que todas estas cosas vendrán sobre esta generacion. Jerusalen, Jerusalen, que matas á los profetas, y apedreas á los que te son enviados, ¿cuántas veces quise reunir tus hijos al modo que la gallina reune sus
 
 <!-- 38 + -->
-domus vestea desería, Dico aquí que os quedará desierta enim vobis, non me videbilis vuestra casa. Porque os digo
-
-«modo, donce dicalis : Bene- que no me veréis desde ahora, dictus qui venitin nomine Do- hasta que digais : Bendito sea mini, el que viene en el nombre del Señor.
+pollos debajo de las alas, y no quisiste? He aquí que os quedará desierta vuestra casa. Porque os digo que no me veréis desde ahora, hasta que digais: Bendito sea el que viene en el nombre del Señor.
 
 ### Meditacion
 
-#### SUBRE LA RENOVACION DEL AÑO,
+#### SOBRE LA RENOVACION DEL AÑO.
 
 ### Punto primero
 
-Considera cuántos comienzan este año nuevo ton perfecta salud en la flor de su edad, que les promete una larga serie de años, y con todo eso no llegarán al fin del presente.
+Considera cuántos comienzan este año nuevo con perfecta salud en la flor de su edad, que les promete una larga serie de años, y con todo eso no llegarán al fin del presente.
 
-Ningurio murió el año pasado que no esperase vivir en el dia de año nuevo. ¿Hemos acaso conocido a mtichos que pensasen morir en el año que murieron? Dios cuenta nuestros dias muy de otra mancra que nosotros los contamos. Cogiólos la muerte de improviso; porque, ¿cuándo ha practicado la atencion de enviar á nadie recado? Alguno piensa hoy en conseguir un empleo, en edificar una casa, en lograr una rica Herencia, que dentro de ocho ó diez meses no téndrá mas que uria mortaja, un ataud, y una sepultura, ¡0 mi Dios, y qué dignos de compasion, qué desdichados son los que únicamente se apacientan de quimeras!
+Ninguno murió el año pasado que no esperase vivir en el dia de año nuevo. ¿Hemos acaso conocido á muchos que pensasen morir en el año que murieron? Dios cuenta nuestros dias muy de otra manera que nosotros los contamos. Cogiólos la muerte de improviso; porque, ¿cuándo ha practicado la atencion de enviar á nadie recado? Alguno piensa hoy en conseguir un empleo, en edificar una casa, en lograr una rica herencia, que dentro de ocho ó diez meses no tendrá mas que una mortaja, un ataud, y una sepultura. ¡Oh mi Dios, y qué dignos de compasion, qué desdichados son los que únicamente se apacientan de quimeras!
 
-¿Cuántos de aquellos á quienes hoy, á la entrada del año nuevo, se les saluda con la ceremonia y con cumplimiento de desearles un buen año, estarán acaso enla vispera de su muerte? Traigamos á la memoria todos aquellos conocidos nuestros que murieron en el año precedente. Ah! que tambien á estos se les hicieron los mismos cumplimicutos; tambien recibieron las mismas salutaciones; y con todo eso, ¿de qué les
+¿Cuántos de aquellos á quienes hoy, á la entrada del año nuevo, se les saluda con la ceremonia y con cumplimiento de desearles un buen año, estarán acaso en la víspera de su muerte? Traigamos á la memoria todos aquellos conocidos nuestros que murieron en el año precedente. ¡Ah! que tambien á estos se les hicieron los mismos cumplimientos; tambien recibieron las mismas salutaciones; y con todo eso, ¿de qué les
 
 <!-- 39 + -->
-sirvieron? Las que nosotros recibimos hoy quiza no serán mas eficaces. No hay año bueno, sino es año santo ; no hay dias huenos, si son dias vacios. ¿Qué ventaja es vivir mucho, si no se vive mejor?
+sirvieron? Las que nosotros recibimos hoy quizá no serán mas eficaces. No hay año bueno, sino es año santo; no hay dias buenos, si son dias vacíos. ¿Qué ventaja es vivir mucho, si no se vive mejor?
 
-Comparemos nuestra vida con la de los santos; sus excesivas austeridades, su fervor, sus tr abajos, su retiro, con nuestra vida mundana, delicada, tumultuosa; y concluyamos que pues tenemos las mismas obligaciones , teniendo el mismo Evangelio, lograremos tambien la misma suerte. ¿Pero podremos discurrir de esta manera, a menos que no se nos trastorne del todo el entendimiento y la razon?
+Comparemos nuestra vida con la de los santos; sus excesivas austeridades, su fervor, sus trabajos, su retiro, con nuestra vida mundana, delicada, tumultuosa; y concluyamos que pues tenemos las mismas obligaciones, teniendo el mismo Evangelio, lograremos tambien la misma suerte. ¿Pero podremos discurrir de esta manera, á menos que no se nos trastorne del todo el entendimiento y la razon?
 
-Muchos años ha que estamos haciendo grandes proyectos de conversion ; pero ¿ cuál será nuestra desgracia si morimos sin habernos convertido , sin haber hecho aquellá confesión, aquella restitución, aquella reforma? Es muy necesario (ue entre la penitencia Y la muerte haya algun intervalo, algun espacio de tiempo. Y si este año no es el de mi conversion, ¿qué motivo podré tener pára creer que me convertiré el año que viene? Pocos muriéron el año pasado que no pensasen alguna vez convertirse en el presente. Ah! que quizá se podra decir de mi otro tanto el año que sigue!
+Muchos años ha que estamos haciendo grandes proyectos de conversion; pero ¿cuál será nuestra desgracia si morimos sin habernos convertido, sin haber hecho aquella confesion, aquella restitucion, aquella reforma? Es muy necesario que entre la penitencia y la muerte haya algun intervalo, algun espacio de tiempo. Y si este año no es el de mi conversion, ¿qué motivo podré tener para creer que me convertiré el año que viene? Pocos murieron el año pasado que no pensasen alguna vez convertirse en el presente. ¡Ah! que quizá se podrá decir de mi otro tanto el año que sigue!
 
-No, Dios mio, no servirá yo de materia de compasion y de meditacion á los que me sobrevivieren. Lleno de confianza en vuestra misericordia, y con. el socorro de vuestra gracia, pretendo que este segundo dia del año sea el primero de mi conversion.
+No, Dios mio, no serviré yo de materia de compasion y de meditacion á los que me sobrevivieren. Lleno de confianza en vuestra misericordia, y con el socorro de vuestra gracia, pretendo que este segundo dia del año sea el primero de mi conversion.
 
 ### Punto segundo
 
-Considera que el entrar en olro año nuevo es una gracia muy especial ; pero el abusar de este beneficio sera una gran desdicha. Y el arrepentimiento será mucho mayor cuando estan bien prevenidas las funestas
+Considera que el entrar en otro año nuevo es una gracia muy especial; pero el abusar de este beneficio será una gran desdicha. Y el arrepentimiento será mucho mayor cuando están bien prevenidas las funestas
 
 <!-- 40 + -->
-consecuencias de esta infelicidad, y cuando se comprende bien de cuanta importancia es no abusar de esta gracia.
+consecuencias de esta infelicidad, y cuando se comprende bien de cuánta importancia es no abusar de esta gracia.
 
-Si en el momento en que he de parecer ante el tribunal de Dios se me restituyera al estado en que hoy me hallo; sí se me concediera entónces otro año para aplicarme al negocio de mi salvacion ; ¡ ó Dios, y qué milagro! Hoy tengo en mi mano todas las ventajas que podia esperar de este prodigio; ¿pues porqué no me aprovecharé de ellas?
+Si en el momento en que he de parecer ante el tribunal de Dios se me restituyera al estado en que hoy me hallo; si se me concediera entónces otro año para aplicarme al negocio de mi salvacion; ¡oh Dios, y qué milagro! Hoy tengo en mi mano todas las ventajas que podia esperar de este prodigio; ¿pues porqué no me aprovecharé de ellas?
 
-Ello es cierto que tengo de entrar en un año del cual-no he de salir. ¿Quién me puede asegurar que no es este aquel año crítico que ha de decidir mi suerte eterna? Y si lo fuere, ¿estoy bien prevenido? Y si no lo estoy , ¿en qué fundo mi serenidad ? ¿Obro con prudencia en arriesgarlo todo? ¿Puedo perder tiempo en negocio de tanta importancia? Hoy me concede Dios tiempo para apaciguar su ira, ¿será prudencia dilatar esta reconciliación para otro tiempo?
+Ello es cierto que tengo de entrar en un año del cual no he de salir. ¿Quién me puede asegurar que no es este aquel año crítico que ha de decidir mi suerte eterna? Y si lo fuere, ¿estoy bien prevenido? Y si no lo estoy, ¿en qué fundo mi serenidad? ¿Obro con prudencia en arriesgarlo todo? ¿Puedo perder tiempo en negocio de tanta importancia? Hoy me concede Dios tiempo para apaciguar su ira, ¿será prudencia dilatar esta reconciliacion para otro tiempo?
 
 Jerusalen, Jerusalen, ¿cuántas veces quise yo congregar tus hijos, como la gallina junta todos sus polluelos debajo de las alas, y tú no quisiste? Mi Dios, ¿quién tendrá valor para sufrir en la hora de la muerte una reconvencion tan vergonzosa y tan justa?
 
-¿Cuántos años te concedi, dice el Señor, para que trabajases en el negocio de tu salvacion? ¿Cuantas veces, durante el largo curso de estos años, quise convertirte, quise ponerte al abrigo contra el rigor de mi justicia, y no quisiste tú? Et noluisti, ¿Quántas veces te solicité, y aun te estreché en estas mismas meditaciones, para que reformases tus costumbres, para que abrazases el partido de la devocion , para que mudases de vida? Esas secretas inspiraciones, esos espantos interiores, esos vivos remordimientos de una conciencia justamente sobresaltada , voces mias eran, tu no les quisiste dar oidos; El moluisti_ Pues ecce
+¿Cuántos años te concedí, dice el Señor, para que trabajases en el negocio de tu salvacion? ¿Cuántas veces, durante el largo curso de estos años, quise convertirte, quise ponerte al abrigo contra el rigor de mi justicia, y no quisiste tú? Et noluisti. ¿Cuántas veces te solicité, y aun te estreché en estas mismas meditaciones, para que reformases tus costumbres, para que abrazases el partido de la devocion, para que mudases de vida? Esas secretas inspiraciones, esos espantos interiores, esos vivos remordimientos de una conciencia justamente sobresaltada, voces mias eran, tú no les quisiste dar oidos; Et noluisti. Pues ecce
 
 <!-- 41 + -->
-selinguetur domas vestra deserts : Ye aquí que esa tu casa, ese cuerpo que la servido de habitacion á esa ingrata alma, quedara desierto : Ecce sto ad ustium, ef pulso : Diez años, veinte años, treinta años ha que estoy llamando inútilmente a la puerta de tu corazon, y no bas querido abrirme; pues ve aquí que meretiro, y que estásen visperas de perderte para siempre.
+relinquetur domus vestra deserta: Ve aquí que esa tu casa, ese cuerpo que ha servido de habitacion á esa ingrata alma, quedará desierto: Ecce sto ad ostium, et pulso: Diez años, veinte años, treinta años ha que estoy llamando inútilmente á la puerta de tu corazon, y no has querido abrirme; pues ve aquí que me retiro, y que estás en vísperas de perderte para siempre.
 
-Y qué, Señor, ¿será posible que la gracia que me haceis de concederme todavía algunos dias, solo ha de servir para hacer mayor mi desdicha por mi perseveralicia en mis maldades, y que todavía he de dilatar mi conversion para otro año? No, mi Dios, no quiero yo hacer mas resistencia á vuestra gracia; vos me concedeis este año Unicamente para que me convierta; pues yo me quiero convertir sin dilacion, sin reserva. Acabad, Padre de las misericordias, la obra que habeis comenzado. No quiero diferir un momento el entregarme a vos enteramente.
+Y qué, Señor, ¿será posible que la gracia que me haceis de concederme todavía algunos dias, solo ha de servir para hacer mayor mi desdicha por mi perseverancia en mis maldades, y que todavía he de dilatar mi conversion para otro año? No, mi Dios, no quiero yo hacer mas resistencia á vuestra gracia; vos me concedeis este año únicamente para que me convierta; pues yo me quiero convertir sin dilacion, sin reserva. Acabad, Padre de las misericordias, la obra que habeis comenzado. No quiero diferir un momento el entregarme á vos enteramente.
 
 ### Jaculatorias
 
-Dizi, nune cepi : hec mutatio dextere Excelsi. Salm. 76. Esto es hecho; ya yo lo heprometido; ahora comienzo, y reconozco que esta gran mudanza es obra del Todopoderoso, Recogitabo tibi omnes anños meos in amaritudine anime mee. Isai. 38.
+Dixi, nunc cœpi: hæc mutatio dexteræ Excelsi. Salm. 76.
 
-Yo quiero, Señor, con el socorro de vuestra gracia, que este año repare todas las quiebras de los años precedentes. Voy á repasar estos años en la amargura de mi corazon, exáminando lo mal que he usado de ellos.
+Esto es hecho; ya yo lo he prometido; ahora comienzo, y reconozco que esta gran mudanza es obra del Todopoderoso.
+
+Recogitabo tibi omnes annos meos in amaritudine animæ meæ. Isai. 38.
+
+Yo quiero, Señor, con el socorro de vuestra gracia, que este año repare todas las quiebras de los años precedentes. Voy á repasar estos años en la amargura de mi corazon, examinando lo mal que he usado de ellos.
 
 ### Propósitos
 
-1. Examina y anota con cuidado los vicios ó las inclihaciones principales de que debes reformarte;
+1. Examina y anota con cuidado los vicios ó las inclinaciones principales de que debes reformarte;
 
 <!-- 42 + -->
-determina los medios de que te has de valer para estarcforma, y comunica sin perder tiempo con tu confesor el plan de vida que piensas seguir en adelante. No dilates un punto poner en práctica una instruccion tan: saludable; porque en este particular es muy nociva cualquiera dilacion.
+determina los medios de que te has de valer para esta reforma, y comunica sin perder tiempo con tu confesor el plan de vida que piensas seguir en adelante. No dilates un punto poner en práctica una instruccion tan saludable; porque en este particular es muy nociva cualquiera dilacion.
 
-2. Haz en este dia con especial fervor la oracion y los demás ejercicios espirituales. Oye misa con tal devocion, con tal respeto, que sea como fruto y como prueba de la nueva reformacion ; y siendo muy conveniente comenzar siempre este género de conversiones por algun acto generoso, por algun sacrificio, mira si has recibido algun disgustó de alguna persona, si te han ofendido en algo , y con la ocasion del año nuevo practica con ella alguna atencion, ó anticipate a ir á visitarla. Guárdate bien de detenerte en puntillos sobre la igualdad ó desigualdad de la sangre , y mucho menos sobre la calidad del agravio. Nuestra religion condena todas esas quisquillosas delicadezas, y siempre hay un mérito singular y una verdadera grandeza de alma en todo lo que se hace por amor de Dios,
+2. Haz en este dia con especial fervor la oracion y los demás ejercicios espirituales. Oye misa con tal devocion, con tal respeto, que sea como fruto y como prueba de la nueva reformacion; y siendo muy conveniente comenzar siempre este género de conversiones por algun acto generoso, por algun sacrificio, mira si has recibido algun disgusto de alguna persona, si te han ofendido en algo, y con la ocasion del año nuevo practica con ella alguna atencion, ó anticípate á ir á visitarla. Guárdate bien de detenerte en puntillos sobre la igualdad ó desigualdad de la sangre, y mucho menos sobre la calidad del agravio. Nuestra religion condena todas esas quisquillosas delicadezas, y siempre hay un mérito singular y una verdadera grandeza de alma en todo lo que se hace por amor de Dios.
 
-3. El ejemplo de san Estévan , cuya octava celebra hoy lasanta Iglesia , puede alentarnos á practicar esta accion. Son inútiles los proyectos de conversion y de reforma si no se desciende á cosas particulares, y si desde luego no se comienza á poner en ejecucion estos proyectos:
-
-ST GLEN OEA, Na
+3. El ejemplo de san Estévan, cuya octava celebra hoy la santa Iglesia, puede alentarnos á practicar esta accion. Son inútiles los proyectos de conversion y de reforma si no se desciende á cosas particulares, y si desde luego no se comienza á poner en ejecucion estos proyectos.
 
 <!-- 44 -->
 # Día 3. Santa Genoveva, vírgen
@@ -1354,47 +1346,6 @@ El Señor me gobierna, y nada me faltará.
 
 # Día 9. La dominica infraoctava de la Epifanía
 
-En la octava de la Epifanía siempre concurre por precision un domingo, que no puede fijarse á dia del mes determinado, porque tados los años se muda, Por eso esta meditacion servirá para el dia en que concurriere el domingo, y las antecedentes se colo= carán en los dias que las correspondieren.
-
-Dice san Agustin en el sermon tercero del viernes despues de Pascua, que Cristo fué bautizado en domingo, que en domingo hizo el primer milagro; y nota el santo que eri este primer dia de la semana hizo el Señor las mayores maravillas. Considera, dice $. Agustin, cuán digno de nuestra veneracion es este dia del Señor. En domingo fué criada la luz ; en domingo pasaron los Israelitás el mar Bermejo a pié enjuto; en domingo cayó la primera vez el maná para alimentar al pueblo en el desierto; en domingo fué bautizado el Salvador en el Jordan; en domingo convirtió el agua en vino en las bodas de Cana; en domingo hizo
-
-<!-- 139 + -->
-el milagro de los cinco panes, con que sustentó á los cinco mil hombres; en domingo resucitó ; én domingo se apareció en medio de sus discípulos estando las puertas cerradas; en domingo bajó el Espiritu santo sobre los apóstoles, y en domingo sera el dia del juicio universal, como todos lo esperamos. -
-
-Veis aquí sobrados titulos para que este dia del Señor sea venerable 4 todos los fieles. ¿Qué otras ra= zones son menester para que todos le santifiquen? Es dia privilegiado ; es dia en que cesa todo trabajo servil; pero no es este el único objeto de la ley, Para santificar este dia del Señor, deben concurrir muchos actos positivos de piedad y de religion. Es el domingo por su institucion y sus misterios el dia mas santo y el mas respetable de todos los dias; pero en estos tiempos, segunle pasa la mayor parte de los cristianos, ¿es el que mas se santifica, y el que mas se respeta?
-
-A este domingo que cae en la octava de los reyes, llamaban los griegos el domingo despues de las santas candelas. La epistola que en el se canta es la misma que ya se cantaba antes de Carlo-Magno. Es de san Pablo a los Romaños, en que los exhorta á hacer de su cuerpo una hostia viva, santa y agradable 4 Dios por el ejercicio de las virtudes cristianas; á guardarse de las máximas del mundo, á ser hombres espirituales, á reprimir todo sentimiento de orgullo y de vanidad, arreglarido sus deseos y sus pensamientos a las máximas del Evangelio; en fin, a mantenerse todos unidos por los vínculos de una mútua caridad, y á conservarse en el buen orden que manda la ley, esforzandose cada uno á cumplir con sus obligaciones,
-
-El evangelio de la misa, que ya se cantaba tambien en el séptimo siglo, es el viaje que hizo el niño Jesus á Jerusalen en tiempo de Pascua.
-
-<!-- 140 -->
-Su padre y su madre iban tres veces cada año a Jerusalen para cumplir lo que la ley ordenaba, es á saber, que todos los Judios que estuviesen en la Pales= tina , fuesen regularmente á Jerusalen en las tres fiestas principales del año, que eran la sotemnidad de la Pascua, que se celebraba en memoria de la salida de Egipto y libertad del cautiverio de Faraon; la de Pentecostes, que se solemnizaba en memoria de la ley que se dió á Moises cincuenta dias despues de la salida de Egipto ; y lafiesta delos Tabernaculos, llamada por otro nombre Senopegia, instituida en memoria de haber habitado los israelitas debajo de tabernáculos, ó de tiendas de campaña, mientras anduvieron por el desierto. Celebrabase el dia 45 de setiembre, que se llamaba Tisri, y duraba ocho dias, siendo el último el mas solemne de todos.
-
-No se sabe de qué edad comenzó a ir á Jerusalen el niño Jesus, que no perdia ocasion de honrar á su padre y á su madre. Solo se sabe, no sin admiracion, que no teniendo mas que doce años emprendió el viaje desde Nazaret a Jerusalen, que por lo menos cra camino de treinta leguas, Ya los romanos habian despojado del reino al cruel y bárbaro Arquelao : con que juzgaron María y José que no corria peligro el divino Infante , aunque fuese con ellos. Pero aunque no tenian ya que temer por parte de sus enemigos, no por eso les faltaron inquietudes y cuidados. Rara vez perdian de vista a su querido hijo, á quien tan tiernamente amaban; pero el niño, luego que se acabó la fiesta, y sus padres cumplieron con su devocion, se apartó de ellos sin hablarles palabra. -
-
-En igual de seguirlos cuando se volvian a Nazaret , se quedó en Jerusalen; y lo hizo tan secretamente, que no entraron en-cuidado hasta despues de un dia de jornada, Esta aparente inadvertencia no fué olvido
-
-<!-- 141 + -->
-de un hijo que amaban mas que su alma; antes bien fué efecto del elevadísimo concepto que tenian formado de su sabiduría divina. Desde luego se persuadieron que se habria separado de ellos para mezclarse en la tropa de los demas caminantes, por motivos superiores que no les tocaba examinar. Buscáronle hácia la noche entre los parientes , amigos y conocidos; y no hallando razon ni noticia de él, es facil considerar el cuidado y el dolor que penetra aria sus amantes corazones.
-
-Resolvieron volver inmediatamente a Jerusalen, persuadidos de que, pues no estaba con ellos, le hallarian en el templo. Con efecto, al cabo de tres dias le encontraron en él, sentado entre un corrillo de doetores en una de las galerías ó corredores que volaban al rededor del mismo templo, donde solian juntarse los doctores de la ley. Allí estaba el divino niño cnseñando á 1ns maestros con lo que les preguntaba, con lo gre les respondia, y con su modestia y con su humildad. Qtalos, y les hacia preguntas como si tuviera necesidad de aprender. Cuando hablaba, á todos admiraba su prudencia, su eficacia, el acierto de sus Tespuestas y la solidez de sus discursos.
-
-Sorprendiéronse agradablemente san José y la santísima Virgen, cuando le hallaron en una junta tan autorizada; y la madre, que le hablaba con alguna mayor libertad y confianza, le dijo con una queja amorosa : Ilijo mio, ¿cómo has hecho esto? ¿Pues no conocias que tu padre y yo te habiamos de andar buscando con mucho dolor y pena? La respuesta de Jesus á esta amorosa queja no fué sin misterio. ¿ Qué necesidad teniais de asustaros , ni tampoco de andarme buscando? ¿No podiais conocer que naturalmente estaria ocupado en alguna cosa del servicio de mi Padre ? Coma si dijera : No tuvisteis razon para entrar en tanto cuidodo acerca de mi persona , sabiendo, como sabeis,
-
-<!-- 142 + -->
-quien soy yo, cual es el fin de mi venida y la santidad de mi ministerio. No ignorais que debo ser el modelo de la perfeccion, y consiguientemente que debo hacer una vida toda nueva, toda consagrada á Dios, entera= mente desprendida de la carne y sangre, una vida toda divina; que la gloria de mi Padre debe ser el único objeto de mis acciones, la Única regla de mi " conducta ; y así en medio del amor y de los respetos con que os miro, tado debe ceder á sus órdenes y 4 su divina voluntad.
-
-No replicaron palabra María y José, y conocieron que no habian comprendido el misterio cuando sc afligieron tanto con su ausencia. Salió del templo el niño Jesus, y se vino con sus padres a Nazaret, donde vivió retirado y desconocido, sin que se sepa en particular cosa alguna de las grandes acciones de virtud que practicó. Solo quiso se supiese que profeso siem= pre una rendida obediencia á María y á José, para darnos a entender la excelencia de esta importanté virtud, que comprende todas las demás. Es humilde, es mortificado, es piadoso, es constante el que es verdadero obediente.
-
-Añade el evangelio que conforme iba creciendo cn edad, iba tambien creciendo en gracia y en sabiduría, Es cierto que su alma infinitamente santa, infinita= mente sabia por la union á la persona del Verbo, no podia crecer mas ni en sabiduría ni en gracia; pero quiso dar esta bella, esta importante leccion y docu-. mento á las personas que tratan de virtud , advirtiéndelas que cada dia deben ir aprovechando, adelan» tando y creciendo en gracia y en virtud delante de. Dios y de los hombres; porque el conservarse siem» pre en una mediania, cuando cada dia son mayores. los auxilios, degenera presto en tibieza, de fa cual. se pasa a la costumbre ; y en cl camino del cielo el. que no adelanta, anda hacia atrás, Virtud que no hace
-
-<!-- 143 + -->
-progresos, es como árbol que no crece, y al cabo se seca.
-
-No es maravilla que no se encuentre á Jesucristo entre la tropa, porque Dios no se halla entre el tumulto ni entre la muchedumbre , á menos que el mismo Señor nos meta entre ella : y aun entonces es menester que cada uno fabrique una especie de retiro ó de recogimiento interior, viviendo dentro de . si mismo si quiere gustar de Dios. Puramente por la mayor gloria de Dios dejó Cristo á sus padres para volverse al templo. ¿Es semejante el motivo que nos hace parecer tan raras veces, y siempre con tan poco respeto, en nuestras iglesias? ¿Es Ja gloria de Dios la que se busca en aquellos proyectos ambiciosos, en aquellos juegos, en aquellas diversiones , en aquellas vanidades en que se suelen pasar los domingos y los demás días de fiesta? El Salvador hien claramente nos aleccionó con sus ejemplos; nosotros no ignoramos lo que debemos hacer; ¡qué dolor, qué remordimiento padeceremos algun dia, por no haber hecho lo que debiamos !
-
-#### SAN JULIAN Y SANTA DÁASILISA, MÁRTIRES.
-
 La vida admirable de estos dos célebres héroes de la Religion cristiana, con las asombrosas particularidades que ocurrieron en el martirio de san Julian , hicieron su memoria recomendable en todo el orbe Cristiano. Nació este en la ciudad de Antioquia , metrópoli de la Siria, de padres mas distinguidos por su piedad que por la nobleza de su sangre, los cuales aplicaron sus desvelos en darle una educacion cristiana ; facilitando sus deseos , mas que todo, su hello Natural y suinclinacion alo bueno, Aplicado al estudio
 
 <!-- 144 + -->
@@ -1447,7 +1398,10 @@ En esta ejecucion sucedió el prodigio de convertirse la sangre de los mártires
 <!-- 151 -->
 ### Martirologio romano
 
-En Antioquia, la fiesta de san Julian, mártir, y de santa Basilisa, virgen, su mujer, que pasaron á una vida mas dichosa bajo los emperadores Diocleciano y Maximiano. Basilisa, habiendo guardado la virginidad con su marido, acabó tranquilamente sus dias. Pero Julian, despues que fueron martirizados con fuego un gran número de sacerdotes y ministros
+En Antioquia, la fiesta de san Julian, mártir, y de santa Basilisa, virgen, su mujer, que
+
+<!-- 160 + -->
+pasaron á una vida mas dichosa bajo los emperadores Diocleciano y Maximiano. Basilisa, habiendo guardado la virginidad con su marido, acabó tranquilamente sus dias. Pero Julian, despues que fueron martirizados con fuego un gran número de sacerdotes y ministros
 
 “de la Iglesia que se habian refugiado á su casa para evitar la crueldad de la persecucion, sufrió tormentos muy rigurosos, y fué decápitado por decreto del presidente Marciano. Sufrieron con él la muerte, Antonio, presbitero ; Anastasio, a quien resucitó Julian é hizo participante de la gracia de Jesucristo ; Celso, niño, y Marcionila su madre, con siete hcrmanos, y otros muchos de sus compañeros,
 
@@ -1460,92 +1414,6 @@ En Africa, los santos Epicteto, Jucundo, Segundo, Vital, Felix y otros siete san
 En Sebaste, en Armenia, san Pedro, obispo, hermano de san Basilio el Grande,
 
 En Ancona, san Marcelino, obispo, que con cl socorro de Dios preservó a esta ciudad de un grande incendio, segun lo escribe san Gregorio.
-
-La misa es de la dominica infraoctava de la Epifanta, y la oracion es la siguiente.
-
-Vota, quesumos , Domine, Suplicámoste, Señor, que supplicantis populi eoclesti pie-— recibas con tu acostumbrada tate prosequere : ul el que piedad las oraciones y los
-
-<!-- 152 + -->
-agenda sunt, videant; et ad implenda que viderint convalescant : Per Dominum nostrum...
-
-deseos de tu pueblo, para que conozca lo que debe hacer para agradarte, y se aliente á ejecutar lo que conociere. Por nuestro Señor Jesucristo...
-
-La epistola es de san Pablo á los Romanos en el cap. 12,
-
-Fratres + Obsecro vos per misericordiam Dei, ut exhibeatis corpora vestra hostiam viventem , sanctam , Deo placentem, rationabile obsequium vestrum, El nolite conformari huic seculo, sed reformamini in novitale sensus vestri : ut probetis que sit voluntas Dei , bona et beneplacens et perfecla. Dico cnim per gratiam que dala est mibi, omnibus - qui sunt inter vos : non plus sapere , quam oportet sapere, sed, sapere ad sobrielalem : Et unicuique sicut Deus divisit mensuram fidei. Sicut enim in uno corpore multa membra habemus , omnia antem membra non eumdem actum habent : Ita multi unum corpus sumus in Christo, singuli autem alter alterius membra : in Christo Jesu Domino nostro.
-
-Hermanos : Ruégoos por la misericordia de Dios, que le ofrezcais vuestros cuerpos como una hostia viva, saña, agradable , que es el culto racional que debeis darle. Y no querais conformaros con este siglo, antes 'bien Teformaos, renovando vuestro espiritu, para que conozcais cual seala voluntad de Dios, lo que es bueno, lo que le agrada y lo que es perfecto. Digo , pues, á todos vosotros por la gracia que se me ha cominicado, que no querais saber mas que lo que conviene saber; sino que sepais con moderacion , conforme á la niedida de la fe que Dios ha repartido á cada uno. Porque así como en un selo cuerpo tenemos mtichos miembros, y todos los miembros no tienen un mismo oficio, así tambien, aunque somos muchos, somos un solo cuerpo en Cristo; y todos somos reciprocamente miembros los unos de los otros, en Cristo Jesus nuestro Señor.
-
-<!-- 153 -->
-### Nota
-
-« Hallándose el apóstol en Corinto para pasar á » Jerusalen, escribió esta carta álos Romanos ; esto es, » principalmente á los gentiles convertidos, porque » ya habia en Roma un grande número de cristianos » cuya fe era muy conocida en todo el mundo, Escri- » bióse esta carta cerca del año 48 de Jesucristo; y aun » que fué posterior á otras muchas, se la dió el primer » lugar entre todas, ó por la importancia de sus ins- » trucciones, Ó en atencion a la ciudad de Roma, » que siempre fué respetada como el centro de la Ee- » ligion. »
-
-### Reflexiones
-
-Sinuestro cuerpo debe ser hostia viva, santa y agradable a Dios, ¿cuál debe de ser su pureza? Nada irrita tanto laira de Dios como una victima sucia y asquerosa. ¿Podemos ofrecer nuestros cuerpos á Dios sin temor, y es cristiano, es racional nuestro culto cuando le presentamos un cuerpo asquerosamente manchado por el pecado?
-
-No os confurmeis con este mundo, dice el apóstol. No hay cosa mas opuesta al espíritu y a las máximas de Jesucristo que las máximas y el espíritu del mundo. Conformarse con él, es renunciar la moral del Evangelio, es seguir el espacioso camino que guia a la perdicion. ¿Y qué otro camino sigue la mayor parte de las personas del siglo? ¿A quién se procura imitar en et mundo? ¿Quéley se sigue? ¿Qué máximas se aprenden? Aquellas personas ambiciosas y vanas, aquellas almas terrenas y sensuales, aquellas víctimas de sus propias pasiones, ¿siguen por ventura la doctrina de Jesucristo? ¿son de la misma religion que los santos? ¿sirven á un mismo Señor,.a un mismo Dios? ¿Y no hay sobrados motivos para hacer estas preguntas?
-
-<!-- 154 -->
-¿Y qué tendrán que responder las personas mundanas á cualquiera que se las haga?
-
-Reformaos , prosigue el apóstol, imbuyéndoos en máximas, en principios enteramente nuevos y contrarios ú los que hasta aqui habeis seguido. Digo : ¿y no será ya tiempo de hacerlo? ¿A qué queremos esperar para emprender esta reforma? ¿ Podráse decir que la comenzamos muy temprano cuando ya debiera estar acabada? ¿Es posible que eternamente hemos de estar diciendo que tenemos necesidad de reformarnos, y que jamás hemos de dar una pruchba de que estamos reformados? ¡Oh! ¡qué cosa tan terrible es morir solo con el plan, con el proyecto, con la idea de reforma!
-
-Perosi creemos queno necesitamos de ella, el apóstol nos desmiente, declarándonos que vivimos muy engañados si presumimos tan ventajosamente de nosotros mismos. ¡Ah! ¡que esas pasiones tan vivas, ese amor propio tan dominante, esas imperfecciones tan groseras, esas caidas tan frecuentes no son el mayor elogio, ni la mayor recomendacion de nuestra virtud! ¡Ah! ¡que deshonran mucho al cuerpo místico de Jesucristo, de quien nosotros somos miembros! Es la inocencia y la piedad en un cristiano lo que la razon en el hombre. No es consejo, que es precepto el que seamos absolutamente santos. Serlo mas, ó serlo menos, puede ser consejo; pero serlo absolutamente, es precepto riguroso,
-
-El evangelio es del capitulo 2 de san Lucas.
-
-Cum factus essel Jesus anno- Siendo ya Jesus de doce run duodecim, ascendentibus años, subieron sus padres á ¡lis Jerosolymam secundum Jerusalen, como lo acostumconsuetudinem diei fesli con- braban en, el tiempo de lá summatisque diebus, cum re- solemnidad; y volviéndose dirent, remansit puer Jesus in despues de concluida la fiesta, Jerusalem, el non cognoverunt se quedó el niño Jesus en parentes ejus. Existimantes au- Jerusalen, sin que lo advirtic=
-
-<!-- 155 + -->
-tem illum esse in comilatu, venerun? ¡ler diei , el require bant cum inter cognatos el notos. El non invenicntes, regressi sunt in Jerusalem, requirentes eum. Et factum ast, post triduum invencrunt Mum in templo sedentem in medio doctorum, audientem illos, et interrogantem cos. Stupebant aulem omnes qui cum audiebant super prudena, et responsis ejus. Et videntes admirali sunt, El dixit mater ejus ad illum : Filio, quid fecisti nobis sie? ecce pater tuus ct ego dolenics querebamus te. Etait ad illos : Quid est quod me quzerebatis? nesciebafis quia in his, que Patris mei sunt, oportel me esse? El ips: non intellexerunt verbun , quod locutus est ac eos. El descendil cum eis, el veni! Nazarcth , el erat subditus lis, Et mater jus conservabat onnia verba hecin corde suo. Et Jesus proficiebat sapientia, el tale, el gratia spul Deum, ct homines.
-
-sen sus padres. Y juzgando que vendria entre la comitiva , caminaron una jornada, y le buscaban entre sys parientes y conocidos. Mas no hallándole , se volvieron á Jerusalen á buscarle. Y sucedió que despues de tres dias le hallaron en el teinplo, sentado en medio de los doctores, escuchándolos y laciéndoles preguntas. Y todos los que le oian se pasmaban de su sabiduría y de sus respuestas. Y viéndole sus padres se admiraron, y su madre le dijo : Hijo, ¿porqué has hecho esto con nosotros ? hé aquí tu padre y yo te buscábamos llenos de dolor. Y les dijo : ¿ Y porqué me buscabais ? ¿no sabiais que debo
-
-“ emplearme en la obediencia de mi Padre ? Mas cllos no entendieron lo que querian decir estas palabras. Y se fué con ellos, y legó áNazaret, y estaba sujeto 4 ellos. Y su madre conservada en su corazon todas estas palabras. Y Jesils crecia en sabiduría, en edad y en gracia delante de Dios y de los hombres.
-
-### Meditacion
-
-#### QUE DIOS DEBE SER PREFERIDO Á TODO LO CRIADO,
-
-### Punto primero
-
-Considera quien es Dios, qué ha hecho Dios por ti, un merece Dios hagas tú por él: y juzga despues si
-
-<!-- 156 + -->
-hay alguna criatura que pueda disputar la preferencia al amor de Dios. Es Dios soberano criador, soberano dueño , que nos crió para sí, y no pudo criarnos para otro. En sus manos está nuestra vida; él es árbitro de nuestra suerte; debémosle todo lo que tenemos, todo lo que somos; es nuestro padre, nuestro juez, nuestro rey; de él pende nuestra felicidad ó nuestra infelicidad eterna. ¿Qué te parece? ¿Este gran Dios merecera ser preferido á tado lo criado? ¿Tendremos tro dueño a quien contemplar, ni a quien temer mas que á él? Y con-tcdo eso ¡cosa extraña! parece que no hay otro á quien menos contemplemos, ni a quien menos temamos. Contemporizase no pocas veces con un pariente, con un amigo, y aun con un criado de quien se espera recibir algun servicio; pero al ver la poca atencion que se tiene de agradar á Dios, al notar el ningun cuidado que suele dar el desagradarle, y aun el ofenderle, hay sobrada razon para decir que la mayor parte del tiempo no se hace mas caso. de Dios que si no le hubiera.
-
-Y no hay que pensar que solamente hacen inclinar la balanza los puestos sobresalientes, las pasiones viotentas, las fortunas grandes; ¿cuántas veces una lijera inclinacion, un vilísimo interes, nuestro amor propio, un ridículo respeto humano logran esta pre- Terencia, y pueden mas que nuestra obligacion ? ¿Y con todo eso presumimos de humbres de razon y de religion? Bella prueba por cierto es de uno y de otro la conducta que tenemos en punto tan esencial ¡O mi Dios, y qué de veces he preferido yo mis gustos, mis intereses, mis amigos á todos vuestros preceptos! ¡Gran dolor verme en la triste precision de confesar esta verdad! Pero ¿qué importaria que yo la disimulase , si mi conciencia la publicaria á gritos? No, yeñor, no puedo yo desmentrrla ; pero mientras ella ine está acusando, mirad , oid, Señor, lo que os dicemi corazon, -
-
-<!-- 157 -->
-### Punto segundo
-
-Considera qué injusticia, y aun qué impiedad es preferir Ja criatura al Criador, ¿Quién negara que el corazon ejercita entonces una especie de idolatría? ¿Qué horror, qué indignacion no concebimos contra aqueilos pérfidos, contra aquellos ingratos Judios que prefirieron a Barrabás al Salvador del mundo? ¿Y qué otra cosa hacemos nosotros? Pero ¿qué digo? Aun la hacemos mucho peor; pues conociéndole, y haciendo profesion de conocerle, le sacrificamos a un vil interés, a un respeto humano.
-
-No hay sombra de razon que pueda jamás autorizar tan indigna preferencia. ¿Qué padres ha habido ni habrá mas amables ni mas respetables que María y que José? ¿ Qué hijo ha habido , ni habrá que mas respetase ni amase mas á sus padres que el Salvador? Con todo eso luego que se atraviesa la gloria de Dios, luega que se trata de hacer la voluntad de su Padre celestial , nodelibera un momento : sepárase deellos, déjalos partir, y retirase al templo. ¡Oh! ¡cuántos hijos desgraciados hay en el mundo por haber sacrificado su salvacion a los intereses de su casa, Ó a la vana condescendencia con sus parientes! ¿ No sabiais v0sotros que yo debia emplearme en las cosas que tocan dá má Padre ? Esta esla generosa respuesta que debemos dar 4 esos tentadores peligrosos é importunos, á esas solicitaciones artificiosas, á esas falsas ternuras dela carne y sangre, a todo lo que nos induce á preferir la criatura al Criador, el gusto á la obligacion, y el siervo al soberano dueño.
-
-¿ No sabiais vosotros? Con efecto, este es uno de los primeros principios de nuestra religion. Aun la misma luz de la razon da á conocer la espantosa injusticia de sta indigna preferencia. Qué , ¡ Dios en
-
-<!-- 158 + -->
-concurrencia con una criatura! La fe, el entendimiento , la conciencia , todo clama, todo grita contra esta impiedad. Con todo eso, ante nosotros se intenta esta 2ausa ; en el tribunal de nuestro corazon se litiga este pleito, y por lo comun damos la sentencia contra, Dios.
-
-Señor, Señor, y ¡ qué ingratos que somos! ¡Pero cuánta es vuestra infinita bondad en sufrir mi iniquidad y mi malicia ! Mil veces os he pospuesto álas cria: turas; millares de veces yo mismo me he preferido 4 YOS. Confieso mi maldad, detéstola, abominola. De hoy en adelante ninguna cosa os disputará el lugar. en mi corazon ; no os haré el agravio de admitir otra concurrencia. Penas, ternuras, pérdida de bienes, complacencias, intereses , todo lo sacrificaré a vuestra voluntad, hasta mi propia vida. Vos sois el Dios de mi corazon, y mi corazon sera desde este punto segun el corazon de Dios. Amen.
-
-### Jaculatorias
-
-Omnia ossa mea dicent : Domine; a quis similis tib?: Salm. 34. Mi corazon , mi espíritu, mi alma, hasta mis mismos huesos, de hoy en adelante dirán en su lenguaje: ¡ Ah Señor! ¿y quién es semejante á Vos?
-
-¿Quid mihi est in celo, et d te quid volui super terrom? ¿Qué puedo yo desear en el cielo ni enla tierra fuer de vos , Dios mio?
-
-### Propósitos
-
-En todo tiempo debe Dios ser preferido á todas-143 cosas, pero con especialidad el domingo. Este esel dia dei Señor, que eso quiere decir Dies Dominica, Pues ¡qué impiedad será hacer del dia del Señor did de diversion ó de negocios! ; Y qué delito preferir en
-
-<!-- 160 + -->
-semejante dia los intereses temporales á los deberes de la religion! Asiste hoy á los divinos oficios y á la misa mayor con piedad y con edificacion, sin que te lo estorbe ningun embarazo, ningun negocio que pueda sobrevenir, respondiendo que primero es Dios que todo; y en todas las ocasiones que ocurrieren en este dia , pórtate de manera, que visiblemente sea Dios preferido, y servido antes que todos. *
-
-Toma media hora de tiempo para examinar seriamente en qué cosas has dado hasta aqui mas frecuentemente la preferencia á las criaturas con perjuicio del Criador; cuántas veces has dejado a Dios por los hombres; cuántas un interés temporal, una vana diversion, un respeto humano, una cobarde condescendencia, te han impedido cumplir con las obligaciones de cristiano. Ténlo todo preseite para acusarte de ello én la primera confesion, y sirvate esto mismo de.materia de meditacion en esta noche, para que, arrepentido verdaderamente de tu cobardía y de tu pasada infidelidad, pidas perdon á Jesucristo, prometiéndole que en adelante con el socorro de su divina gracia le preferirás á todo lo criado.
 
 # Día 10. San Guillelmo, arzobispo de Bourges
 
