@@ -32,7 +32,7 @@ TITULOS = yaml.safe_load((Path(__file__).parent / "ano-cristiano-titulos.yml").r
 COMECO = {(2, 28): "# SAN ROMANO", (4, 5): r"MANE NL VEN REVES.*DIA QUINTO", (7, 22): "# DIA VEINTE Y DOS"}
 # Páginas que faltam no escaneado: (mês, dia) -> (páginas impressas, página do PDF que vem depois da falha).
 # None = a falha vai até o fim do dia; 0 = falta o começo. Nov. e dez. já trazem o aviso no texto.
-FALTAS = {(2, 26): ("516", 519), (9, 27): ("637 y 638", 649)}
+FALTAS = {}    # todas completadas em 01/01/2027 (ver revisoes.md do ano-cristiano)
 # Páginas escaneadas duas vezes: (mês, dia) -> (1ª página do PDF da cópia, 1ª página depois dela)
 REPETIDAS = {(4, 9): (209, 211), (4, 10): (231, 232), (4, 15): (369, 371), (4, 17): (432, 434),
              (4, 19): (490, 492), (5, 14): (379, 381)}

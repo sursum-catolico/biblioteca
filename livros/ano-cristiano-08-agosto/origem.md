@@ -3305,6 +3305,28 @@ En medio de sus apostólicos trabajos, nada aflojó en la exactitud de su observ
 El ardor y el teson con que emprendió la conversion de los judíos y de los herejes que inficionaban toda la provincia, produjo admirables efectos. Convirtió á muchos con sus sermones y con sus ejemplos. Pero no podia permanecer mucho en la tierra un fruto que estaba tan maduro para el cielo. Viéndose precisado á hacer un viaje á la Provenza por negocios de pura caridad, cayó enfermo en el castillo de Briñoles. Tenia determinado pasar á Roma para renunciar todas sus dignidades, con resolucion de vivir el resto de sus dias en el retiro de una celda, cuando el Señor le dió á entender que le queria premiar sus méritos y sus fatigas. Dispúsose para morir, redoblando su fervor. El dia de la Asuncion hizo que le administrasen el santo viático, que recibió de rodillas, y deshaciéndose en dulces lágrimas. Lo restante de su enfermedad fué una continua oracion. Rezaba incesantemente la salutacion angélica; y preguntándole uno por qué repetia tantas veces el Ave María, respondió, que en aquel trance, despues de Jesucristo, ponia toda su confianza en la santísima Vírgen. Al acabar de pronunciar estas palabras, entregó tranquilamente su espíritu en manos de su Criador el dia 19 de agosto de 1299, al segundo año de obispado, y á los veinte y cinco de su edad. En el mismo punto vió cierto santo religioso que su bienaventurada alma subia al cielo, acompañada de muchos santos obispos, que iban diciendo: Así serán tratados todos los que sirvieren á Dios con inocencia y pureza. Fué llevado su cuerpo con grande solemnidad al convento de san Francisco de Marsella, donde el mismo santo se habia mandado enterrar, y por eso le llamaron muchos san Luis el de Marsella. La multitud y la fama de los milagros con que quiso Dios honrar su sepultura, y manifestar la gloria de su siervo, movieron al papa Juan XXII, sucesor de Bonifacio VIII, á canonizarle, precediendo las informaciones acostumbradas. Publicó la bula el dia 7 de abril del año 1317 en la ciudad de Aviñon; y dos dias despues dirigió un breve á la reina de Sicilia, su madre, que todavía vivia. El dia 11 de noviembre del mismo año fué elevado el santo cuerpo del coro de los religiosos franciscos de Marsella, y expuesto á la pública veneracion en el altar mayor, colocado en una urna de plata; y se hallaron presentes á esta ceremonia muchos cardenales y prelados; Roberto, rey de Sicilia, hermano de san Luis; la reina de Sicilia, su madre; la reina de Francia y toda la grandeza de ambas cortes. El año de 1423, Alfonso, llamado el Magnánimo, rey de Aragon y de Nápoles, se apoderó de la ciudad de Marsella, saqueóla; y embarcando este sagrado tesoro en su misma galera, le llevó á la ciudad de Valencia en España, donde se conserva con el mayor cuidado, y es honrado de los pueblos con suma veneracion.
 
 <!-- 5037 -->
+### Martirologio romano
+
+[El martirologio de este dia falta en el escaneo de la edición de París, 1864; se tomó de la edición de Barcelona, Librería Religiosa, 1862–1863, tomo de agosto, págs. 331–332.]
+
+San Julio, senador y mártir, en Roma; el cual entregado al juez Vitelio, fué por él encarcelado, y luego de órden del emperador Cómodo fué apaleado hasta que entregó el espíritu al Señor. Su cuerpo fué sepultado en el cementerio de Calepodio en la via Aurelia.
+
+El martirio de san Andrés, tribuno, y sus compañeros soldados, en Cilicia; los cuales habiendo alcanzado una milagrosa victoria de los persas, se convirtieron á la fe de Cristo, y siendo acusados por esta causa imperando Maximiano, fueron hechos pedazos en las gargantas del monte Tauro por el ejército del presidente Seleuco.
+
+San Timoteo, mártir, en Palestina; el cual en la persecucion de Diocleciano, por decreto del presidente Urbano, despues de haber sufrido muchos tormentos, fué quemado á fuego lento.
+
+Los santos Tecla y Agapio padecieron en el mismo pais. Tecla fué expuesta á las fieras; y despedazada á bocados, voló á su Esposo: Agapio, despues de haber sufrido muchos tormentos, fué reservado para mayores combates.
+
+San Magno, obispo y mártir, en Anagni, martirizado durante la persecucion de Decio.
+
+San Luis, obispo de Tolosa, del órden de Menores, esclarecido por la santidad de su vida y por sus milagros, en Brignoles en Provenza. Su cuerpo fué trasladado á Marsella, y sepultado honoríficamente en la iglesia de los religiosos Menores.
+
+San Donato, presbítero y confesor, en Francia, en una aldea de Cisteron; el cual desde su tierna infancia dotado de maravillosa gracia de Dios, hizo por muchos años vida de anacoreta, y esclarecido por sus milagros murió en el Señor.
+
+San Mariano, confesor, en los contornos de Bourges.
+
+San Rufino, confesor, en Mantua.
+
 La misa es de la octava de la Asuncion, y la oracion en honor de san Luis la que sigue.
 
 Da, quæsumus, omnipotens Deus: ut beati Ludovici, confessoris tui atque pontificis, veneranda solemnitas, et devotionem nobis augeat et salutem. Per Dominum nostrum...
