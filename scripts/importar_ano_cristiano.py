@@ -32,13 +32,10 @@ TITULOS = yaml.safe_load((Path(__file__).parent / "ano-cristiano-titulos.yml").r
 COMECO = {(2, 28): "# SAN ROMANO", (4, 5): r"MANE NL VEN REVES.*DIA QUINTO", (7, 22): "# DIA VEINTE Y DOS"}
 # Páginas que faltam no escaneado: (mês, dia) -> (páginas impressas, página do PDF que vem depois da falha).
 # None = a falha vai até o fim do dia; 0 = falta o começo. Nov. e dez. já trazem o aviso no texto.
-FALTAS = {(2, 26): ("516", 519),
-          (3, 13): ("306", 309), (6, 9): ("160 a 173", None), (6, 18): ("378 a 392", None),
-          (8, 1): ("1 y 2", 0), (8, 5): ("116", 120), (8, 19): ("396 a 405", 404),
-          (9, 1): ("1 y 2", 0), (9, 27): ("637 y 638", 649), (10, 2): ("38", 40), (10, 14): ("344 y 345", 345), (11, 2): ("23 a 26", 0)}
+FALTAS = {(2, 26): ("516", 519), (9, 27): ("637 y 638", 649)}
 # Páginas escaneadas duas vezes: (mês, dia) -> (1ª página do PDF da cópia, 1ª página depois dela)
-REPETIDAS = {(3, 13): (308, 309), (4, 9): (209, 211), (4, 10): (231, 232), (4, 15): (369, 371), (4, 17): (432, 434),
-             (4, 19): (490, 492), (5, 14): (379, 381), (8, 5): (119, 120), (10, 2): (39, 40)}
+REPETIDAS = {(4, 9): (209, 211), (4, 10): (231, 232), (4, 15): (369, 371), (4, 17): (432, 434),
+             (4, 19): (490, 492), (5, 14): (379, 381)}
 SECOES = ["MARTIROLOGIO ROMANO", "MARTIROLOGIO", "NOTA", "NOTA DEL TRADUCTOR", "REFLEXIONES", "MEDITACION",
           "PUNTO PRIMERO", "PUNTO SEGUNDO", "PUNTO TERCERO", "JACULATORIAS", "PROPOSITOS"]
 BONITO = {"MARTIROLOGIO ROMANO": "Martirologio romano", "MARTIROLOGIO": "Martirologio romano", "NOTA": "Nota",
@@ -93,17 +90,6 @@ def blocos_do_dia(base, m, d):
         return False, [("# " if x[1] != "p" else "") + html.unescape(re.sub(r"<[^>]+>", "", x[2])).strip()
                        for x in re.finditer(r"<(h\d|p)[^>]*>(.*?)</\1>", s, re.S)]
     return False, []
-
-
-def paginas_soltas(base, mes, ini, fim):
-    """Páginas de OCR que ficaram fora da divisão por dia (hoje, só o começo de setembro)."""
-    texto = ""
-    for n in range(ini, fim + 1):
-        linhas = (base / f"ocr/{mes}/pg-{n:03d}.txt").read_text(encoding="utf-8").strip().split("\n")[1:]
-        texto = texto.rstrip() + ("\n" if n > ini else "") + "\n".join(linhas).strip()
-    # quebra de página no meio da frase já ficou como quebra simples de linha
-    texto = re.sub(r"-\n(?=[a-záéíóúñ])", "", texto)
-    return [re.sub(r"\s*\n\s*", " ", p).strip() for p in re.split(r"\n\s*\n", texto) if p.strip()]
 
 
 def aviso(pags):
@@ -174,9 +160,6 @@ def separar(base, m):
     if m == 8 and not dias[1][0]:     # folha de rosto do volume
         k = next((i for i, b in enumerate(dias[1][1]) if "ROSA Y BOURET" in b), -1)
         dias[1] = (False, dias[1][1][k + 1:])
-    if m == 9 and not dias[1][0]:
-        dias[1] = (False, paginas_soltas(base, "09-septiembre", 2, 5)
-                   + [b for b in dias[1][1] if "o OCR perdeu" not in b])
     # índice do fim do volume ("Fin del mes de marzo. Tabla de los títulos que se contienen…")
     ult = max(dias)
     bs = dias[ult][1]
