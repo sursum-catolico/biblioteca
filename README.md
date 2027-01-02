@@ -58,6 +58,12 @@ Nada é trocado sozinho. Livro novo sem `edicoes.yml`: o sistema procura ediçõ
 mesma obra e tradução). Para procurar de novo: Actions → Biblioteca → Run workflow, campo "procurar".
 Mede-se o acerto com `python scripts/testemunho.py --medir SLUG`.
 
+### Latim
+
+`scripts/latim.py` acha os trechos em latim (sublinhado azul na página "Revisar") e alinha o que vem da Bíblia com a
+Vulgata Clementina (`dados/vulgata.txt.gz`, domínio público, de github.com/scrollmapper/bible_databases). A leitura da
+Vulgata aparece com o versículo. Também aqui nada é trocado sozinho: o missal às vezes muda a palavra.
+
 ## Traduções
 
 Para obras sem tradução livre já publicada. Tudo roda sem API: a tradução é feita num chat, e as ferramentas

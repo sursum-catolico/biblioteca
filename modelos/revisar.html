@@ -69,6 +69,7 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
 .fundo{position:absolute;inset:0;border-color:transparent;color:transparent;pointer-events:none;overflow:hidden}
 @supports (-webkit-touch-callout:none){.fundo{padding-left:calc(.9rem + 3px);padding-right:calc(.9rem + 3px)}}
 .fundo mark{color:transparent;background:#fbe6a2;border-radius:2px}
+.fundo .la{text-decoration:underline 2px #9db7cf;text-underline-offset:4px;text-decoration-skip-ink:none}
 .fundo mark.atual{background:#f3b27a;box-shadow:0 0 0 2px #c8641e}
 .folha{position:relative}
 .folha .caixa{position:absolute;border:2px solid #c8641e;background:rgba(243,178,122,.25);border-radius:3px;pointer-events:none}
@@ -148,6 +149,7 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
       <summary>Como revisar (leia antes da primeira vez)</summary>
       <ul>
         <li>Os trechos em amarelo são os que o computador leu com menos certeza. Confira cada um no recorte da imagem: se estiver certo, confirme; se não, escreva como está no original. Pode haver erros fora deles.</li>
+        <li>O sublinhado azul marca o que o programa reconheceu como latim. Quando o trecho é da Bíblia, aparece a palavra da Vulgata, com o versículo.</li>
         <li>Em alguns livros aparece também como outra edição traz a palavra. Ela ajuda, mas quem decide é a imagem: as edições podem ser diferentes.</li>
         <li>Se não houver imagem, corrija só o que for claramente erro de leitura (ex.: «eon» por «con»). Na dúvida, deixe como está e escreva no comentário.</li>
         <li>A página pode começar ou terminar no meio de uma frase: é assim no original.</li>
@@ -284,6 +286,13 @@ function mapa(){
   $("resumo").textContent = CFG.traducao ? `${c.lida + c.feita} de ${paginas.length} trechos revisados, ${c.feita} aprovados` : `${c.alta} páginas com muitas dúvidas, ${c.media} com algumas, já vistas: ${c.feita}`;
 }
 
+// Trechos em latim, como [início, fim] no texto. Se as palavras mudaram de número, não dá para saber onde estão.
+function emLatim(p, texto){
+  if (!p.la?.length) return [];
+  const t = [...texto.matchAll(/\S+/g)];
+  if (t.length !== (p.texto.match(/\S+/g) || []).length) return [];
+  return p.la.map(([a, b]) => [t[a].index, t[b].index + t[b][0].length]);
+}
 // Destaques: uma cópia invisível do texto fica atrás da caixa de edição e só mostra as marcas.
 function destacar(){
   const texto = $("texto").value, p = pag(), fundo = $("fundo");
@@ -291,14 +300,25 @@ function destacar(){
   duvidas = localizar(p, texto);
   duvAtual = duvidas.length ? Math.max(0, duvidas.findIndex(x => x.ini >= onde)) : -1;
   fundo.textContent = "";
+  const la = emLatim(p, texto);
+  duvidas.forEach(x => x.la = la.some(([a, b]) => x.ini >= a && x.fim <= b));
+  const pintar = (pai, ini, fim) => {
+    for (const [a, b] of la) {
+      if (b <= ini || a >= fim) continue;
+      if (a > ini) pai.append(texto.slice(ini, a));
+      const s = document.createElement("span"); s.className = "la"; s.textContent = texto.slice(Math.max(a, ini), Math.min(b, fim));
+      pai.append(s); ini = Math.min(b, fim);
+    }
+    pai.append(texto.slice(ini, fim));
+  };
   let fim = 0;
   duvidas.forEach((x, k) => {
-    fundo.append(texto.slice(fim, x.ini));
-    const m = document.createElement("mark"); m.textContent = texto.slice(x.ini, x.fim);
+    pintar(fundo, fim, x.ini);
+    const m = document.createElement("mark"); pintar(m, x.ini, x.fim);
     if (k === duvAtual) m.className = "atual";
     fundo.append(m); fim = x.fim;
   });
-  fundo.append(texto.slice(fim) + "\n");
+  pintar(fundo, fim, texto.length); fundo.append("\n");
   $("texto").style.height = "auto"; $("texto").style.height = $("texto").scrollHeight + 2 + "px";
   lupa();
 }
@@ -309,10 +329,10 @@ function lupa(){
   document.querySelectorAll("#fundo mark").forEach((m, k) => m.classList.toggle("atual", k === duvAtual));
   if (!x) return;
   const [palavra, , , motivo, X, Y, L, A] = x.d;
-  $("conta").textContent = `Trecho ${duvAtual + 1} de ${duvidas.length} · ${x.ed ? "outra edição traz diferente" : x.sug ? "erro que se repete" : motivo === 2 ? "palavra estranha" : "leitura incerta"}`;
+  $("conta").textContent = `Trecho ${duvAtual + 1} de ${duvidas.length} · ${x.ed ? "outra edição traz diferente" : x.sug ? "erro que se repete" : motivo === 2 ? "palavra estranha" : "leitura incerta"}${x.la ? " · em latim" : ""}`;
   $("palavra").value = palavra; rotulo();
   $("sugerida").hidden = !x.sug; $("sugerida").textContent = x.sug ? `Trocar por «${x.sug}»` : "";
-  $("edicao").hidden = !x.ed; $("edicao").replaceChildren(...(x.ed || []).map(([k, lida]) => el("span", `${CFG.edicoes[k]}: «${lida}»`)));
+  $("edicao").hidden = !x.ed; $("edicao").replaceChildren(...(x.ed || []).map(([k, lida]) => el("span", `${CFG.edicoes[k] ?? k}: «${lida}»`)));
   $("duv-ant").disabled = duvAtual === 0; $("duv-prox").disabled = duvAtual === duvidas.length - 1;
   const folha = $("scan").querySelector(".folha");
   $("recorte").hidden = !folha || !L;

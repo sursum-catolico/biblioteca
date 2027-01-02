@@ -10,6 +10,9 @@ Um item com "mesmo_escaneamento: true" é outra leitura da mesma imagem: repete 
 então só sugere, nunca derruba uma dúvida. "so_confirma: true": livro de grafia modernizada, em que a outra
 edição não serve para sugerir. "s_longo: true": edição antiga, com o «s» longo lido como «f».
 
+O latim é tratado à parte (scripts/latim.py): a página diz que trechos estão em latim, e o que vem da Bíblia
+é conferido com a Vulgata Clementina, com o versículo.
+
 O resultado vai para livros/<slug>/edicoes.json (usado por construir.py), e só é refeito se o livro mudou.
 Livro sem edicoes.yml: procura no archive.org, mede quanto cada achado coincide com o livro e grava os bons.
 Para não procurar: um edicoes.yml com "edicoes: []".
@@ -21,6 +24,7 @@ Para não procurar: um edicoes.yml com "edicoes: []".
 """
 import bisect
 import difflib
+import functools
 import hashlib
 import json
 import os
@@ -37,6 +41,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
+import latim  # noqa: E402
+
 N = 4                # palavras seguidas que servem de âncora
 PAL = re.compile(r"[^\W\d_]+")
 CORTADA = re.compile(r"([^\W\d_]+)[-¬][ \t]*\n\s*([^\W\d_]+)|[^\W\d_]+")     # inclui a dividida no fim da linha
@@ -44,7 +50,7 @@ CORTADA = re.compile(r"([^\W\d_]+)[-¬][ \t]*\n\s*([^\W\d_]+)|[^\W\d_]+")     # 
 ACENTO_ANTIGO = re.compile(r"[áéíóú][a-zñ]*(me|te|se|le|lo|la|les|los|las|nos)$|[áéí]re[ns]?$|[êôàèìòù]")
 ARQUIVO = "edicoes.json"
 LISTA = "edicoes.yml"
-VERSAO = 2           # mudar quando as regras mudarem, para refazer tudo
+VERSAO = 4           # mudar quando as regras mudarem, para refazer tudo
 ARCHIVE = "https://archive.org/"
 
 
@@ -151,6 +157,10 @@ class Testemunho:
                     self.onde[n, m.start(2)] = len(self.nossas)
                 self.nossas.append((n, m.start(), (m[1] + m[2]) if m[1] else m[0], bool(m[1])))
         self.delas = palavras_testemunho(texto)
+        v = latim.vulgata()                   # latim que não aparece certo em nenhum livro nosso
+        for w in set(self.delas):
+            if w.lower() in v.conta:
+                self.grafia.setdefault(dobrar(w, s_longo), w.lower())
         self.a, self.b = [dobrar(x[2], s_longo) for x in self.nossas], [dobrar(w, s_longo) for w in self.delas]
         self.mapa = alinhar(self.a, self.b)
 
@@ -239,13 +249,15 @@ class Lingua:
     def __init__(self, lingua, textos):
         import aprender
         self.freq = Counter(w.lower() for t in textos for w in PAL.findall(t))
-        self.dic = set()
-        for d in (aprender.DICIONARIOS.get(lingua), os.environ.get("DIC_LATIM")):
-            if d:
-                self.dic |= hunspell(self.freq, d)
+        self.vernaculo = hunspell(self.freq, aprender.DICIONARIOS.get(lingua))
+        la = os.environ.get("DIC_LATIM")
+        self.latim = hunspell(self.freq, la) if la else set()
 
     def conhece(self, w):
-        return w in self.dic
+        return w in self.vernaculo or self.em_latim(w)
+
+    def em_latim(self, w):
+        return w in self.latim or latim.simples(w) in latim.vulgata().formas
 
 
 def linguas(livros_):
@@ -376,23 +388,116 @@ def veredito(i, testemunhas, duvidosa):
     return "sug", certa, [[k, r[2]] for k, r in sugere if r[1] == certa]
 
 
-def comparar(pasta, paginas, testemunhas, certeza, sugerir=True):
-    """{página: {"h": hash, "ok": [nº da palavra], "s": [[nº da palavra, sugestão, [[edição, leitura]]]]}}
+VARIANTES = (("h", ""), ("oe", "ae"), ("y", "i"), ("ci", "ti"), ("mpt", "mt"), ("ii", "i"), ("quu", "cu"), ("j", "i"))
+
+
+class Latim:
+    """O latim de um livro: zonas e passagens da Vulgata, pela numeração de Testemunho.nossas."""
+
+    def __init__(self, t0, lingua):
+        self.t0, self.lingua, self.v = t0, lingua, latim.vulgata()
+        self.chaves = [latim.simples(x[2]) for x in t0.nossas]
+        self.mapa = {}
+        for _, m in self.v.passagens(self.chaves):
+            self.mapa.update(m)
+        self.zona = latim.zonas([x[2] for x in t0.nossas], lingua.em_latim,
+                                lambda k: k in lingua.vernaculo, self.mapa)
+
+    def certo(self, i):
+        """A palavra existe em latim (como está, sem ser «tue» por «tuæ»)?"""
+        w = self.t0.nossas[i][2]
+        return self.lingua.em_latim(w.lower()) and self.v.com_ae(w) == w
+
+    def vulgata(self, i, duvidosa):
+        """Como veredito(): ("ok",) | ("sug", correção, [["Vulgata, Luc. 7, 38", leitura]]) | None"""
+        j = self.mapa.get(i)
+        if j is None:
+            return None
+        perto = sum(latim.pontos(self.chaves[k], self.v.chaves[self.mapa[k]]) > 0
+                    for k in (i - 3, i - 2, i - 1, i + 1, i + 2, i + 3) if k in self.mapa)
+        if perto < 3:
+            return None
+        w, k, lida, c = self.t0.nossas[i][2], self.chaves[i], self.v.palavras[j], self.v.chaves[j]
+        if k == c:
+            return None if re.search(r"[a-zà-ÿ][A-ZÀ-Þ]", w) else ("ok",)
+        a, b = k, c
+        for x, y in VARIANTES:
+            a, b = a.replace(x, y), b.replace(x, y)
+        if a == b or distancia(k, c) > max(1, len(k) // 2):
+            return None                       # charitas/caritas, cœlum/cælum: cada edição com a sua grafia
+        if self.certo(i) and not duvidosa and latim.larga(k) != latim.larga(c):
+            return None                       # o missal às vezes muda a palavra: assumpsit/assumit
+        nova = lida if lida[0].isupper() and self.nome(lida) else recompor(w, lida.lower())
+        if len(k) - len(c) >= 3 and (k.startswith(c) or k.endswith(c)):      # «Majushorum»: duas palavras coladas
+            resto = w[len(lida):] if k.startswith(c) else w[:-len(lida)]
+            if len(k) != len(w) or len(c) != len(lida) or latim.simples(resto) not in self.v.formas or self.certo(i):
+                return None
+            nova = f"{w[:len(lida)]} {resto}" if k.startswith(c) else f"{resto} {w[-len(lida):]}"
+        livro, cap, ver = self.v.ref[j]
+        return "sug", nova, [[f"Vulgata, {livro} {cap}, {ver}", lida]]
+
+    @functools.lru_cache(maxsize=None)
+    def nome(self, lida):
+        """Deus, Jesus…: maiúscula quase sempre."""
+        return self.v.maiusculas[lida.lower()] > .8 * self.v.conta[lida.lower()]
+
+
+def decidir(i, testemunhas, la, duvidosa):
+    """Junta o que dizem as outras edições e a Vulgata."""
+    ve, vv = veredito(i, testemunhas, duvidosa), la.vulgata(i, duvidosa)
+    if vv and vv[0] == "ok":
+        return vv
+    if not la.zona[i]:
+        return ve
+    if vv:
+        if not ve or ve[0] == "ok" and not la.certo(i):
+            return vv
+        if ve[0] == "ok":
+            return ve
+        if latim.simples(ve[1]).replace("ae", "e") == latim.simples(vv[1]).replace("ae", "e"):
+            return "sug", vv[1], ve[2] + vv[2]
+        return ve if len(ve[2]) > 1 and la.lingua.em_latim(ve[1].lower()) else vv
+    if ve and ve[0] == "sug":
+        nova = " ".join(la.v.com_ae(w) for w in ve[1].split())
+        if not all(la.lingua.em_latim(w.lower()) for w in nova.split()) or nova == la.t0.nossas[i][2]:
+            return None                       # palavra de outra língua no meio do latim
+        return "sug", nova, ve[2]
+    if ve and not la.certo(i):
+        return None
+    return ve
+
+
+def comparar(pasta, paginas, testemunhas, certeza, lingua, sugerir=True):
+    """{página: {"h": hash, "ok": [nº da palavra], "s": [[nº da palavra, sugestão, [[edição, leitura]]]],
+                 "la": [[primeira, última palavra] de cada trecho em latim]}}
     As palavras são contadas como o site as separa (por espaço)."""
     from confianca import hash_texto
     t0, saida = testemunhas[0][0], {}
+    la = Latim(t0, lingua)
     for n, texto in paginas:
         palavras = list(re.finditer(r"\S+", texto))
-        duvidas = achar([d[:3] for d in certeza.get(n, {}).get("d", [])], palavras)
-        ok, sug = [], []
+        ds = certeza.get(n, {}).get("d", [])
+        duvidas = achar([d[:3] for d in ds], palavras)
+        ok, sug, trechos = [], [], []
         for j, p in enumerate(palavras):
             partes = [(m.start(), m.end(), t0.onde.get((n, p.start() + m.start()))) for m in PAL.finditer(p[0])]
             if not partes or any(i is None for _, _, i in partes):
                 continue
-            vs = [veredito(i, testemunhas, j in duvidas) for _, _, i in partes]
-            if all(v and v[0] == "ok" for v in vs):
+            if sum(la.zona[i] for _, _, i in partes) * 2 > len(partes):
+                if trechos and trechos[-1][3]:
+                    trechos[-1][1:3] = [j, trechos[-1][2] + 1]
+                else:
+                    trechos.append([j, j, 1, True])
+            elif trechos:
+                trechos[-1][3] = False
+            vs = [decidir(i, testemunhas, la, j in duvidas) for _, _, i in partes]
+            colado = re.search(r"\d[^\W\d_]|[^\W\d_]\d", p[0])       # «2jus», «2l»: o número é erro de leitura
+            if all(v and v[0] == "ok" for v in vs) and not colado:
                 if j in duvidas or not all(t0.boa(t0.nossas[i][2].lower()) for _, _, i in partes):
                     ok.append(j)
+                continue
+            if j in duvidas and ds[duvidas[j]][3] == 2 and not any(vs) and all(la.zona[i] and la.certo(i) for _, _, i in partes):
+                ok.append(j)                  # «estranha» só para quem esperava espanhol ou português
                 continue
             if any(t0.nossas[i][3] for _, _, i in partes):
                 continue                       # palavra dividida entre duas linhas: só confirma
@@ -400,9 +505,11 @@ def comparar(pasta, paginas, testemunhas, certeza, sugerir=True):
             for (a, b, _), v in reversed(list(zip(partes, vs))):
                 if v and v[0] == "sug":
                     nova, lidas = nova[:a] + v[1] + nova[b:], v[2] + lidas
-            if sugerir and nova != p[0] and not p[0].endswith(("-", "¬")):
+            if colado and nova != p[0]:
+                nova = re.sub(r"\d+(?=[^\W\d_])|(?<=[^\W\d_])\d+", "", nova)
+            if (sugerir or any(isinstance(x[0], str) for x in lidas)) and nova != p[0] and not p[0].endswith(("-", "¬")):
                 sug.append([j, nova, lidas])
-        saida[n] = {"h": hash_texto(texto), "ok": ok, "s": sug}
+        saida[n] = {"h": hash_texto(texto), "ok": ok, "s": sug, "la": [x[:2] for x in trechos if x[2] >= 3]}
     return saida
 
 
@@ -440,7 +547,11 @@ def para_revisao(pagina, dados):
         if j in ok:
             pagina["d"][k].append(1)
     antes = pagina.get("e") or []
-    todas = {j: antes[k] for j, k in achar(antes, palavras).items() if j not in ok}
+    em_latim = {j for a, b in r.get("la", []) for j in range(a, b + 1)}
+    formas = latim.vulgata().formas
+    todas = {j: antes[k] for j, k in achar(antes, palavras).items() if j not in ok and (
+        j not in em_latim or all(latim.simples(w) in formas for w in PAL.findall(antes[k][3])))}
+    pagina["la"] = r.get("la", [])
     viz = lambda j: palavras[j][0] if 0 <= j < len(palavras) else ""
     for j, nova, lidas in r["s"]:
         todas[j] = [viz(j), viz(j - 1), viz(j + 1), nova, lidas]
@@ -455,7 +566,7 @@ def montar(pasta, meta, paginas, lingua, edicoes):
     for ed in edicoes:
         ts.append((Testemunho(paginas, texto_edicao(ed), lingua.freq, lingua.conhece, ed.get("s_longo", False)),
                    bool(ed.get("mesmo_escaneamento"))))
-    return ts
+    return ts or [(Testemunho(paginas, "", lingua.freq, lingua.conhece), True)]      # só o latim
 
 
 def chave(pasta, paginas, edicoes):
@@ -484,14 +595,14 @@ def principal(so=(), de_novo=False):
                 print(f"  {len(achadas)} aproveitada(s)")
             edicoes = carregar_yaml(lista).get("edicoes") or []
             k = chave(pasta, paginas, edicoes)
-            if not edicoes or carregar(pasta).get("chave") == k:
+            if carregar(pasta).get("chave") == k:
                 continue
             ls = ls or linguas(todos)
             ts = montar(pasta, meta, paginas, ls[aprender.lingua(meta)], edicoes)
         except (OSError, ValueError, KeyError) as erro:     # archive.org fora do ar: fica o resultado anterior
             print(f"::warning::{pasta.name}: não deu para consultar outras edições ({erro})")
             continue
-        r = comparar(pasta, paginas, ts, carregar_confianca(pasta), not any(e.get("so_confirma") for e in edicoes))
+        r = comparar(pasta, paginas, ts, carregar_confianca(pasta), ls[aprender.lingua(meta)], not any(e.get("so_confirma") for e in edicoes))
         linhas = [f'"{n}": ' + json.dumps(v, ensure_ascii=False, separators=(",", ":")) for n, v in r.items()]
         cab = json.dumps({"chave": k, "edicoes": [e["nome"] for e in edicoes]}, ensure_ascii=False)[:-1]
         (pasta / ARQUIVO).write_text(cab + ', "paginas": {\n' + ",\n".join(linhas) + "\n}}\n", encoding="utf-8")
@@ -525,7 +636,7 @@ def medir(slugs):
                 antes.pop(n, None)
         paginas = [(n, antes.get(n, t)) for n, t in ler(pasta)]
         ts = montar(pasta, meta, paginas, ls[aprender.lingua(meta)], carregar_yaml(pasta / LISTA)["edicoes"])
-        cont = Counter()
+        la, cont = Latim(ts[0][0], ls[aprender.lingua(meta)]), Counter()
         for n in antes:
             a, b = [(m.start(), m[0]) for m in PAL.finditer(antes[n])], PAL.findall(depois[n])
             for tipo, i1, i2, j1, j2 in difflib.SequenceMatcher(None, [w for _, w in a], b, autojunk=False).get_opcodes():
@@ -534,7 +645,7 @@ def medir(slugs):
                 for i in range(i1, i2):
                     w, h = a[i][1], b[j1 + i - i1]
                     k = ts[0][0].onde.get((n, a[i][0]))
-                    v = veredito(k, ts, True) if k is not None and not ts[0][0].nossas[k][3] else None
+                    v = decidir(k, ts, la, True) if k is not None and not ts[0][0].nossas[k][3] else None
                     if w == h:
                         cont[{None: "nada", "ok": "ok", "sug": "sugestão"}[v and v[0]], "revisor deixou"] += 1
                     else:
