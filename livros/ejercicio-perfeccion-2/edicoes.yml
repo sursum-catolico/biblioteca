@@ -1,0 +1,8 @@
+# Outras edições do mesmo texto no archive.org, para tirar dúvidas do OCR. Ver scripts/testemunho.py.
+edicoes:
+- nome: Barcelona, 1834
+  archive: ejercicio-de-perfeccion-y-virtudes-cristianas-tomo-2_202606
+  arquivo: Ejercicio de perfección y virtudes cristianas (Tomo 2)_djvu.txt
+- nome: edición digital moderna
+  archive: ejercicio-de-perfeccion-y-virtudes-cristianas-segunda-parte-alonso-rodriguez
+  arquivo: Ejercicio de perfeccion y virtudes cristianas segunda parte - Alonso Rodriguez_djvu.txt

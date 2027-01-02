@@ -10,6 +10,10 @@ on:
         description: "Slug de um livro para refazer o OCR do zero (opcional)"
         required: false
         default: ""
+      procurar:
+        description: "Procurar de novo outras edições de um livro no archive.org: nome da pasta (opcional)"
+        required: false
+        default: ""
       aprovar:
         description: "Aprovar trechos de uma tradução: pasta e trechos, ex.: vida-intelectual 1-12 (opcional)"
         required: false
@@ -67,6 +71,18 @@ jobs:
       - name: Aprender com as correções dos revisores
         run: python scripts/aprender.py
         continue-on-error: true   # se falhar, o site sai sem as novas trocas automáticas
+
+      - name: Tirar dúvidas com outras edições
+        env:
+          PROCURAR: ${{ inputs.procurar }}
+        run: |
+          mkdir -p /tmp/la && cd /tmp/la && npm pack --silent dictionary-la@2.0.0 && tar xzf dictionary-la-*.tgz
+          cd "$GITHUB_WORKSPACE"
+          export DIC_LATIM=/tmp/la/package/index
+          if [ -n "$PROCURAR" ]; then python scripts/testemunho.py --procurar "$PROCURAR"; fi
+          python scripts/testemunho.py
+        timeout-minutes: 40
+        continue-on-error: true   # se o archive.org não responder, fica o resultado anterior
 
       - name: Guardar o texto gerado no repositório
         run: |

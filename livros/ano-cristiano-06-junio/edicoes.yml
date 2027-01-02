@@ -1,0 +1,10 @@
+# Outras edições do mesmo texto no archive.org, para tirar dúvidas do OCR. Ver scripts/testemunho.py.
+edicoes:
+- nome: Madrid, 1818
+  archive: A069257105
+- nome: Barcelona, 1853
+  archive: anocristiano0000pore_m0n2
+- nome: París, otra lectura
+  archive: Juan-Croisset-288181
+  arquivo: 6 - Año Cristiano - Junio - Padre Juan Croisset_djvu.txt
+  mesmo_escaneamento: true

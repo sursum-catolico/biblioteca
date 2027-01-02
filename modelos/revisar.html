@@ -81,6 +81,7 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
 .lupa .recorte i{position:absolute;border-bottom:3px solid #c8641e}
 .lupa input{flex:1 1 9rem;min-width:0;font:18px "Iowan Old Style",Palatino,Georgia,serif;padding:.5rem .6rem;border:1px solid var(--linha);border-radius:4px;background:#fff;color:var(--tinta)}
 .lupa .passo{font:inherit;min-width:2.5rem;padding:.4rem .6rem;border:1px solid var(--linha);background:#fff;border-radius:4px;color:var(--tinta)}
+.lupa .edicao{display:flex;flex-wrap:wrap;gap:.2rem 1rem;color:var(--suave)}
 .lupa .conta{flex:1;color:var(--suave)}
 .mapa{border-top:1px solid var(--linha);padding:1rem;max-width:90rem;margin:0 auto;font:.85rem system-ui,sans-serif}
 .mapa summary{cursor:pointer}
@@ -126,6 +127,7 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
         <input id="palavra" aria-label="Como está escrito no original" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
         <button class="btn" id="confirmar">Está certo</button>
       </form>
+      <div class="edicao" id="edicao" hidden></div>
       <button class="btn sec" id="sugerida" hidden></button>
     </div>
     <div class="avisos" id="avisos" hidden></div>
@@ -146,6 +148,7 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
       <summary>Como revisar (leia antes da primeira vez)</summary>
       <ul>
         <li>Os trechos em amarelo são os que o computador leu com menos certeza. Confira cada um no recorte da imagem: se estiver certo, confirme; se não, escreva como está no original. Pode haver erros fora deles.</li>
+        <li>Em alguns livros aparece também como outra edição traz a palavra. Ela ajuda, mas quem decide é a imagem: as edições podem ser diferentes.</li>
         <li>Se não houver imagem, corrija só o que for claramente erro de leitura (ex.: «eon» por «con»). Na dúvida, deixe como está e escreva no comentário.</li>
         <li>A página pode começar ou terminar no meio de uma frase: é assim no original.</li>
         <li>Compare com a imagem e corrija só o que estiver diferente do original.</li>
@@ -216,21 +219,23 @@ function localizar(p, texto){
       if (t[k][0] !== d[0]) continue;
       if ((k ? t[k-1][0] : "") !== d[1] && (k + 1 < t.length ? t[k+1][0] : "") !== d[2]) continue;
       de = k + 1;
-      if (!vistos.has(id)) res.push({ id, ini: t[k].index, fim: t[k].index + d[0].length, d });
+      if (d[8]) conferidas.add(t[k].index);      // outra edição traz a mesma palavra: a dúvida caiu
+      else if (!vistos.has(id)) res.push({ id, ini: t[k].index, fim: t[k].index + d[0].length, d });
       else conferidas.add(t[k].index);
       return;
     }
   });
   // p.e = [palavra, anterior, seguinte, sugestão]: erros que os revisores já corrigiram em outras páginas
   de = 0;
-  (p.e || []).forEach(([w, ant, seg, sug]) => {
+  // (o quinto campo, se houver, diz que outras edições do livro trazem a palavra assim)
+  (p.e || []).forEach(([w, ant, seg, sug, ed]) => {
     for (let k = de; k < t.length; k++) {
       if (t[k][0] !== w) continue;
       if ((k ? t[k-1][0] : "") !== ant && (k + 1 < t.length ? t[k+1][0] : "") !== seg) continue;
       de = k + 1;
       const ini = t[k].index, id = `${w} ${ant} ${seg}`, ja = res.find(x => x.ini === ini);
-      if (ja) ja.sug = sug;
-      else if (!vistos.has(id) && !conferidas.has(ini)) res.push({ id, ini, fim: ini + w.length, d: [w, ant, seg, 3, 0, 0, 0, 0], sug });
+      if (ja) Object.assign(ja, { sug, ed });
+      else if (!vistos.has(id) && !conferidas.has(ini)) res.push({ id, ini, fim: ini + w.length, d: [w, ant, seg, 3, 0, 0, 0, 0], sug, ed });
       return;
     }
   });
@@ -304,9 +309,10 @@ function lupa(){
   document.querySelectorAll("#fundo mark").forEach((m, k) => m.classList.toggle("atual", k === duvAtual));
   if (!x) return;
   const [palavra, , , motivo, X, Y, L, A] = x.d;
-  $("conta").textContent = `Trecho ${duvAtual + 1} de ${duvidas.length} · ${x.sug ? "erro que se repete" : motivo === 2 ? "palavra estranha" : "leitura incerta"}`;
+  $("conta").textContent = `Trecho ${duvAtual + 1} de ${duvidas.length} · ${x.ed ? "outra edição traz diferente" : x.sug ? "erro que se repete" : motivo === 2 ? "palavra estranha" : "leitura incerta"}`;
   $("palavra").value = palavra; rotulo();
   $("sugerida").hidden = !x.sug; $("sugerida").textContent = x.sug ? `Trocar por «${x.sug}»` : "";
+  $("edicao").hidden = !x.ed; $("edicao").replaceChildren(...(x.ed || []).map(([k, lida]) => el("span", `${CFG.edicoes[k]}: «${lida}»`)));
   $("duv-ant").disabled = duvAtual === 0; $("duv-prox").disabled = duvAtual === duvidas.length - 1;
   const folha = $("scan").querySelector(".folha");
   $("recorte").hidden = !folha || !L;

@@ -1,17 +1,37 @@
-"""Compara um livro com outra edição da mesma obra (testemunho) e usa-a para tirar dúvidas do OCR.
+"""Tira dúvidas do OCR com outras edições do mesmo livro (testemunhas), para a página "Revisar".
 
-As duas edições foram lidas pelo OCR em separado, e raramente erram a mesma letra no mesmo lugar:
-  - a outra edição traz a mesma palavra (sem contar acento e grafia antiga): a dúvida cai;
-  - traz outra, e é palavra conhecida: vira sugestão, com a leitura da outra edição.
-Nada é trocado no texto. Edições podem ter palavras diferentes de propósito.
+livros/<slug>/edicoes.yml lista as outras edições no archive.org. Cada uma foi impressa e lida pelo OCR
+em separado, e raramente erra a mesma letra no mesmo lugar:
+  - outra edição traz a mesma palavra: a dúvida cai;
+  - traz outra, que é palavra conhecida: vira sugestão, com a leitura da outra edição.
+Nada é trocado no texto: quem decide é o revisor, com a imagem. Edições podem ter palavras diferentes.
 
-Teste feito com janeiro do Año Cristiano (1864 x Madri, 1818): ver testemunhos/LEIA-ME.md.
+Um item com "mesmo_escaneamento: true" é outra leitura da mesma imagem: repete erros nossos («cn», «noslres»),
+então só sugere, nunca derruba uma dúvida. "so_confirma: true": livro de grafia modernizada, em que a outra
+edição não serve para sugerir. "s_longo: true": edição antiga, com o «s» longo lido como «f».
+
+O resultado vai para livros/<slug>/edicoes.json (usado por construir.py), e só é refeito se o livro mudou.
+Livro sem edicoes.yml: procura no archive.org, mede quanto cada achado coincide com o livro e grava os bons.
+Para não procurar: um edicoes.yml com "edicoes: []".
+
+    python scripts/testemunho.py                 todos os livros (o que roda a cada publicação)
+    python scripts/testemunho.py SLUG …          só estes
+    python scripts/testemunho.py --procurar SLUG procura de novo outras edições
+    python scripts/testemunho.py --medir SLUG …  compara com o que os revisores corrigiram
 """
 import bisect
 import difflib
+import hashlib
+import json
+import os
 import re
+import subprocess
 import sys
+import tempfile
+import time
 import unicodedata
+import urllib.parse
+import urllib.request
 from collections import Counter
 from pathlib import Path
 
@@ -19,9 +39,16 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 N = 4                # palavras seguidas que servem de âncora
 PAL = re.compile(r"[^\W\d_]+")
+CORTADA = re.compile(r"([^\W\d_]+)[-¬][ \t]*\n\s*([^\W\d_]+)|[^\W\d_]+")     # inclui a dividida no fim da linha
+# acentos que o original pode ter mesmo: «suspírase», «dejáre», «necessàriamente», «entêrro»
+ACENTO_ANTIGO = re.compile(r"[áéíóú][a-zñ]*(me|te|se|le|lo|la|les|los|las|nos)$|[áéí]re[ns]?$|[êôàèìòù]")
+ARQUIVO = "edicoes.json"
+LISTA = "edicoes.yml"
+VERSAO = 2           # mudar quando as regras mudarem, para refazer tudo
+ARCHIVE = "https://archive.org/"
 
 
-def dobrar(p):
+def dobrar(p, s_longo=False):
     """Chave de comparação: sem acento e com a grafia antiga igualada à nova (dexar/dejar, quando/cuando)."""
     p = p.lower()
     p = p.replace("ñ", "\0")
@@ -29,9 +56,18 @@ def dobrar(p):
     for a, b in (("ph", "f"), ("th", "t"), ("ch", "\1"), ("qua", "cua"), ("quo", "cuo"), ("æ", "ae"), ("œ", "oe"),
                  ("ss", "s"), ("mm", "m"), ("x", "j"), ("ge", "je"), ("gi", "ji"), ("ze", "ce"), ("zi", "ci"), ("v", "b")):
         p = p.replace(a, b)
+    if s_longo:                           # português antigo, com o «s» longo lido como «f»
+        p = re.sub(r"(.)\1", r"\1", p.replace("f", "s").replace("z", "s").replace("y", "i"))
+        p = re.sub(r"^h(?=um)|(?<=[aeiou])h(?=[aeiou])", "", p)
+        p = re.sub(r"am$|aõ$", "ao", p)
     p = re.sub(r"^(y)(?=[^aeiou]|$)", "i", p)
     p = re.sub(r"y$|y(?=[^aeiou])", "i", p)
     return p
+
+
+def grafia_antiga(k):
+    """Chave mais larga: esplicar/explicar, esceso/exceso, humilmente…"""
+    return re.sub(r"j(?=[^aeiou])", "s", k).replace("h", "").replace("sc", "s")
 
 
 def palavras_testemunho(texto):
@@ -98,7 +134,7 @@ def recompor(velha, nova):
 
 
 class Testemunho:
-    def __init__(self, paginas, texto, freq, conhece):
+    def __init__(self, paginas, texto, freq, conhece, s_longo=False):
         """paginas = [(n, texto)]; freq = palavras dos nossos livros; conhece(p) = está no dicionário?"""
         self.freq, self.conhece = freq, conhece
         maiusculas = Counter(m[0].lower() for _, t in paginas for m in PAL.finditer(t) if m[0][0].isupper())
@@ -106,15 +142,20 @@ class Testemunho:
         self.nomes = {w for w, n in maiusculas.items() if n > .8 * aqui[w] and n >= 3}
         self.grafia = {}                      # chave -> a forma mais usada nos nossos livros
         for w, _ in sorted(freq.items(), key=lambda x: x[1]):
-            self.grafia[dobrar(w)] = w
-        self.nossas = [(n, m.start(), m[0]) for n, t in paginas for m in PAL.finditer(t)]
+            self.grafia[dobrar(w, s_longo)] = w
+        self.nossas, self.onde = [], {}
+        for n, t in paginas:
+            for m in CORTADA.finditer(t):
+                self.onde[n, m.start()] = len(self.nossas)
+                if m[1]:
+                    self.onde[n, m.start(2)] = len(self.nossas)
+                self.nossas.append((n, m.start(), (m[1] + m[2]) if m[1] else m[0], bool(m[1])))
         self.delas = palavras_testemunho(texto)
-        self.a, self.b = [dobrar(x[2]) for x in self.nossas], [dobrar(w) for w in self.delas]
+        self.a, self.b = [dobrar(x[2], s_longo) for x in self.nossas], [dobrar(w, s_longo) for w in self.delas]
         self.mapa = alinhar(self.a, self.b)
-        self.onde = {(n, ini): i for i, (n, ini, _) in enumerate(self.nossas)}
 
     def boa(self, w):
-        return self.conhece(w) or self.freq[w] >= 15
+        return self.conhece(w) or self.freq[w] >= (15 if len(w) > 3 else 3000)     # «cn» aparece muito, e é erro
 
     def existe(self, w):
         """A palavra existe, na grafia de hoje ou na antiga (acepcion = acepción, pareceria = parecería)?"""
@@ -152,11 +193,23 @@ class Testemunho:
         chave = self.b[m[0]]
         c = self.grafia.get(chave, "")
         if self.a[i] == chave:
+            if re.search(r"[a-zà-ÿ][A-ZÀ-Þ]", w):      # «KanT», «GocvEL»: maiúscula no meio é erro
+                certo = not re.search(r"[a-zà-ÿ][A-ZÀ-Þ]", lida) and self.boa(c)
+                return ("sugere", recompor(w[:1], c), lida) if certo else None
             if sem_til(w) == sem_til(lida) and w.lower() != lida.lower() and existe:
                 return "acento", "", lida     # as letras conferem, mas o acento não: a dúvida continua
             if existe or w.lower() == lida.lower():
                 return "confirma", "", lida
-            return ("sugere", recompor(w, c), lida) if self.boa(c) and c != w.lower() else None   # só o acento
+            # só o acento muda: é sujeira da imagem («ciertá») se a nossa forma quase não aparece; se
+            # aparece, é a grafia do livro («êle», «fé»). Se mudam letras, é grafia antiga («hereges»)
+            sujeira = sem_til(w) == sem_til(c) and self.freq[c] >= 20 * max(1, self.freq[w.lower()]) >= 20
+            if ACENTO_ANTIGO.search(w.lower()) and not ACENTO_ANTIGO.search(c):
+                return None
+            return ("sugere", recompor(w, c), lida) if sujeira and self.boa(c) and self.freq[w.lower()] <= 2 else None
+        if grafia_antiga(self.a[i]) == grafia_antiga(chave):
+            return None                       # «esplicar» / «explicar»: cada edição com a sua grafia
+        if len(w) == 1 and not duvidosa and (w, c) != ("v", "y"):
+            return None
         perto = distancia(self.a[i], chave)
         if perto > max(1, len(self.a[i]) // 2):
             return None                       # outra palavra mesmo: as edições diferem ali
@@ -165,3 +218,332 @@ class Testemunho:
         if duvidosa and len(lida) > 1 and self.boa(c):
             return "consulta", recompor(w, c), lida
         return None
+
+
+# ---------- o que se sabe das línguas ----------
+
+def hunspell(palavras, dicionario):
+    """As que estão no dicionário; nenhuma, se ele não estiver instalado."""
+    ps = sorted(palavras)
+    r = subprocess.run(["hunspell", "-i", "utf-8", "-l", "-d", str(dicionario)], input="\n".join(ps) + "\n",
+                       capture_output=True, text=True)
+    if r.returncode:
+        print(f"  aviso: dicionário {dicionario} não encontrado")
+        return set()
+    return set(ps) - set(r.stdout.split())
+
+
+class Lingua:
+    """Palavras de todos os livros de uma língua, mais os dicionários dela e de latim (DIC_LATIM, sem extensão)."""
+
+    def __init__(self, lingua, textos):
+        import aprender
+        self.freq = Counter(w.lower() for t in textos for w in PAL.findall(t))
+        self.dic = set()
+        for d in (aprender.DICIONARIOS.get(lingua), os.environ.get("DIC_LATIM")):
+            if d:
+                self.dic |= hunspell(self.freq, d)
+
+    def conhece(self, w):
+        return w in self.dic
+
+
+def linguas(livros_):
+    import aprender
+    from paginas import ler
+    textos = {}
+    for pasta, meta in livros_:
+        if serve(pasta, meta):
+            textos.setdefault(aprender.lingua(meta), []).extend(t for _, t in ler(pasta))
+    return {l: Lingua(l, ts) for l, ts in textos.items() if l in aprender.DICIONARIOS}
+
+
+def serve(pasta, meta):
+    return not meta.get("traducao") and meta.get("publicar") is not False and (pasta / "paginas").is_dir()
+
+
+# ---------- archive.org ----------
+
+def baixar(url):
+    pedido = urllib.request.Request(url, headers={"User-Agent": "biblioteca (sursum-catolico.github.io)"})
+    for vez in range(3):
+        try:
+            with urllib.request.urlopen(pedido, timeout=90) as r:
+                return r.read().decode("utf-8", "replace")
+        except OSError:
+            if vez == 2:
+                raise
+            time.sleep(5 * (vez + 1))
+
+
+def texto_edicao(ed):
+    """Texto do OCR do archive.org. BASE_EDICOES: pasta local com os arquivos já baixados (para testes)."""
+    nome = ed.get("arquivo") or ed["archive"] + "_djvu.txt"
+    local = os.environ.get("BASE_EDICOES")
+    if local:
+        return (Path(local) / ed["archive"] / nome).read_text(encoding="utf-8", errors="replace")
+    return baixar(f"{ARCHIVE}download/{ed['archive']}/{urllib.parse.quote(nome)}")
+
+
+def grupos(palavras):
+    return {tuple(palavras[i:i + 5]) for i in range(len(palavras) - 4)}
+
+
+def coincide(paginas, texto):
+    """Parte do nosso livro (grupos de 5 palavras) que aparece igual no outro texto."""
+    a = grupos([dobrar(w) for _, t in paginas for w in PAL.findall(t)])
+    return len(a & grupos([dobrar(w) for w in palavras_testemunho(texto)])) / max(1, len(a))
+
+
+def erros_em_comum(t):
+    """Das nossas palavras que não existem, quantas o outro texto traz iguais: muitas = mesmo escaneamento."""
+    n = iguais = 0
+    for i, (_, _, w, _) in enumerate(t.nossas):
+        m = t.mapa.get(i)
+        if w.islower() and len(w) > 2 and t.freq[w] <= 2 and not t.existe(w) and isinstance(m, list) and t.firme(i):
+            n += 1
+            iguais += t.delas[m[0]].lower() == w
+    return iguais / n if n >= 30 else 0.0
+
+
+def procurar(pasta, meta, paginas, lingua, minimo=.25):
+    """Procura no archive.org outras edições e devolve as que coincidem com o livro."""
+    vazias = {"de", "del", "la", "las", "los", "el", "y", "e", "o", "a", "do", "da", "dos", "das", "para", "parte", "tomo"}
+    limpa = lambda x: [w for w in PAL.findall(sem_til(re.sub(r"\(.*?\)", "", str(x)))) if w not in vazias and len(w) > 1]
+    titulo = limpa(re.split(r" [—–:] ", str(meta.get("titulo", "")))[0])[:5]
+    autor = [w for w in limpa(str(meta.get("autor", "")).split(",")[0]) if len(w) > 2]
+    if not titulo:
+        return []
+    busca = f"mediatype:texts AND title:({' '.join(titulo)})" + (f" AND (creator:({autor[-1]}) OR title:({autor[-1]}))" if autor else "")
+    url = ARCHIVE + "advancedsearch.php?" + urllib.parse.urlencode(
+        {"q": busca, "fl[]": ["identifier", "title", "date"], "rows": 25, "output": "json"}, doseq=True)
+    achados = []
+    for doc in json.loads(baixar(url))["response"]["docs"]:
+        ident = doc["identifier"]
+        if ident in str(meta.get("fonte_url", "")) + str(meta.get("edicao_origem", "")):
+            continue
+        try:
+            arqs = [f["name"] for f in json.loads(baixar(f"{ARCHIVE}metadata/{ident}")).get("files", [])
+                    if f["name"].endswith("_djvu.txt")]
+        except (OSError, ValueError):
+            continue
+        for arq in arqs[:16]:
+            ed = {"nome": str(doc.get("date", ""))[:4] or ident, "archive": ident, "arquivo": arq}
+            try:
+                texto = texto_edicao(ed)
+            except OSError:
+                continue
+            c = coincide(paginas, texto)
+            if c < minimo:
+                continue
+            t = Testemunho(paginas, texto, lingua.freq, lingua.conhece)
+            ed["coincide"] = round(c, 2)
+            if erros_em_comum(t) > .2:
+                ed["mesmo_escaneamento"] = True
+            achados.append(ed)
+    achados.sort(key=lambda e: (e.get("mesmo_escaneamento", False), -e["coincide"]))
+    return [e for e in achados if not e.get("mesmo_escaneamento")][:3] + [e for e in achados if e.get("mesmo_escaneamento")][:1]
+
+
+def gravar_lista(pasta, edicoes, nota):
+    import yaml
+    (pasta / LISTA).write_text(f"# {nota} Ver scripts/testemunho.py.\n" +
+                               yaml.safe_dump({"edicoes": edicoes}, allow_unicode=True, sort_keys=False), encoding="utf-8")
+
+
+# ---------- veredito: junta as edições ----------
+
+def veredito(i, testemunhas, duvidosa):
+    """testemunhas = [(Testemunho, é o mesmo escaneamento?)]
+    ("ok",) | ("sug", correção, [[nº da edição, leitura]]) | None"""
+    rs = [(k, t.julgar(i, duvidosa), mesma) for k, (t, mesma) in enumerate(testemunhas)]
+    rs = [(k, r, mesma) for k, r, mesma in rs if r]
+    sugere = [(k, r) for k, r, mesma in rs if r[0] == "sugere" or r[0] == "consulta" and not mesma]
+    if any(r[0] == "confirma" and not mesma for _, r, mesma in rs):
+        # uma edição confirma e outra corrige: só a palavra que existe fica confirmada
+        existe = testemunhas[0][0].existe(testemunhas[0][0].nossas[i][2].lower())
+        return ("ok",) if existe or not sugere else None
+    if not sugere:
+        return None
+    votos = Counter()
+    for _, r in sugere:
+        votos[r[1]] += 1.5 if r[0] == "sugere" else 1
+    certa = votos.most_common(1)[0][0]
+    return "sug", certa, [[k, r[2]] for k, r in sugere if r[1] == certa]
+
+
+def comparar(pasta, paginas, testemunhas, certeza, sugerir=True):
+    """{página: {"h": hash, "ok": [nº da palavra], "s": [[nº da palavra, sugestão, [[edição, leitura]]]]}}
+    As palavras são contadas como o site as separa (por espaço)."""
+    from confianca import hash_texto
+    t0, saida = testemunhas[0][0], {}
+    for n, texto in paginas:
+        palavras = list(re.finditer(r"\S+", texto))
+        duvidas = achar([d[:3] for d in certeza.get(n, {}).get("d", [])], palavras)
+        ok, sug = [], []
+        for j, p in enumerate(palavras):
+            partes = [(m.start(), m.end(), t0.onde.get((n, p.start() + m.start()))) for m in PAL.finditer(p[0])]
+            if not partes or any(i is None for _, _, i in partes):
+                continue
+            vs = [veredito(i, testemunhas, j in duvidas) for _, _, i in partes]
+            if all(v and v[0] == "ok" for v in vs):
+                if j in duvidas or not all(t0.boa(t0.nossas[i][2].lower()) for _, _, i in partes):
+                    ok.append(j)
+                continue
+            if any(t0.nossas[i][3] for _, _, i in partes):
+                continue                       # palavra dividida entre duas linhas: só confirma
+            nova, lidas = p[0], []
+            for (a, b, _), v in reversed(list(zip(partes, vs))):
+                if v and v[0] == "sug":
+                    nova, lidas = nova[:a] + v[1] + nova[b:], v[2] + lidas
+            if sugerir and nova != p[0] and not p[0].endswith(("-", "¬")):
+                sug.append([j, nova, lidas])
+        saida[n] = {"h": hash_texto(texto), "ok": ok, "s": sug}
+    return saida
+
+
+def achar(trechos, palavras):
+    """{nº da palavra: nº do trecho}, como localizar() em modelos/revisar.html. trecho = [palavra, anterior, seguinte, …]"""
+    onde, de = {}, 0
+    for k, (w, ant, seg, *_) in enumerate(trechos):
+        for j in range(de, len(palavras)):
+            if palavras[j][0] == w and ((palavras[j - 1][0] if j else "") == ant
+                                        or (palavras[j + 1][0] if j + 1 < len(palavras) else "") == seg):
+                onde[j] = k
+                de = j + 1
+                break
+    return onde
+
+
+# ---------- para a página "Revisar" (construir.py) ----------
+
+def carregar(pasta):
+    f = Path(pasta) / ARQUIVO
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
+def para_revisao(pagina, dados):
+    """Junta o que as outras edições dizem aos trechos da página: marca com 1 (no fim) as dúvidas que caíram
+    e põe as sugestões em pagina["e"], com a origem: [palavra, anterior, seguinte, sugestão, [[edição, leitura]]]."""
+    from confianca import hash_texto
+    r = dados.get("paginas", {}).get(str(pagina["n"]))
+    if not r or r["h"] != hash_texto(pagina["texto"]):
+        return
+    palavras = list(re.finditer(r"\S+", pagina["texto"]))
+    ok = set(r["ok"])
+    pagina["d"] = [list(d) for d in pagina["d"]]
+    for j, k in achar(pagina["d"], palavras).items():
+        if j in ok:
+            pagina["d"][k].append(1)
+    antes = pagina.get("e") or []
+    todas = {j: antes[k] for j, k in achar(antes, palavras).items() if j not in ok}
+    viz = lambda j: palavras[j][0] if 0 <= j < len(palavras) else ""
+    for j, nova, lidas in r["s"]:
+        todas[j] = [viz(j), viz(j - 1), viz(j + 1), nova, lidas]
+    pagina["e"] = [e for _, e in sorted(todas.items())]
+
+
+# ---------- livros ----------
+
+def montar(pasta, meta, paginas, lingua, edicoes):
+    """([(Testemunho, mesma imagem?)], nomes das edições)"""
+    ts = []
+    for ed in edicoes:
+        ts.append((Testemunho(paginas, texto_edicao(ed), lingua.freq, lingua.conhece, ed.get("s_longo", False)),
+                   bool(ed.get("mesmo_escaneamento"))))
+    return ts
+
+
+def chave(pasta, paginas, edicoes):
+    f = pasta / "confianca.json"
+    partes = [VERSAO, edicoes, paginas, f.read_text(encoding="utf-8") if f.exists() else ""]
+    return hashlib.sha1(json.dumps(partes, ensure_ascii=False, default=str).encode("utf-8")).hexdigest()[:16]
+
+
+def principal(so=(), de_novo=False):
+    import aprender
+    from comum import carregar_yaml, livros
+    from confianca import carregar as carregar_confianca
+    from paginas import ler
+    todos, ls = livros(), None
+    for pasta, meta in todos:
+        if so and pasta.name not in so or not serve(pasta, meta) or aprender.lingua(meta) not in aprender.DICIONARIOS:
+            continue
+        paginas = list(ler(pasta))
+        lista = pasta / LISTA
+        try:
+            if de_novo or not lista.exists():
+                ls = ls or linguas(todos)
+                print(f"- {pasta.name}: procurando outras edições…")
+                achadas = procurar(pasta, meta, paginas, ls[aprender.lingua(meta)])
+                gravar_lista(pasta, achadas, "Outras edições achadas sozinhas no archive.org; conferir se são a mesma obra e tradução.")
+                print(f"  {len(achadas)} aproveitada(s)")
+            edicoes = carregar_yaml(lista).get("edicoes") or []
+            k = chave(pasta, paginas, edicoes)
+            if not edicoes or carregar(pasta).get("chave") == k:
+                continue
+            ls = ls or linguas(todos)
+            ts = montar(pasta, meta, paginas, ls[aprender.lingua(meta)], edicoes)
+        except (OSError, ValueError, KeyError) as erro:     # archive.org fora do ar: fica o resultado anterior
+            print(f"::warning::{pasta.name}: não deu para consultar outras edições ({erro})")
+            continue
+        r = comparar(pasta, paginas, ts, carregar_confianca(pasta), not any(e.get("so_confirma") for e in edicoes))
+        linhas = [f'"{n}": ' + json.dumps(v, ensure_ascii=False, separators=(",", ":")) for n, v in r.items()]
+        cab = json.dumps({"chave": k, "edicoes": [e["nome"] for e in edicoes]}, ensure_ascii=False)[:-1]
+        (pasta / ARQUIVO).write_text(cab + ', "paginas": {\n' + ",\n".join(linhas) + "\n}}\n", encoding="utf-8")
+        print(f"- {pasta.name}: {sum(len(v['ok']) for v in r.values())} palavras confirmadas, "
+              f"{sum(len(v['s']) for v in r.values())} sugestões")
+
+
+def medir(slugs):
+    """Nas páginas já corrigidas: o que as outras edições diriam do texto de antes, e o que o revisor fez."""
+    import aprender
+    from comum import carregar_yaml, livros
+    from paginas import ler
+    todos = livros()
+    ls, total = linguas(todos), Counter()
+    for pasta, meta in todos:
+        if pasta.name not in slugs:
+            continue
+        commits = {}
+        for linha in aprender.git("log", "--no-merges", "--format=%H %ae", "--", f"livros/{pasta.name}/paginas").splitlines():
+            h, email = linha.split(" ", 1)
+            arqs = [x for x in aprender.git("show", "--name-only", "--format=", h).split() if "/paginas/" in x]
+            if not any(r in email for r in aprender.ROBOS) and len(arqs) <= 5:
+                for a in arqs:
+                    commits.setdefault(a, [h, h])[0] = h          # primeira e última correção
+        antes, depois = {}, {}
+        for a, (p, u) in commits.items():
+            try:
+                n = int(Path(a).stem)
+                antes[n], depois[n] = aprender.git("show", f"{p}^:{a}"), aprender.git("show", f"{u}:{a}")
+            except subprocess.CalledProcessError:
+                antes.pop(n, None)
+        paginas = [(n, antes.get(n, t)) for n, t in ler(pasta)]
+        ts = montar(pasta, meta, paginas, ls[aprender.lingua(meta)], carregar_yaml(pasta / LISTA)["edicoes"])
+        cont = Counter()
+        for n in antes:
+            a, b = [(m.start(), m[0]) for m in PAL.finditer(antes[n])], PAL.findall(depois[n])
+            for tipo, i1, i2, j1, j2 in difflib.SequenceMatcher(None, [w for _, w in a], b, autojunk=False).get_opcodes():
+                if tipo == "delete" or tipo == "insert" or tipo == "replace" and i2 - i1 != j2 - j1:
+                    continue
+                for i in range(i1, i2):
+                    w, h = a[i][1], b[j1 + i - i1]
+                    k = ts[0][0].onde.get((n, a[i][0]))
+                    v = veredito(k, ts, True) if k is not None and not ts[0][0].nossas[k][3] else None
+                    if w == h:
+                        cont[{None: "nada", "ok": "ok", "sug": "sugestão"}[v and v[0]], "revisor deixou"] += 1
+                    else:
+                        r = "nada" if not v else "ok" if v[0] == "ok" else "sugestão certa" if v[1].lower() == h.lower() else "sugestão outra"
+                        cont[r, "revisor corrigiu"] += 1
+                        if r in ("ok", "sugestão outra"):
+                            print(f"  {r}: p. {n}: {w} | revisor: {h} | edições: {v[1:]}")
+        print(f"- {pasta.name} ({len(antes)} páginas): " + "; ".join(f"{a}, {b}: {c}" for (b, a), c in sorted(cont.items())))
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    if "--medir" in args:
+        medir([a for a in args if a != "--medir"])
+    else:
+        principal([a for a in args if a != "--procurar"], "--procurar" in args)
