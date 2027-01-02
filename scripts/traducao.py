@@ -146,7 +146,11 @@ def padrao(formas):
 
 def glossario():
     f = GLOSSARIO / "termos.yml"
-    return (carregar_yaml(f) or []) if f.exists() else []
+    termos = (carregar_yaml(f) or []) if f.exists() else []
+    for t in termos:                 # o glossário escreve "lat"; o código da língua no site é "la"
+        if "lat" in t:
+            t.setdefault("la", t["lat"])
+    return termos
 
 
 def termos_em(texto, de, para, termos=None):

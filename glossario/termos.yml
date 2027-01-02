@@ -88,3 +88,120 @@
   evitar: {es: [palabra], pt: [palavra]}
   nota: O verbo mental, conceito que o intelecto forma; com maiúscula, o Verbo divino.
   situacao: proposto
+
+# --- El ente y la esencia (De ente et essentia). Aprovados pelo Fernando em 2/1/2027.
+# "González" = Card. Zeferino González, Filosofía elemental, t. II, Metafísica general (páginas da reedição digital da Traditio).
+# Sem "fonte": escolha do Claude, não conferida em González nem em Abad.
+- lat: [ens, entis, enti, ente, entia, entium, entibus]
+  grc: ὄν
+  es: ente
+  pt: ente
+  nota: Nunca "ser", que fica reservado a esse.
+  fonte: González, p. 11
+  situacao: aprovado
+- lat: esse
+  grc: εἶναι
+  es: ser
+  pt: ser
+  evitar: {es: [existencia], pt: [existência]}
+  nota: O ato de ser. González usa "ser" e "existencia"; aqui só "ser", porque o De ente não usa existentia. Como simples cópula, traduz-se pelo sentido.
+  fonte: González, p. 11, 18
+  situacao: aprovado
+- lat: essentia*
+  grc: οὐσία
+  es: esencia
+  pt: essência
+  fonte: González, p. 18-19
+  situacao: aprovado
+- lat: [quidditas, quidditat*, quiditas, quiditat*]
+  grc: τὸ τί ἦν εἶναι
+  es: quididad
+  pt: quididade
+  nota: Não trocar por "esencia", ainda que S. Tomás os equipare. "Quod quid erat esse" fica em latim, com nota.
+  situacao: aprovado
+- lat: [natura, naturae, naturam, naturis, naturas, naturarum]
+  grc: φύσις
+  es: naturaleza
+  pt: natureza
+  fonte: González, p. 12, 24
+  situacao: aprovado
+- lat: [forma, formae, formam, formis, formas, formarum]
+  grc: μορφή, εἶδος
+  es: forma
+  pt: forma
+  fonte: González, p. 63
+  situacao: aprovado
+- lat: [materia signata, materiae signatae, materiam signatam, materia designata, materiae designatae]
+  es: materia signada
+  pt: matéria assinalada
+  evitar: {es: [materia señalada, materia designada], pt: [matéria designada]}
+  nota: Considerada sob dimensões determinadas; princípio de individuação. Nota na primeira ocorrência. González deixa a expressão em latim (p. 35).
+  situacao: aprovado
+- lat: [suppositum, supposit*]
+  grc: ὑπόστασις
+  es: supuesto
+  pt: suposto
+  nota: Não aparece no De ente; fica para as próximas obras.
+  fonte: González, p. 24
+  situacao: aprovado
+- lat: [genus, generis, genere, generi, genera, generum, generibus]
+  grc: γένος
+  es: género
+  pt: gênero
+  fonte: González, p. 12
+  situacao: aprovado
+- lat: [species, speciei, speciem, specie, speciebus, specierum]
+  grc: εἶδος
+  es: especie
+  pt: espécie
+  nota: Em "species intellecta" e "species statuae" também "especie", com nota se confundir.
+  fonte: González, p. 81
+  situacao: aprovado
+- lat: differentia*
+  grc: διαφορά
+  es: diferencia
+  pt: diferença
+  fonte: González, p. 96
+  situacao: aprovado
+- lat: [accidens, accident*]
+  grc: συμβεβηκός
+  es: accidente
+  pt: acidente
+  fonte: González, p. 13
+  situacao: aprovado
+- lat: substantia*
+  grc: οὐσία
+  es: [sustancia, substancia]
+  pt: substância
+  nota: Grafia atual, "sustancia". González escreve "substancia".
+  fonte: González, p. 12
+  situacao: aprovado
+- lat: [intentio logica, intentiones logic*, intentionem, intentio, intentionis]
+  es: intención
+  pt: intenção
+  evitar: {es: [propósito], pt: [propósito]}
+  nota: Conceito de segunda ordem (gênero, espécie, diferença), não propósito da vontade. Nota na primeira ocorrência.
+  situacao: aprovado
+- lat: [actus, actum, actu, actui]
+  grc: ἐνέργεια
+  es: acto
+  pt: ato
+  fonte: González, p. 15-17
+  situacao: aprovado
+- lat: [potentia*]
+  grc: δύναμις
+  es: potencia
+  pt: potência
+  fonte: González, p. 15-17
+  situacao: aprovado
+- lat: [praecisio*]
+  es: precisión
+  pt: precisão
+  nota: Separação mental que exclui o resto, não exatidão. Nota na primeira ocorrência.
+  fonte: González, p. 37
+  situacao: aprovado
+- lat: [intelligentia, intelligentiae, intelligentiis, intelligentias, intelligentiarum]
+  es: inteligencia
+  pt: inteligência
+  nota: No De ente, as substâncias separadas (os anjos), não a faculdade.
+  situacao: aprovado
