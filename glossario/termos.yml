@@ -41,9 +41,9 @@
 - lat: [intellectus, intellectu*]
   grc: νοῦς
   fr: [intellect, intelligence]
-  es: [entendimiento, intelecto, inteligencia]
-  pt: [intelecto, entendimento, inteligência]
-  nota: Como potência da alma, "entendimiento" / "intelecto". Como hábito dos princípios, "inteligência".
+  es: [entendimiento, intelecto, inteligencia, concepto]
+  pt: [intelecto, entendimento, inteligência, conceito]
+  nota: Como potência da alma, "entendimiento" / "intelecto". Como hábito dos princípios, "inteligência". Como o que a potência concebe, "concepto".
   situacao: proposto
 - lat: [prudentia*]
   grc: φρόνησις
@@ -204,4 +204,26 @@
   es: inteligencia
   pt: inteligência
   nota: No De ente, as substâncias separadas (os anjos), não a faculdade.
+  situacao: aprovado
+- lat: [ratio, rationem, ratione, rationis, rationi]
+  grc: λόγος
+  es: [razón, noción]
+  pt: [razão, noção]
+  nota: Nota na primeira vez em que quer dizer a noção de uma coisa, o que a define.
+  situacao: aprovado
+- lat: [subjectum, subject*, subiect*]
+  grc: ὑποκείμενον
+  es: sujeto
+  pt: sujeito
+  fonte: González, p. 91
+  situacao: aprovado
+- lat: [praedicamentum, praedicament*]
+  grc: κατηγορία
+  es: predicamento
+  pt: predicamento
+  situacao: aprovado
+- lat: [individuatio, individuation*]
+  es: individuación
+  pt: individuação
+  fonte: González, p. 35
   situacao: aprovado

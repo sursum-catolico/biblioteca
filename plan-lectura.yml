@@ -267,7 +267,7 @@ etapas:
       - titulo: El ente y la esencia
         autor: santo Tomás de Aquino
         nivel: inicio
-        situacion: proximamente
+        slug: ente-y-esencia
         traduccion: true
         nota: {es: "Opúsculo de juventud, la mejor entrada a la metafísica tomista.", pt: "Opúsculo de juventude, a melhor entrada para a metafísica tomista."}
       - titulo: Metafísica

@@ -1,0 +1,13 @@
+titulo: El ente y la esencia
+autor: Santo Tomás de Aquino
+autor_falecimento: 1274
+ano: 1875          # edição do texto latino
+edicao_origem: "Original latino: Opusculum XXVI, en Opera omnia de santo Tomás, ed. S. E. Fretté, París, L. Vivès, 1875, t. 27, p. 468-479"
+idioma: spa
+status: automatico        # calculado pelos trechos aprovados
+publicar: revisao
+descricao: "Opúsculo de juventud de santo Tomás: qué significan los nombres de ente y de esencia, cómo se hallan en las cosas compuestas, en las sustancias separadas, en Dios y en los accidentes. Traducción nueva, hecha con inteligencia artificial directamente del latín y todavía sin revisar."
+traducao:
+  de: lat
+  revisor:
+  tom: preciso y sobrio, fiel al argumento; cada término técnico siempre igual; sin voseo; español rioplatense culto
