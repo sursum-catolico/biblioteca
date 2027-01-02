@@ -1,0 +1,340 @@
+# Plan de lectura: percurso autodidata na ordem tomista das disciplinas.
+# Gera a página plan-de-lectura.html (ver construir_plano em scripts/construir.py).
+#
+# Cada livro:
+#   titulo, autor      — como vai aparecer
+#   nivel              — inicio (para quem começa) ou fuentes (textos clássicos)
+#   slug               — pasta em livros/, se o livro já existe na biblioteca: a situação sai sozinha
+#                        (publicado = disponible; "publicar: revisao" ou false = en preparación)
+#   situacion          — só para livros que ainda não estão na biblioteca:
+#                        proximamente (edição livre localizada) · buscando (falta edição livre)
+#   traduccion         — true quando vai ser tradução própria, feita a partir do original livre
+#   nota               — uma frase curta, por idioma (es, pt)
+#
+# A ordem das etapas é a do projeto (decidida pelo Fernando em 20/12/2026).
+# "proximos" é a fila de publicação: mudar à vontade.
+
+proximos:              # parte do título, como está abaixo
+  - Carta a fray Juan
+  - El ente y la esencia
+  - De los principios de la naturaleza
+  - Isagoge
+  - El criterio
+
+etapas:
+  - id: estudiar
+    titulo: {es: "Cómo estudiar", pt: "Como estudar"}
+    texto:
+      es: "Antes de las disciplinas, el modo de estudiar: la humildad, el orden y la constancia que pide el trabajo intelectual."
+      pt: "Antes das disciplinas, o modo de estudar: a humildade, a ordem e a constância que o trabalho intelectual pede."
+    libros:
+      - titulo: Carta a fray Juan sobre el modo de estudiar
+        autor: atribuida a santo Tomás de Aquino
+        nivel: inicio
+        situacion: proximamente
+        traduccion: true
+        nota: {es: "Una página. Dieciséis consejos para estudiar con fruto.", pt: "Uma página. Dezesseis conselhos para estudar com proveito."}
+      - titulo: El criterio
+        autor: P. Jaime Balmes
+        nivel: inicio
+        situacion: proximamente
+        nota: {es: "El arte de pensar bien, escrito para todos.", pt: "A arte de pensar bem, escrita para todos."}
+      - titulo: Imitación de Cristo, libro I, cap. 1-5
+        autor: Tomás de Kempis
+        nivel: inicio
+        situacion: proximamente
+        nota: {es: "La ciencia sin humildad no aprovecha.", pt: "A ciência sem humildade não aproveita."}
+      - titulo: La vida intelectual
+        autor: A.-D. Sertillanges, O.P.
+        nivel: inicio
+        slug: vida-intelectual
+        traduccion: true
+        nota: {es: "El método de trabajo intelectual según santo Tomás.", pt: "O método de trabalho intelectual segundo santo Tomás."}
+      - titulo: Homilía a los jóvenes
+        autor: San Basilio Magno
+        nivel: fuentes
+        situacion: proximamente
+        nota: {es: "Cómo leer a los autores paganos sin perder la fe.", pt: "Como ler os autores pagãos sem perder a fé."}
+      - titulo: "Suma teológica, II-II, q. 166-167"
+        autor: santo Tomás de Aquino
+        nivel: fuentes
+        situacion: proximamente
+        nota: {es: "La estudiosidad y la curiosidad.", pt: "A estudiosidade e a curiosidade."}
+      - titulo: Didascalicon
+        autor: Hugo de San Víctor
+        nivel: fuentes
+        situacion: proximamente
+        traduccion: true
+        nota: {es: "El gran tratado medieval sobre la lectura.", pt: "O grande tratado medieval sobre a leitura."}
+
+  - id: gramatica
+    titulo: {es: "Gramática", pt: "Gramática"}
+    texto:
+      es: "Hablar y escribir con propiedad: la primera de las artes liberales."
+      pt: "Falar e escrever com propriedade: a primeira das artes liberais."
+    libros:
+      - titulo: Gramática de la lengua castellana
+        autor: Andrés Bello
+        nivel: inicio
+        situacion: proximamente
+      - titulo: Arte menor
+        autor: Elio Donato
+        nivel: fuentes
+        situacion: proximamente
+        traduccion: true
+        nota: {es: "La gramática con que aprendió a leer la Edad Media.", pt: "A gramática com que a Idade Média aprendeu a ler."}
+
+  - id: poetica
+    titulo: {es: "Poética", pt: "Poética"}
+    texto:
+      es: "La imitación y el relato: lo que enseña la poesía y cómo leerla."
+      pt: "A imitação e o relato: o que a poesia ensina e como lê-la."
+    libros:
+      - titulo: Poética
+        autor: Aristóteles
+        nivel: inicio
+        situacion: proximamente
+        nota: {es: "Traducción de José Goya y Muniain (1798).", pt: "Tradução de José Goya y Muniain (1798)."}
+      - titulo: Arte poética
+        autor: Horacio
+        nivel: fuentes
+        situacion: proximamente
+
+  - id: retorica
+    titulo: {es: "Retórica", pt: "Retórica"}
+    texto:
+      es: "Persuadir con verdad: el arte del discurso."
+      pt: "Persuadir com a verdade: a arte do discurso."
+    libros:
+      - titulo: Retórica a Herenio
+        autor: atribuida a Cicerón
+        nivel: inicio
+        situacion: proximamente
+        traduccion: true
+      - titulo: Retórica
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: buscando
+        traduccion: true
+      - titulo: Instituciones oratorias
+        autor: Quintiliano
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: Retórica eclesiástica
+        autor: Fray Luis de Granada
+        nivel: fuentes
+        situacion: proximamente
+
+  - id: logica
+    titulo: {es: "Lógica", pt: "Lógica"}
+    texto:
+      es: "El instrumento de todas las ciencias: definir, juzgar y razonar bien. Primero lo cierto, después lo probable y, al final, los sofismas."
+      pt: "O instrumento de todas as ciências: definir, julgar e raciocinar bem. Primeiro o certo, depois o provável e, por fim, os sofismas."
+    libros:
+      - titulo: Filosofía elemental — Lógica
+        autor: Card. Zeferino González, O.P.
+        nivel: inicio
+        situacion: buscando
+        nota: {es: "El manual de referencia para todo el plan.", pt: "O manual de referência para todo o plano."}
+      - titulo: Isagoge
+        autor: Porfirio
+        nivel: fuentes
+        situacion: proximamente
+        traduccion: true
+        nota: {es: "Introducción a las Categorías: género, especie, diferencia.", pt: "Introdução às Categorias: gênero, espécie, diferença."}
+      - titulo: Categorías y Sobre la interpretación
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: proximamente
+        nota: {es: "Traducción de Patricio de Azcárate (1873-1875), como todo el Aristóteles de este plan.", pt: "Tradução de Patricio de Azcárate (1873-1875), como todo o Aristóteles deste plano."}
+      - titulo: Primeros analíticos
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: Últimos analíticos
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: Tópicos y Refutación de los sofistas
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: De las falacias
+        autor: atribuido a santo Tomás de Aquino
+        nivel: fuentes
+        situacion: proximamente
+        traduccion: true
+
+  - id: matematica
+    titulo: {es: "Matemática (opcional)", pt: "Matemática (opcional)"}
+    texto:
+      es: "La cantidad y la demostración: una escuela de rigor."
+      pt: "A quantidade e a demonstração: uma escola de rigor."
+    libros:
+      - titulo: Los seis libros primeros de la geometría
+        autor: Euclides
+        nivel: fuentes
+        situacion: proximamente
+
+  - id: fisica
+    titulo: {es: "Física general", pt: "Física geral"}
+    texto:
+      es: "La naturaleza y el movimiento: materia, forma, causas."
+      pt: "A natureza e o movimento: matéria, forma, causas."
+    libros:
+      - titulo: De los principios de la naturaleza
+        autor: santo Tomás de Aquino
+        nivel: inicio
+        situacion: proximamente
+        traduccion: true
+        nota: {es: "Opúsculo breve: materia, forma y las cuatro causas.", pt: "Opúsculo breve: matéria, forma e as quatro causas."}
+      - titulo: Física
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: buscando
+        traduccion: true
+      - titulo: De la eternidad del mundo
+        autor: santo Tomás de Aquino
+        nivel: fuentes
+        situacion: proximamente
+        traduccion: true
+
+  - id: psicologia
+    titulo: {es: "Psicología", pt: "Psicologia"}
+    texto:
+      es: "El alma y sus potencias. Se estudia antes de la moral, porque la virtud perfecciona esas potencias."
+      pt: "A alma e suas potências. Estuda-se antes da moral, porque a virtude aperfeiçoa essas potências."
+    libros:
+      - titulo: Tratado del alma
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: Del sentido, De la memoria y otros opúsculos
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: De la unidad del intelecto
+        autor: santo Tomás de Aquino
+        nivel: fuentes
+        situacion: proximamente
+        traduccion: true
+
+  - id: etica
+    titulo: {es: "Ética", pt: "Ética"}
+    texto:
+      es: "El fin del hombre y las virtudes."
+      pt: "O fim do homem e as virtudes."
+    libros:
+      - titulo: "Suma teológica, I-II, q. 1-5"
+        autor: santo Tomás de Aquino
+        nivel: inicio
+        situacion: proximamente
+        nota: {es: "La bienaventuranza, fin último del hombre.", pt: "A bem-aventurança, fim último do homem."}
+      - titulo: Moral a Nicómaco
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: proximamente
+
+  - id: politica
+    titulo: {es: "Política", pt: "Política"}
+    texto:
+      es: "El bien común y el orden de la ciudad, bajo el reinado social de Cristo."
+      pt: "O bem comum e a ordem da cidade, sob o reinado social de Cristo."
+    libros:
+      - titulo: Del reino (Del gobierno de los príncipes)
+        autor: santo Tomás de Aquino
+        nivel: inicio
+        situacion: proximamente
+      - titulo: Política
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: La ciudad de Dios
+        autor: San Agustín
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: Immortale Dei
+        autor: León XIII
+        nivel: fuentes
+        situacion: proximamente
+
+  - id: metafisica
+    titulo: {es: "Metafísica", pt: "Metafísica"}
+    texto:
+      es: "El ente en cuanto ente y su causa primera: la cumbre de la filosofía."
+      pt: "O ente enquanto ente e sua causa primeira: o cume da filosofia."
+    libros:
+      - titulo: El ente y la esencia
+        autor: santo Tomás de Aquino
+        nivel: inicio
+        situacion: proximamente
+        traduccion: true
+        nota: {es: "Opúsculo de juventud, la mejor entrada a la metafísica tomista.", pt: "Opúsculo de juventude, a melhor entrada para a metafísica tomista."}
+      - titulo: Metafísica
+        autor: Aristóteles
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: De las sustancias separadas
+        autor: santo Tomás de Aquino
+        nivel: fuentes
+        situacion: proximamente
+        traduccion: true
+
+  - id: teologia
+    titulo: {es: "Teología", pt: "Teologia"}
+    texto:
+      es: "La ciencia de Dios a partir de la Revelación: el fin de todo el camino."
+      pt: "A ciência de Deus a partir da Revelação: o fim de todo o caminho."
+    libros:
+      - titulo: Catecismo Romano (del Concilio de Trento)
+        autor: trad. Agustín Zorita, O.P.
+        nivel: inicio
+        situacion: proximamente
+      - titulo: Compendio de teología
+        autor: santo Tomás de Aquino
+        nivel: inicio
+        situacion: proximamente
+        traduccion: true
+      - titulo: Suma teológica
+        autor: santo Tomás de Aquino
+        nivel: fuentes
+        situacion: proximamente
+        nota: {es: "Traducción de Hilario Abad de Aparicio (1880-1883).", pt: "Tradução de Hilario Abad de Aparicio (1880-1883)."}
+      - titulo: Confesiones
+        autor: San Agustín
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: Epístolas selectas
+        autor: San Jerónimo
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: Los seis libros sobre el sacerdocio
+        autor: San Juan Crisóstomo
+        nivel: fuentes
+        situacion: proximamente
+      - titulo: Aeterni Patris y Doctoris Angelici
+        autor: León XIII y San Pío X
+        nivel: fuentes
+        situacion: proximamente
+        traduccion: true
+        nota: {es: "Por qué la Iglesia manda seguir a santo Tomás.", pt: "Por que a Igreja manda seguir santo Tomás."}
+
+  - id: espiritual
+    titulo: {es: "Vida espiritual (a lo largo de todo el plan)", pt: "Vida espiritual (ao longo de todo o plano)"}
+    texto:
+      es: "El estudio va junto con la oración. Lecturas para acompañar cada etapa."
+      pt: "O estudo anda junto com a oração. Leituras para acompanhar cada etapa."
+    libros:
+      - titulo: Año Cristiano
+        autor: P. Juan Croisset, S.J.
+        nivel: inicio
+        slug: ano-cristiano-01-enero
+        nota: {es: "Un santo por día. También en audio.", pt: "Um santo por dia. Também em áudio."}
+      - titulo: Ejercicio de perfección y virtudes cristianas
+        autor: P. Alonso Rodríguez, S.J.
+        nivel: inicio
+        slug: ejercicio-perfeccion-1
+      - titulo: Estímulo prático para seguir o bem e fugir o mal
+        autor: Pe. Manuel Bernardes
+        nivel: inicio
+        slug: estimulo-pratico

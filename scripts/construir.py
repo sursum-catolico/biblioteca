@@ -403,6 +403,7 @@ def construir_catalogo(itens, cfg, repo):
 <main>
 <p class="intro">{e(t['descricao'])}</p>
 {destaque}
+<a class="destaque" href="plan-de-lectura.html"><b>{e(t['plano'])}</b><span>{e(t['plano_intro'].split(':')[0])}.</span></a>
 <input id="busca" type="search" placeholder="{e(t['buscar'])}" aria-label="{e(t['buscar'])}">
 {filtros}
 <div id="lista">
@@ -410,7 +411,7 @@ def construir_catalogo(itens, cfg, repo):
 </div>
 {legenda}
 </main>
-<footer>{e(t['rodape'].format(n=len(itens)))} · <a href="colaborar.html">{e(t['como_colaborar'])}</a></footer>
+<footer>{e(t['rodape'].format(n=len(itens)))} · <a href="plan-de-lectura.html">{e(t['plano'])}</a> · <a href="colaborar.html">{e(t['como_colaborar'])}</a></footer>
 {BUSCA_JS}
 </body></html>"""
         (pasta / "index.html").write_text(pagina, encoding="utf-8")
@@ -427,11 +428,100 @@ def construir_catalogo(itens, cfg, repo):
     (DIST / "catalogo.json").write_text(json.dumps([{k: v for k, v in x.items() if k not in fora} for x in itens], ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+PLANO_CSS = """<style>
+.etapa{border-top:1px solid var(--linha);padding-top:.5rem;margin-top:2rem}
+.etapa h2{font-weight:normal;color:var(--acento);font-size:1.4rem;margin:.6rem 0 .4rem}
+.etapa h2 small{color:var(--suave);font-size:.9rem;margin-right:.4rem}
+.etapa h3{font:600 .8rem/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--suave);margin:1.2rem 0 .4rem}
+.obras{list-style:none;padding:0;margin:0}
+.obras li{padding:.45rem 0;border-bottom:1px dotted var(--linha)}
+.obras .autor{color:var(--suave)} .obras .nota{display:block;font-size:.92rem;color:var(--suave)}
+.selo.disponible{background:#dcebd9;color:#24502a}.selo.preparacion{background:#e3e8f0;color:#2c3e5c}
+.selo.proximamente{background:#efe9e1;color:#6b6058}.selo.buscando{background:#f3e6c8;color:#6b4d0f}
+ol.proximos li{margin:.2rem 0}
+</style>"""
+
+
+def construir_plano(itens, cfg, repo):
+    """Página "Plan de lectura": o percurso tomista por etapas (plan-lectura.yml), com a situação de cada obra."""
+    arq = RAIZ / "plan-lectura.yml"
+    if not arq.exists():
+        return False
+    plano = yaml.safe_load(arq.read_text(encoding="utf-8")) or {}
+    e = html.escape
+    publicados = {x["slug"]: x for x in itens if not x["oculto"]}
+    existentes = {pasta.name for pasta, _ in livros()}
+
+    def situacao(obra):
+        slug = obra.get("slug")
+        if slug in publicados:
+            return "disponible"
+        if slug in existentes:
+            return "preparacion"
+        if slug:
+            print(f"  aviso: plan-lectura.yml: não achei o livro «{slug}»")
+        return obra.get("situacion", "proximamente")
+
+    for i in idiomas(cfg):
+        t, pre = TEXTOS[i], prefixo(cfg, i)
+        raiz = "../" if pre else ""
+        txt = lambda d: (d.get(i) or d.get("es") or "") if isinstance(d, dict) else (d or "")
+
+        def obra_html(o):
+            sit = situacao(o)
+            nome = f'<cite>{e(o["titulo"])}</cite>'
+            if sit == "disponible":
+                nome = f'<a href="{raiz}{e(o["slug"])}/">{nome}</a>'
+            trad = f' <span class="selo traducao">{e(t["plano_traducao"])}</span>' if o.get("traduccion") else ""
+            nota = f'<span class="nota">{e(txt(o.get("nota")))}</span>' if o.get("nota") else ""
+            return (f'<li>{nome} <span class="autor">— {e(o.get("autor", ""))}</span> '
+                    f'<span class="selo {sit}">{e(t["plano_situacao"][sit])}</span>{trad}{nota}</li>')
+
+        secoes = []
+        for n, et in enumerate(plano.get("etapas") or []):
+            blocos = ""
+            for nivel, rot in (("inicio", t["plano_inicio"]), ("fuentes", t["plano_fuentes"])):
+                obras = [o for o in et.get("libros") or [] if o.get("nivel", "fuentes") == nivel]
+                if obras:
+                    blocos += f'<h3>{e(rot)}</h3><ul class="obras">{"".join(map(obra_html, obras))}</ul>'
+            numero = "" if et.get("id") == "espiritual" else f"<small>{n}.</small>"
+            secoes.append(f'<section class="etapa" id="{e(et.get("id", str(n)))}"><h2>{numero}{e(txt(et["titulo"]))}</h2>'
+                          f'<p>{e(txt(et.get("texto")))}</p>{blocos}</section>')
+        todos = {o["titulo"].lower(): o for et in plano.get("etapas") or [] for o in et.get("libros") or []}
+        fila = []
+        for nome in plano.get("proximos") or []:
+            o = next((v for k, v in todos.items() if nome.lower() in k), None)
+            if o and situacao(o) != "disponible":
+                fila.append(f'<li><cite>{e(o["titulo"])}</cite> <span class="autor">— {e(o.get("autor", ""))}</span></li>')
+        proximos = (f'<h2>{e(t["plano_proximos"])}</h2><p>{t["plano_proximos_texto"]}</p>'
+                    f'<ol class="proximos">{"".join(fila)}</ol>') if fila else ""
+        pagina = f"""<!DOCTYPE html>
+<html lang="{i}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(t['plano'])} — {e(t['nome'])}</title>
+<meta name="description" content="{e(t['plano_intro'])}">
+{previa(t['plano'] + " — " + t['nome'], t['plano_intro'], site_url(repo) + pre + "plan-de-lectura.html", site_url(repo) + "compartilhar.png", locale=i)}
+{alternativas(cfg, raiz, "plan-de-lectura.html")}
+<link rel="stylesheet" href="{raiz}estilo.css">{PLANO_CSS}</head><body>
+{topo(cfg, i, raiz, trocar="plan-de-lectura.html")}
+<main><h1>{e(t['plano'])}</h1>
+<p class="intro">{e(t['plano_intro'])}</p>
+<p>{t['plano_como']}</p>
+{proximos}
+{"".join(secoes)}
+<p class="legenda">{e(t['plano_aviso'])}</p>
+</main>
+<footer><a href="./">{e(t['nome'])}</a> · <a href="colaborar.html">{e(t['como_colaborar'])}</a></footer>
+</body></html>"""
+        (DIST / pre).mkdir(parents=True, exist_ok=True)
+        (DIST / pre / "plan-de-lectura.html").write_text(pagina, encoding="utf-8")
+    return True
+
+
 def construir_sitemap(itens, cfg, repo):
     """sitemap.xml: lista de páginas para os buscadores, com as versões em cada idioma."""
     base, e = site_url(repo), html.escape
     linhas = []
-    for pagina in ("", "colaborar.html"):
+    for pagina in ("", "colaborar.html", "plan-de-lectura.html"):
         alt = "".join(f'<xhtml:link rel="alternate" hreflang="{j}" href="{e(base + prefixo(cfg, j) + pagina)}"/>'
                       for j in idiomas(cfg))
         linhas += [f"<url><loc>{e(base + prefixo(cfg, i) + pagina)}</loc>{alt}</url>" for i in idiomas(cfg)]
@@ -462,6 +552,7 @@ def main():
         print(f"- {pasta.name}")
         itens.append(construir_livro(pasta, meta, cfg, repo))
     construir_catalogo(itens, cfg, repo)
+    construir_plano(itens, cfg, repo)
     construir_sitemap(itens, cfg, repo)
     try:
         programa_ocr.construir(DIST / "ocr" / "index.html")

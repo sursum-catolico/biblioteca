@@ -11,6 +11,16 @@ es:
   todos: Todos
   rodape: "{n} libro(s). Todos de dominio público; textos libres para leer, copiar y redistribuir."
   como_colaborar: Cómo colaborar
+  plano: Plan de lectura
+  plano_intro: "Un camino de estudio para quien empieza de cero, siguiendo el orden de las disciplinas según santo Tomás de Aquino: primero las artes del lenguaje, después la lógica, la naturaleza, el alma, la moral, la metafísica y, al final, la teología. Solo obras de dominio público: las que ya están en la biblioteca se leen aquí mismo, y las demás van entrando de a poco."
+  plano_como: "En cada etapa, <b>Para empezar</b> reúne textos breves o manuales; <b>Fuentes</b>, los clásicos. Conviene terminar una etapa antes de pasar a la siguiente."
+  plano_inicio: Para empezar
+  plano_fuentes: Fuentes
+  plano_proximos: Próximos libros
+  plano_proximos_texto: "El orden en que la biblioteca va a publicarlos. Si quiere ayudar a transcribir, traducir o revisar alguno, <a href=\"colaborar.html\">vea cómo colaborar</a>."
+  plano_traducao: traducción nueva
+  plano_situacao: {disponible: disponible, preparacion: en preparación, proximamente: próximamente, buscando: buscando edición libre}
+  plano_aviso: "Plan en construcción: las obras y el orden pueden cambiar."
   destaque_titulo: Año Cristiano en audio
   destaque_texto: El Año Cristiano del P. Juan Croisset, un episodio por día — vida del santo, misa del día, meditación y propósitos.
   status:
@@ -67,6 +77,16 @@ pt:
   todos: Todos
   rodape: "{n} livro(s). Todos em domínio público; textos livres para ler, copiar e redistribuir."
   como_colaborar: Como colaborar
+  plano: Plano de leitura
+  plano_intro: "Um caminho de estudo para quem começa do zero, seguindo a ordem das disciplinas segundo santo Tomás de Aquino: primeiro as artes da linguagem, depois a lógica, a natureza, a alma, a moral, a metafísica e, por fim, a teologia. Só obras de domínio público: as que já estão na biblioteca se leem aqui mesmo, e as demais vão entrando aos poucos."
+  plano_como: "Em cada etapa, <b>Para começar</b> reúne textos breves ou manuais; <b>Fontes</b>, os clássicos. Convém terminar uma etapa antes de passar à seguinte."
+  plano_inicio: Para começar
+  plano_fuentes: Fontes
+  plano_proximos: Próximos livros
+  plano_proximos_texto: "A ordem em que a biblioteca vai publicá-los. Se quiser ajudar a transcrever, traduzir ou revisar algum, <a href=\"colaborar.html\">veja como colaborar</a>."
+  plano_traducao: tradução nova
+  plano_situacao: {disponible: disponível, preparacion: em preparação, proximamente: em breve, buscando: buscando edição livre}
+  plano_aviso: "Plano em construção: as obras e a ordem podem mudar."
   destaque_titulo: Año Cristiano em áudio
   destaque_texto: O Año Cristiano do Pe. Juan Croisset (em espanhol), um episódio por dia — vida do santo, missa do dia, meditação e propósitos.
   status:
@@ -123,6 +143,16 @@ en:
   todos: All
   rodape: "{n} book(s). All in the public domain; free to read, copy and share."
   como_colaborar: How to help
+  plano: Reading plan
+  plano_intro: "A course of study for beginners, following the order of the disciplines according to Saint Thomas Aquinas: first the arts of language, then logic, nature, the soul, morals, metaphysics and, finally, theology. Public-domain works only: those already in the library can be read here, and the rest are added little by little."
+  plano_como: "In each stage, <b>To begin</b> gathers short texts or manuals; <b>Sources</b>, the classics. Finish one stage before moving to the next."
+  plano_inicio: To begin
+  plano_fuentes: Sources
+  plano_proximos: Coming next
+  plano_proximos_texto: "The order in which the library will publish them. To help transcribe, translate or proofread, <a href=\"colaborar.html\">see how to contribute</a>."
+  plano_traducao: new translation
+  plano_situacao: {disponible: available, preparacion: in preparation, proximamente: coming soon, buscando: seeking a free edition}
+  plano_aviso: "Plan under construction: works and order may change."
   destaque_titulo: Año Cristiano in audio
   destaque_texto: Fr. Juan Croisset's Año Cristiano (in Spanish), one episode a day — the saint's life, the Mass of the day, a meditation and resolutions.
   status:
