@@ -1,0 +1,13 @@
+titulo: Carta a fray Juan sobre el modo de estudiar
+autor: Atribuida a santo Tomás de Aquino
+autor_falecimento: 1274
+ano: 1889          # edição do texto latino
+edicao_origem: "Original latino: Opusculum LXI, en Opera omnia de santo Tomás, ed. S. E. Fretté, París, L. Vivès, 1889, t. 28, p. 482, según la reimpresión de Sevilla, 1928"
+idioma: spa
+status: automatico        # calculado pelos trechos aprovados
+publicar: revisao
+descricao: "Carta breve, atribuida a santo Tomás de Aquino, con consejos para adquirir la ciencia: ir de lo fácil a lo difícil, callar, orar, guardar la celda y entender lo que se lee. Muchos estudiosos dudan de que sea suya. Traducción nueva, hecha con inteligencia artificial directamente del latín y todavía sin revisar."
+traducao:
+  de: lat
+  revisor:
+  tom: sentencioso y sobrio, frase breve; tutea a fray Juan, sin voseo; español rioplatense culto

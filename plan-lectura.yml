@@ -31,7 +31,7 @@ etapas:
       - titulo: Carta a fray Juan sobre el modo de estudiar
         autor: atribuida a santo Tomás de Aquino
         nivel: inicio
-        situacion: proximamente
+        slug: carta-fray-juan
         traduccion: true
         nota: {es: "Una página. Dieciséis consejos para estudiar con fruto.", pt: "Uma página. Dezesseis conselhos para estudar com proveito."}
       - titulo: El criterio
