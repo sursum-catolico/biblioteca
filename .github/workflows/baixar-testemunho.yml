@@ -1,0 +1,22 @@
+name: Baixar outra edição (teste)
+on:
+  push:
+    branches: [teste-outras-edicoes]
+    paths: [".github/workflows/baixar-testemunho.yml"]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { filter: "blob:none" }
+      - run: |
+          mkdir -p testemunhos
+          ID=A069257100
+          curl -fsSL --retry 4 -o testemunhos/$ID.txt "https://archive.org/download/$ID/${ID}_djvu.txt"
+          wc testemunhos/$ID.txt
+          git config user.name "biblioteca-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add testemunhos && git commit -m "Texto da edição de 1818 (enero), para comparar" && git push
