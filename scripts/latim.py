@@ -1,9 +1,10 @@
-"""O latim dentro dos livros: onde está, e o que a Vulgata Clementina diz dele.
+"""O latim dentro dos livros: onde está, e o que dizem dele a Vulgata Clementina, o Missal e o Breviário.
 
 - zonas(): trechos da página que estão em latim (cada palavra puxa para um lado; trocar de língua custa).
-- passagens(): trechos tirados da Bíblia, alinhados palavra a palavra com a Vulgata, mesmo com muito erro
+- passagens(): trechos tirados desses textos, alinhados palavra a palavra, mesmo com muito erro
   de OCR («el capillis eapitis sui tergebal» = et capillis capitis sui tergebat, Luc. 7, 38).
 
+dados/liturgia.txt.gz: Missal e Breviário (ver liturgia.py).
 dados/vulgata.txt.gz: Vulgata Clementina, domínio público, de github.com/scrollmapper/bible_databases.
 """
 import functools
@@ -14,6 +15,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ARQUIVO = Path(__file__).resolve().parent.parent / "dados" / "vulgata.txt.gz"
+LITURGIA = ARQUIVO.with_name("liturgia.txt.gz")
 PAL = re.compile(r"[^\W\d_]+")
 SIGLAS = {
     "Genesis": "Gen.", "Exodus": "Exod.", "Leviticus": "Lev.", "Numbers": "Num.", "Deuteronomy": "Deut.",
@@ -81,6 +83,16 @@ class Vulgata:
                     self.palavras.append(w)
                     self.chaves.append(simples(w))
                     self.ref.append((livro, int(m[1]), int(m[2])))
+        self.biblia = len(self.palavras)           # daqui em diante é liturgia
+        titulo = ""
+        for linha in gzip.open(LITURGIA, "rt", encoding="utf-8") if LITURGIA.exists() else ():
+            if linha.startswith("### "):
+                titulo = linha[4:].strip().rstrip(".")
+                continue
+            ws = PAL.findall(linha)
+            self.palavras += ws + ["§"]            # «§»: nada passa de um texto para o outro
+            self.chaves += [simples(w) for w in ws] + ["§"]
+            self.ref += [titulo] * (len(ws) + 1)
         self.conta = Counter(w.lower() for w in self.palavras)
         self.maiusculas = Counter(w.lower() for w in self.palavras if w[0].isupper())
         self.formas = set(self.chaves)
@@ -88,6 +100,10 @@ class Vulgata:
         ls = [larga(k) for k in self.chaves]
         for j in range(len(ls) - 2):
             self.indice[ls[j], ls[j + 1], ls[j + 2]].append(j)
+
+    def citar(self, j):
+        r = self.ref[j]
+        return r if isinstance(r, str) else f"Vulgata, {r[0]} {r[1]}, {r[2]}"
 
     def com_ae(self, w):
         """tue -> tuæ, quesumus -> quæsumus: o «æ» que o OCR lê como «e»."""
@@ -103,7 +119,7 @@ class Vulgata:
         ls = [larga(k) for k in chaves]
         abertas, cadeias = [], []
         for i in range(len(ls) - 2):
-            for j in self.indice.get((ls[i], ls[i + 1], ls[i + 2]), ())[:60]:
+            for j in self.indice.get((ls[i], ls[i + 1], ls[i + 2]), ())[:150]:
                 for c in reversed(abertas[-400:]):
                     di, dj = i - c[-1][0], j - c[-1][1]
                     if 0 < di <= 15 and 0 < dj <= 20 and abs(di - dj) <= 6:
@@ -116,7 +132,8 @@ class Vulgata:
                 abertas = [c for c in abertas if i - c[-1][0] <= 15]
         cadeias += [c for c in abertas if len(c) >= 2]
         achadas = [r for r in (self.alinhar(chaves, c) for c in cadeias) if r]
-        achadas.sort(key=lambda r: -r[0])
+        # em empate, a Bíblia: as antífonas quase sempre são dela
+        achadas.sort(key=lambda r: -r[0] - (2 if next(iter(r[1].values())) < self.biblia else 0))
         usadas, boas = set(), []
         for p, mapa in achadas:
             livre = {i: j for i, j in mapa.items() if i not in usadas}

@@ -10,8 +10,8 @@ Um item com "mesmo_escaneamento: true" é outra leitura da mesma imagem: repete 
 então só sugere, nunca derruba uma dúvida. "so_confirma: true": livro de grafia modernizada, em que a outra
 edição não serve para sugerir. "s_longo: true": edição antiga, com o «s» longo lido como «f».
 
-O latim é tratado à parte (scripts/latim.py): a página diz que trechos estão em latim, e o que vem da Bíblia
-é conferido com a Vulgata Clementina, com o versículo.
+O latim é tratado à parte (scripts/latim.py): a página diz que trechos estão em latim, e o que vem da
+Bíblia, do Missal ou do Breviário é conferido com eles, com a citação.
 
 O resultado vai para livros/<slug>/edicoes.json (usado por construir.py), e só é refeito se o livro mudou.
 Livro sem edicoes.yml: procura no archive.org, mede quanto cada achado coincide com o livro e grava os bons.
@@ -50,7 +50,7 @@ CORTADA = re.compile(r"([^\W\d_]+)[-¬][ \t]*\n\s*([^\W\d_]+)|[^\W\d_]+")     # 
 ACENTO_ANTIGO = re.compile(r"[áéíóú][a-zñ]*(me|te|se|le|lo|la|les|los|las|nos)$|[áéí]re[ns]?$|[êôàèìòù]")
 ARQUIVO = "edicoes.json"
 LISTA = "edicoes.yml"
-VERSAO = 4           # mudar quando as regras mudarem, para refazer tudo
+VERSAO = 7           # mudar quando as regras mudarem, para refazer tudo
 ARCHIVE = "https://archive.org/"
 
 
@@ -410,11 +410,37 @@ class Latim:
 
     def vulgata(self, i, duvidosa):
         """Como veredito(): ("ok",) | ("sug", correção, [["Vulgata, Luc. 7, 38", leitura]]) | None"""
+        return self.da_epoca(self.coladas(i) or self.uma(i, duvidosa))
+
+    def coladas(self, i):
+        """«sageneemissee» = sagenæ missæ: entre as vizinhas cabem duas ou três palavras, e juntas dão a nossa."""
+        a, b, k = self.mapa.get(i - 1), self.mapa.get(i + 1), self.chaves[i]
+        if a is None or b is None or not 2 <= b - a - 1 <= 3 or len(k) < 5 or self.certo(i):
+            return None
+        meio = range(a + 1, b)
+        junto = "".join(self.v.chaves[j] for j in meio)
+        if "§" in junto or distancia(k, junto) > len(junto) // 4 or self.vizinhas(i) < 3:
+            return None
+        lidas = [self.v.palavras[j] for j in meio]
+        novas = [x if self.nome(x) else x.lower() for x in lidas]
+        return "sug", " ".join([recompor(self.t0.nossas[i][2][:1], novas[0]), *novas[1:]]), [[self.v.citar(a + 1), " ".join(lidas)]]
+
+    @staticmethod
+    def da_epoca(v):
+        """As edições dos séculos XVIII e XIX imprimem cœlum e cæteri, e não cælum e ceteri."""
+        if v and v[0] == "sug":
+            return "sug", re.sub(r"\b([Cc])eter(?=[aiou])", r"\1æter", re.sub(r"\b([Cc])æl(?=[ieou])", r"\1œl", v[1])), v[2]
+        return v
+
+    def vizinhas(self, i):
+        return sum(latim.pontos(self.chaves[k], self.v.chaves[self.mapa[k]]) > 0
+                   for k in (i - 3, i - 2, i - 1, i + 1, i + 2, i + 3) if k in self.mapa)
+
+    def uma(self, i, duvidosa):
         j = self.mapa.get(i)
         if j is None:
             return None
-        perto = sum(latim.pontos(self.chaves[k], self.v.chaves[self.mapa[k]]) > 0
-                    for k in (i - 3, i - 2, i - 1, i + 1, i + 2, i + 3) if k in self.mapa)
+        perto = self.vizinhas(i)
         if perto < 3:
             return None
         w, k, lida, c = self.t0.nossas[i][2], self.chaves[i], self.v.palavras[j], self.v.chaves[j]
@@ -423,7 +449,8 @@ class Latim:
         a, b = k, c
         for x, y in VARIANTES:
             a, b = a.replace(x, y), b.replace(x, y)
-        if a == b or distancia(k, c) > max(1, len(k) // 2):
+        longe = .7 if duvidosa and perto >= 5 and not self.certo(i) else .5      # no meio de um trecho firme
+        if a == b or distancia(k, c) > max(1, int(len(k) * longe)):
             return None                       # charitas/caritas, cœlum/cælum: cada edição com a sua grafia
         if self.certo(i) and not duvidosa and latim.larga(k) != latim.larga(c):
             return None                       # o missal às vezes muda a palavra: assumpsit/assumit
@@ -433,8 +460,7 @@ class Latim:
             if len(k) != len(w) or len(c) != len(lida) or latim.simples(resto) not in self.v.formas or self.certo(i):
                 return None
             nova = f"{w[:len(lida)]} {resto}" if k.startswith(c) else f"{resto} {w[-len(lida):]}"
-        livro, cap, ver = self.v.ref[j]
-        return "sug", nova, [[f"Vulgata, {livro} {cap}, {ver}", lida]]
+        return "sug", nova, [[self.v.citar(j), lida]]
 
     @functools.lru_cache(maxsize=None)
     def nome(self, lida):

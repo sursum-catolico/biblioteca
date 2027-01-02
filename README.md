@@ -62,7 +62,8 @@ Mede-se o acerto com `python scripts/testemunho.py --medir SLUG`.
 
 `scripts/latim.py` acha os trechos em latim (sublinhado azul na página "Revisar") e alinha o que vem da Bíblia com a
 Vulgata Clementina (`dados/vulgata.txt.gz`, domínio público, de github.com/scrollmapper/bible_databases). A leitura da
-Vulgata aparece com o versículo. Também aqui nada é trocado sozinho: o missal às vezes muda a palavra.
+Vulgata aparece com o versículo. As orações, antífonas e citações dos Padres são conferidas com o Missal e o Breviário
+(`dados/liturgia.txt.gz`, textos do Divinum Officium, licença MIT; ver `dados/LEIA-ME.md`). Também aqui nada é trocado sozinho: o missal às vezes muda a palavra.
 
 ## Traduções
 
