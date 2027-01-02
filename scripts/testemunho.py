@@ -50,7 +50,7 @@ CORTADA = re.compile(r"([^\W\d_]+)[-¬][ \t]*\n\s*([^\W\d_]+)|[^\W\d_]+")     # 
 ACENTO_ANTIGO = re.compile(r"[áéíóú][a-zñ]*(me|te|se|le|lo|la|les|los|las|nos)$|[áéí]re[ns]?$|[êôàèìòù]")
 ARQUIVO = "edicoes.json"
 LISTA = "edicoes.yml"
-VERSAO = 7           # mudar quando as regras mudarem, para refazer tudo
+VERSAO = 8           # mudar quando as regras mudarem, para refazer tudo
 ARCHIVE = "https://archive.org/"
 
 

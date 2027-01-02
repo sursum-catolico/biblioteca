@@ -133,7 +133,7 @@ class Vulgata:
         cadeias += [c for c in abertas if len(c) >= 2]
         achadas = [r for r in (self.alinhar(chaves, c) for c in cadeias) if r]
         # em empate, a Bíblia: as antífonas quase sempre são dela
-        achadas.sort(key=lambda r: -r[0] - (2 if next(iter(r[1].values())) < self.biblia else 0))
+        achadas.sort(key=lambda r: -r[0] * (1.15 if next(iter(r[1].values())) < self.biblia else 1))
         usadas, boas = set(), []
         for p, mapa in achadas:
             livre = {i: j for i, j in mapa.items() if i not in usadas}

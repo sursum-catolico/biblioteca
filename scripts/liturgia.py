@@ -17,6 +17,7 @@ from pathlib import Path
 SAIDA = Path(__file__).resolve().parent.parent / "dados" / "liturgia.txt.gz"
 PROPRIAS = re.compile(r"Oratio|Secreta|Postcommunio|Introitus|Graduale|Tractus|Offertorium|Communio|Sequentia|Prefatio|"
                       r"Super populum|Ant|Hymnus|Responsory|Versum|Invit|Benedictio|Commemoratio|Capitulum")
+BIBLIA = re.compile(r"(Lectio|De (libro|Actibus|Epistola|Propheta|Parabolis)|Incipit)\b|!\w[\w ]* \d+[:,]\d")
 FINAIS = {
     "Per Dominum": "Per Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate Spiritus Sancti "
                    "Deus, per omnia sæcula sæculorum. Amen.",
@@ -86,7 +87,8 @@ def principal(base):
                                 padre, linhas = re.sub(r"\s+", " ", sem_acento(x)).strip()[:60], linhas[i + 1:]
                                 break
                         else:
-                            if n in ("Lectio1", "Lectio4", "Lectio7", "Lectio93", "Lectio94"):
+                            # leitura da Bíblia (já está na Vulgata) ou lição nova: não é do mesmo padre
+                            if not re.fullmatch(r"Lectio(2|3|5|6|8|9)", n) or any(BIBLIA.match(sem_acento(x)) for x in linhas):
                                 padre = ""
                         if padre:
                             por(f"Breviarium, {padre}", limpar(linhas))
