@@ -61,6 +61,8 @@
 'trechos revisados, ${c.feita} aprovados': 'pasajes revisados, ${c.feita} aprobados'
 'páginas com muitas dúvidas, ${c.media} com algumas, já vistas:': 'páginas con muchas dudas, ${c.media} con algunas, ya vistas:'
 '`Trecho ${duvAtual': '`Pasaje ${duvAtual'
+'"outra edição traz diferente"': '"otra edición dice distinto"'
+'Em alguns livros aparece também como outra edição traz a palavra. Ela ajuda, mas quem decide é a imagem: as edições podem ser diferentes.': 'En algunos libros aparece también cómo trae la palabra otra edición. Ayuda, pero decide la imagen: las ediciones pueden ser distintas.'
 '"erro que se repete"': '"error que se repite"'
 '"palavra estranha"': '"palabra extraña"'
 '"leitura incerta"': '"lectura incierta"'

@@ -1,0 +1,6 @@
+# Outras edições do mesmo texto no archive.org, para tirar dúvidas do OCR. Ver scripts/testemunho.py.
+edicoes:
+- nome: Lisboa, 1730
+  archive: 1730estimuloprat00bernuoft
+  s_longo: true
+  so_confirma: true

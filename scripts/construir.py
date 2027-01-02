@@ -19,6 +19,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import aprender  # noqa: E402
 import confianca  # noqa: E402
 import programa_ocr  # noqa: E402
+import testemunho  # noqa: E402
 import traducao  # noqa: E402
 import trechos  # noqa: E402
 from comum import RAIZ, config, lang_html, livros  # noqa: E402
@@ -276,6 +277,7 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
     certeza, fora = confianca.carregar(pasta), intervalo(meta.get("paginas_ignorar"))
     # páginas em que só o aprender.py mexeu não contam como corrigidas; "e" = erros que se repetem
     autos, modelo_lingua = aprender.carregar(pasta), aprendido().get(aprender.lingua(meta))
+    edicoes = testemunho.carregar(pasta)
     for p in paginas if certeza else []:
         c = certeza.get(p["n"], {"h": "", "d": []})
         h = confianca.hash_texto(p["texto"])
@@ -283,6 +285,8 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
                  (p["texto"].strip() != autom[p["n"]] if origem else c["h"] != h), fora=p["n"] in fora)
         if modelo_lingua and not p["fora"]:
             p["e"] = aprender.sugestoes(modelo_lingua, p["texto"])
+        if not p["fora"]:
+            testemunho.para_revisao(p, edicoes)      # o que as outras edições dizem das dúvidas
     (rev / "paginas.json").write_text(json.dumps(paginas, ensure_ascii=False), encoding="utf-8")
     pdf_url = meta.get("pdf_revisao", "")
     if pdf_url == "fonte.pdf":           # a página "Revisar" desenha as imagens direto do PDF
@@ -290,7 +294,7 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
     rc = cfg.get("revisao") or {}
     conf = {"slug": meta["slug"], "titulo": meta.get("titulo", meta["slug"]),
             "worker": rc.get("worker_url", ""), "turnstile": rc.get("turnstile_sitekey", ""),
-            "confianca": bool(certeza), "traducao": traducao.eh_traducao(meta), "de": traducao.lingua(meta["traducao"]["de"]) if traducao.eh_traducao(meta) else "", "pdf": pdf_url, "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
+            "edicoes": edicoes.get("edicoes", []), "confianca": bool(certeza), "traducao": traducao.eh_traducao(meta), "de": traducao.lingua(meta["traducao"]["de"]) if traducao.eh_traducao(meta) else "", "pdf": pdf_url, "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
     modelo = (MODELOS / "revisar.html").read_text(encoding="utf-8")
     modelo = traduzir_interface(modelo, ui(cfg, lang_html(meta)))
     (rev / "index.html").write_text(
