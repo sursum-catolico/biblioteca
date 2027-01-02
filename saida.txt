@@ -1,0 +1,66 @@
+
+real	0m0.425s
+user	0m0.363s
+sys	0m0.061s
+- ano-cristiano-05-mayo: 3112 palavras confirmadas, 4027 sugestões
+
+real	0m32.523s
+user	0m11.597s
+sys	0m0.366s
+- dominicas-1-adviento-cuaresma: procurando outras edições…
+  0 aproveitada(s)
+
+real	2m14.053s
+user	0m23.877s
+sys	0m0.426s
+# Outras edições achadas sozinhas no archive.org; conferir se são a mesma obra e tradução. Ver scripts/testemunho.py.
+edicoes: []
+- ejercicio-perfeccion-2: procurando outras edições…
+  1 aproveitada(s)
+- ejercicio-perfeccion-2: 0 palavras confirmadas, 722 sugestões
+
+real	1m0.622s
+user	0m16.984s
+sys	0m0.512s
+# Outras edições achadas sozinhas no archive.org; conferir se são a mesma obra e tradução. Ver scripts/testemunho.py.
+edicoes:
+- nome: '1879'
+  archive: ejerciciodeperf01rodrgoog
+  arquivo: ejerciciodeperf01rodrgoog_djvu.txt
+  coincide: 0.73
+  mesmo_escaneamento: true
+- ano-cristiano-08-agosto: procurando outras edições…
+  3 aproveitada(s)
+- ano-cristiano-08-agosto: 4382 palavras confirmadas, 3147 sugestões
+
+real	3m11.241s
+user	0m40.511s
+sys	0m0.939s
+# Outras edições achadas sozinhas no archive.org; conferir se são a mesma obra e tradução. Ver scripts/testemunho.py.
+edicoes:
+- nome: '1872'
+  archive: 7AnoCristianoJulioPadreJuanCroisset
+  arquivo: 8 - Año Cristiano - Agosto - Padre Juan Croisset_djvu.txt
+  coincide: 0.74
+- nome: '1863'
+  archive: ano-cristiano-agist
+  arquivo: Año_cristiano_ agist_djvu.txt
+  coincide: 0.54
+- nome: '1854'
+  archive: anocristiano0000pore_f8y7
+  arquivo: anocristiano0000pore_f8y7_djvu.txt
+  coincide: 0.47
+- psicologia-da-fe: procurando outras edições…
+  1 aproveitada(s)
+- psicologia-da-fe: 0 palavras confirmadas, 410 sugestões
+
+real	0m13.639s
+user	0m4.550s
+sys	0m0.157s
+# Outras edições achadas sozinhas no archive.org; conferir se são a mesma obra e tradução. Ver scripts/testemunho.py.
+edicoes:
+- nome: a-psicologia-da-fe-pe.-leonel-franca
+  archive: a-psicologia-da-fe-pe.-leonel-franca
+  arquivo: A Psicologia Da Fe - Pe. Leonel Franca_djvu.txt
+  coincide: 0.59
+  mesmo_escaneamento: true
