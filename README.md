@@ -50,6 +50,14 @@ deixa as outras como sugestão na página **Revisar**. Nunca muda uma página j�
 O que foi trocado fica em `livros/<livro>/automaticas.json`. Para vetar uma troca errada, desfaça-a numa
 correção comum. `python scripts/aprender.py --medir` mede o acerto.
 
+### Outras edições
+
+`scripts/testemunho.py` compara cada livro com outras edições do archive.org, listadas em `livros/<slug>/edicoes.yml`.
+Se outra edição traz a mesma palavra, a dúvida cai; se traz outra, a página "Revisar" mostra a leitura dela e um botão.
+Nada é trocado sozinho. Livro novo sem `edicoes.yml`: o sistema procura edições e cria o arquivo (vale conferir se são a
+mesma obra e tradução). Para procurar de novo: Actions → Biblioteca → Run workflow, campo "procurar".
+Mede-se o acerto com `python scripts/testemunho.py --medir SLUG`.
+
 ## Traduções
 
 Para obras sem tradução livre já publicada. Tudo roda sem API: a tradução é feita num chat, e as ferramentas
