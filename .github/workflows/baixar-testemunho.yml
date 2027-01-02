@@ -13,19 +13,16 @@ jobs:
       - uses: actions/checkout@v4
         with: { filter: "blob:none" }
       - run: |
-          mkdir -p testemunhos busca
-          for n in 01 02 03 04 05 06 07 08 09 10; do
-            ID=A0692571$n
-            curl -fsSL --retry 4 -o testemunhos/$ID.txt "https://archive.org/download/$ID/${ID}_djvu.txt" || echo "falhou $ID"
+          mkdir -p candidatas; rm -rf busca
+          for ID in anocristiano0000pore_m0n2 anocristiano0000vari_b4u9 7AnoCristianoJulioPadreJuanCroisset bub_gb_QATfQuSbDXcC anocristiano0002juan anocristiano0013vari ano-cristiano-agist anocristiano0000pedr_q0w2 anocristiano0000vari_f6c0 anocristiano0000pore_v8q3 anocristiano0000vari_f9b6 anocristiano0000pore_w8e4 anocristiano0000pore_y8p3 anocristiano0000pore_z1e3 Juan-Croisset-288181 AoCristiano01 anocristiano0000pore anocristiano0000vari_m6m2 anocristiano0003juan anocristiano0000vari_a7i1 7-ano-cristiano-julio-padre-juan-croisset anocristiano0000pore_f8y7 anocristiano0000vari ejercicio-de-perfeccion-y-virtudes-cristianas-primera-parte-alonso-rodriguez ejercicio-de-perfeccion-y-virtudes-cristianas-segunda-parte-alonso-rodriguez ejercicio-de-perfeccion-y-virtudes-cristianas-tercera-parte-alonso-rodriguez ejercicio-de-perfeccion-y-virtudes-cristianas-tomo-1_202606 ejercicio-de-perfeccion-y-virtudes-cristianas-tomo-2_202606 A083038 A083039 A083040 1730estimuloprat00bernuoft a-psicologia-da-fe-pe.-leonel-franca; do
+            curl -fsSL --retry 3 "https://archive.org/metadata/$ID" -o m.json || continue
+            jq -r '.metadata | [.identifier,.title,.date,.publisher,.volume,."access-restricted-item"] | map(tostring) | join(" | ")' m.json >> candidatas/lista.txt
+            jq -r '.files[] | select(.name|endswith("_djvu.txt")) | .name' m.json | while read -r f; do
+              u=$(jq -rn --arg x "$f" '$x|@uri'); o="candidatas/$ID--$(echo "$f" | tr -c 'A-Za-z0-9.\n' '_')"
+              curl -fsSL --retry 2 -o "$o" "https://archive.org/download/$ID/$u" && echo "  ok $f" >> candidatas/lista.txt || echo "  sem acesso $f" >> candidatas/lista.txt
+            done
           done
-          b() { curl -fsSL --retry 3 -G "https://archive.org/advancedsearch.php" --data-urlencode "q=$2" -d "fl[]=identifier" -d "fl[]=title" -d "fl[]=creator" -d "fl[]=date" -d "fl[]=volume" -d "fl[]=language" -d "fl[]=format" -d rows=200 -d output=json -o busca/$1.json || echo "falhou $1"; }
-          b croisset '(creator:(croisset) OR title:(croisset) OR title:("año cristiano") OR title:("ano cristiano")) AND mediatype:texts'
-          b rodriguez 'title:(ejercicio perfeccion virtudes) AND mediatype:texts'
-          b rodriguez2 'title:(exercicio perfeccion virtudes) AND mediatype:texts'
-          b dominicas 'title:(dominicas) AND mediatype:texts AND (title:(croisset) OR creator:(croisset) OR title:(cristiano))'
-          b bernardes '(creator:(bernardes) OR title:(bernardes)) AND title:(estimulo) AND mediatype:texts'
-          b franca 'title:("psicologia da fe") AND mediatype:texts'
-          b sertillanges 'title:("vie intellectuelle") AND mediatype:texts'
+          rm -f m.json; gzip -9 candidatas/*_djvu.txt; du -sh candidatas
           git config user.name "biblioteca-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add testemunhos busca && git commit -m "Textos de 1818 e busca de outras edições" && git push
+          git add -A candidatas busca && git commit -m "Textos de 1818 e busca de outras edições" && git push
